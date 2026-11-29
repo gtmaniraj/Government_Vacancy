@@ -5,8 +5,8 @@ import { CATEGORY_LABEL, CATEGORY_ORDER } from "@/lib/categories";
 import { refreshBoard } from "@/lib/board.functions";
 import { formatBs } from "@/lib/bs";
 import { matchSyllabus } from "@/lib/syllabus";
-import type { Board, PostCategory, SourceId, Vacancy, VacancyStatus } from "@/lib/vacancies";
-import { SOURCE_FILTERS } from "@/lib/vacancies";
+import type { Board, OfficeGroup, PostCategory, SourceId, Vacancy, VacancyStatus } from "@/lib/vacancies";
+import { OFFICE_GROUPS, SOURCE_FILTERS } from "@/lib/vacancies";
 
 type View = "all" | "open" | "closed" | "notices" | "posts";
 
@@ -91,6 +91,7 @@ export function VacancyBoard({ initial }: { initial: Board }) {
   const [board, setBoard] = useState(initial);
   const [view, setView] = useState<View>("open");
   const [source, setSource] = useState<SourceId | "all">("all");
+  const [place, setPlace] = useState<OfficeGroup | "all">("all");
   const [category, setCategory] = useState<PostCategory | "all">("all");
   const [query, setQuery] = useState("");
   const [pending, setPending] = useState(false);
@@ -108,17 +109,45 @@ export function VacancyBoard({ initial }: { initial: Board }) {
   }, [board.items]);
 
   const provinceCounts = useMemo(() => {
-    const map = new Map<string, number>();
+    const shownHere = new Map<string, number>();
+    const parked = new Map<string, { closed: number; notice: number }>();
     for (const item of board.items) {
-      if (item.sourceId !== "ppsc" || !item.province) continue;
-      map.set(item.province, (map.get(item.province) ?? 0) + 1);
+      if (!item.province) continue;
+      if (!inPlace(item)) continue;
+      if (category !== "all" && item.category !== category) continue;
+      const needle = query.trim().toLowerCase();
+      if (needle && !searchBlob(item).includes(needle)) continue;
+      if (matchesView(item)) {
+        shownHere.set(item.province, (shownHere.get(item.province) ?? 0) + 1);
+      } else if (item.status === "closed") {
+        const row = parked.get(item.province) ?? { closed: 0, notice: 0 };
+        row.closed += 1;
+        parked.set(item.province, row);
+      } else if (item.status === "notice") {
+        const row = parked.get(item.province) ?? { closed: 0, notice: 0 };
+        row.notice += 1;
+        parked.set(item.province, row);
+      }
     }
-    return map;
-  }, [board.items]);
+    const aside = new Map<string, string>();
+    for (const [name, row] of parked) {
+      if ((shownHere.get(name) ?? 0) > 0) continue;
+      if (row.closed > 0) aside.set(name, `${row.closed} closed`);
+      else if (row.notice > 0) aside.set(name, `${row.notice} notices`);
+    }
+    return { shownHere, aside };
+  }, [board.items, query, category, view, soonOnly, place, source]);
 
   function inProvince(item: Vacancy): boolean {
     if (province === "all") return true;
-    return item.sourceId === "ppsc" && item.province === province;
+    return item.province === province;
+  }
+
+  function inPlace(item: Vacancy): boolean {
+    if (source !== "all") return item.sourceId === source;
+    if (place === "all") return true;
+    const group = OFFICE_GROUPS.find((entry) => entry.id === place);
+    return group ? group.sources.includes(item.sourceId) : true;
   }
 
   function matchesView(item: Vacancy): boolean {
@@ -134,7 +163,7 @@ export function VacancyBoard({ initial }: { initial: Board }) {
     const needle = query.trim().toLowerCase();
     const map = new Map<PostCategory, number>();
     for (const item of board.items) {
-      if (source !== "all" && item.sourceId !== source) continue;
+      if (!inPlace(item)) continue;
       if (!inProvince(item)) continue;
       if (!matchesView(item)) continue;
       if (needle && !searchBlob(item).includes(needle)) continue;
@@ -142,19 +171,19 @@ export function VacancyBoard({ initial }: { initial: Board }) {
       map.set(key, (map.get(key) ?? 0) + 1);
     }
     return map;
-  }, [board.items, query, source, view, soonOnly, province]);
+  }, [board.items, query, source, view, soonOnly, province, place, category]);
 
   const shown = useMemo(() => {
     const needle = query.trim().toLowerCase();
     return board.items.filter((item) => {
-      if (source !== "all" && item.sourceId !== source) return false;
+      if (!inPlace(item)) return false;
       if (!inProvince(item)) return false;
       if (category !== "all" && item.category !== category) return false;
       if (!matchesView(item)) return false;
       if (!needle) return true;
       return searchBlob(item).includes(needle);
     });
-  }, [board.items, category, query, source, view, soonOnly, province]);
+  }, [board.items, category, query, source, view, soonOnly, province, place]);
 
   const page = shown.slice(0, visible);
   const grouped = view === "posts" || view === "closed";
@@ -255,10 +284,12 @@ export function VacancyBoard({ initial }: { initial: Board }) {
 
         <NepalMap
           selected={province}
-          counts={provinceCounts}
+          counts={provinceCounts.shownHere}
+          aside={provinceCounts.aside}
           onSelect={(id) => {
             setProvince(id);
             resetPage();
+            document.getElementById("board")?.scrollIntoView({ behavior: "smooth", block: "start" });
           }}
         />
 
@@ -333,34 +364,61 @@ export function VacancyBoard({ initial }: { initial: Board }) {
             ))}
           </div>
 
-          <div className="chip-row -mx-3 mt-2 flex gap-2 overflow-x-auto px-3 pb-1" aria-label="Office">
+          <div className="chip-row -mx-3 mt-3 flex gap-2 overflow-x-auto px-3 pb-1" aria-label="Kind of office">
             <Chip
-              active={source === "all"}
+              active={place === "all" && source === "all"}
               label="All offices"
               onClick={() => {
+                setPlace("all");
                 setSource("all");
                 resetPage();
               }}
             />
-            {SOURCE_FILTERS.map((item) => (
+            {OFFICE_GROUPS.map((group) => (
               <Chip
-                key={item.id}
-                active={source === item.id}
-                label={item.label}
+                key={group.id}
+                active={place === group.id}
+                label={group.label}
                 onClick={() => {
-                  setSource(item.id);
+                  setPlace(group.id);
+                  setSource("all");
                   resetPage();
                 }}
               />
             ))}
           </div>
 
+          {place !== "all" && OFFICE_GROUPS.find((group) => group.id === place)!.sources.length > 1 ? (
+            <div className="chip-row -mx-3 mt-2 flex gap-2 overflow-x-auto px-3 pb-1" aria-label="Office">
+              <Chip
+                active={source === "all"}
+                label="All in this group"
+                onClick={() => {
+                  setSource("all");
+                  resetPage();
+                }}
+              />
+              {OFFICE_GROUPS.find((group) => group.id === place)!.sources.map((id) => (
+                <Chip
+                  key={id}
+                  active={source === id}
+                  label={SOURCE_FILTERS.find((item) => item.id === id)?.label ?? id}
+                  onClick={() => {
+                    setSource(id);
+                    resetPage();
+                  }}
+                />
+              ))}
+            </div>
+          ) : null}
+
           <p className="mt-3 text-sm text-muted">
             <span className="num">{shown.length}</span> shown
             {soonOnly ? " · closing within 7 days" : ""}
             {view === "posts" && !soonOnly ? " · grouped by the kind of post" : ""}
             {view === "closed" ? " · closed posts grouped by category" : ""}
-            {province !== "all" ? ` · ${province} Province PSC` : ""}
+            {province !== "all" ? ` · ${province}` : ""}
+            {place !== "all" ? ` · ${OFFICE_GROUPS.find((group) => group.id === place)?.label}` : ""}
             {" · "}read {whenFetched(board.fetchedAt)} NPT
             {refreshError ? ` · ${refreshError}` : ""}
           </p>
@@ -379,13 +437,22 @@ export function VacancyBoard({ initial }: { initial: Board }) {
         ) : null}
 
         {shown.length === 0 ? (
-          <div className="mt-4 rounded-3xl border border-line bg-card px-5 py-12 text-center">
-            <p className="font-display text-2xl">Nothing matches</p>
-            <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-muted">
-              Closed bank advertisements are under Closed, grouped by the kind of post. Notices from
-              the commissions are under Notices.
-            </p>
-          </div>
+          <EmptyFilters
+            province={province}
+            view={soonOnly ? "soon" : view}
+            aside={province === "all" ? undefined : provinceCounts.aside.get(province)}
+            onClosed={() => pickView("closed")}
+            onNotices={() => pickView("notices")}
+            onClear={() => {
+              setProvince("all");
+              setPlace("all");
+              setSource("all");
+              setCategory("all");
+              setQuery("");
+              setSoonOnly(false);
+              pickView("open");
+            }}
+          />
         ) : grouped ? (
           <div className="mt-6 flex flex-col gap-8">
             {groups.map((group) => (
@@ -477,6 +544,67 @@ function SyllabusBlock({ item }: { item: Vacancy }) {
         >
           Official syllabus list
         </a>
+      </div>
+    </div>
+  );
+}
+
+function EmptyFilters({
+  province,
+  view,
+  aside,
+  onClosed,
+  onNotices,
+  onClear,
+}: {
+  province: string;
+  view: View | "soon";
+  aside?: string;
+  onClosed: () => void;
+  onNotices: () => void;
+  onClear: () => void;
+}) {
+  const where = province === "all" ? "this list" : province;
+  const title =
+    view === "open" || view === "soon"
+      ? `Nothing is open in ${where}`
+      : view === "closed"
+        ? `No closed posts in ${where}`
+        : `Nothing matches in ${where}`;
+  return (
+    <div className="mt-4 rounded-3xl border border-line bg-card px-5 py-10 text-center">
+      <p className="font-display text-2xl">{title}</p>
+      <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-muted">
+        {aside
+          ? `${where} has ${aside}. The number on the map is what this tab can show.`
+          : "Try another office group, or clear the filters."}
+      </p>
+      <div className="mt-4 flex flex-wrap justify-center gap-2">
+        {aside?.includes("closed") ? (
+          <button
+            type="button"
+            onClick={onClosed}
+            className="min-h-11 rounded-full bg-ink px-4 text-sm font-medium text-card"
+          >
+            Show closed
+          </button>
+        ) : null}
+        {aside?.includes("notice") ? (
+          <button
+            type="button"
+            onClick={onNotices}
+            className="min-h-11 rounded-full bg-ink px-4 text-sm font-medium text-card"
+          >
+            Show notices
+          </button>
+        ) : null}
+        <button
+          type="button"
+          onClick={onClear}
+          className="min-h-11 rounded-full border border-line bg-card px-4 text-sm font-medium"
+        >
+          Clear filters
+        </button>
       </div>
     </div>
   );

@@ -32,7 +32,6 @@ type Seed = {
   publishedLabel?: string;
   href: string;
   applyUrl?: string;
-  pdfUrl?: string;
   kind: "vacancy" | "notice";
 };
 
@@ -168,34 +167,73 @@ function stamp(item: Seed, today: string): Vacancy {
   };
 }
 
-export function extraBundle(today: string): { sources: SourceHealth[]; items: Vacancy[] } {
-  const items: Vacancy[] = [];
-
-  items.push(
+function localPosts(today: string): Vacancy[] {
+  const href = "https://www.bhumikasthanmun.gov.np/content/78/information-regarding-the-recruitment-of-employees-in/";
+  const note =
+    "Service-contract notice on the municipality site, published 9 Mangsir 2083. Deadline 23 Mangsir 2083. Apply in person at the municipal office, Nuwakot, Arghakhanchi. Seat counts are the ones printed on that notice.";
+  const rows: [string, string, string, string, number, PostCategory][] = [
+    ["bhumi-pho", "Public Health Officer", "जनस्वास्थ्य अधिकृत", "Officer 7th, advertisement 02/083/084", 1, "medical"],
+    ["bhumi-sn", "Staff Nurse", "स्टाफ नर्स", "Assistant 5th, advertisement 03/083/084", 1, "medical"],
+    ["bhumi-school-nurse", "School Nurse", "स्कूल नर्स", "Assistant 5th, advertisement 04/083/084", 5, "medical"],
+    ["bhumi-surveyor", "Surveyor", "सर्भेयर", "Assistant 5th, advertisement 05/083/084", 1, "engineering"],
+    ["bhumi-radio", "Radiographer", "रेडियोग्राफर", "Assistant 5th, advertisement 06/083/084", 1, "medical"],
+    ["bhumi-watch", "Watchman", "पहरेदारी", "Unclassified, advertisement 07/083/084", 1, "other"],
+    ["bhumi-helper", "Office Helper", "कार्यालय सहयोगी", "Unclassified, advertisement 08/083/084", 1, "administration"],
+  ];
+  return rows.map(([id, title, titleNp, level, openings, category]) =>
     stamp(
       {
-        id: "tsc-license-secondary-2083",
-        sourceId: "tsc",
-        source: "Teachers Service Commission",
-        title: "Secondary level teaching licence",
-        titleNp: "माध्यमिक तहको अध्यापन अनुमतिपत्र — विज्ञापन २०८३",
-        organization: "Teachers Service Commission",
-        post: "Secondary level teaching licence",
-        level: "Secondary",
-        code: "45/2083/84",
-        category: "teaching",
-        deadlineBs: "2083-09-07",
-        doubleDeadlineBs: "2083-09-14",
-        publishedLabel: "30 Kartik 2083",
-        href: "https://tsc.gov.np/content/4259/regarding-publication-of-advertisement-for-secondary-level/",
-        applyUrl: "https://license.tsc.gov.np/",
-        pdfUrl: "https://giwmscdnone.gov.np/media/pdf_upload/Liscence%20Advertise_000029_tp2khwk.pdf",
+        id,
+        sourceId: "local",
+        source: "Local government",
+        title,
+        titleNp,
+        organization: "Bhumikasthan Municipality",
+        post: title,
+        level,
+        openings,
+        category,
+        province: "Lumbini",
+        deadlineBs: "2083-08-23",
+        publishedLabel: "9 Mangsir 2083",
+        href,
+        applyUrl: href,
         kind: "vacancy",
-        note: "Advertisement 45/2083/84, first published 30 Kartik 2083. Written objective exam. Fee Rs 1,000. Forms opened 7 Mangsir 2083. Regular deadline 7 Poush 2083, double fee until 14 Poush 2083. You must be 18 by the regular deadline. Bachelor's degree plus the training in Rule 9, except a bachelor's in science, mathematics, English, accounts, computer, civil engineering, electrical engineering, animal husbandry or crop science. Apply only on license.tsc.gov.np.",
+        note,
       },
       today,
     ),
   );
+}
+
+function hospitalPosts(today: string): Vacancy[] {
+  return [
+    stamp(
+      {
+        id: "pahs-2026-11-23",
+        sourceId: "hospital",
+        source: "Government hospitals",
+        title: "Assistant professor and lecturer posts",
+        titleNp: "सहप्राध्यापक तथा उपप्राध्यापक",
+        organization: "Patan Academy of Health Sciences (Patan Hospital)",
+        post: "Assistant Professor and Lecturer",
+        level: "Faculty, performance contract",
+        category: "medical",
+        province: "Bagmati",
+        deadlineBs: "2083-08-14",
+        publishedLabel: "23 November 2026",
+        href: "https://web.pahs.edu.np/vacancy-announcement-first-date-of-publication-23-november-2026/",
+        applyUrl: "https://www.pahs.edu.np/",
+        kind: "vacancy",
+        note: "Patan Hospital’s own notice. Apply by 30 November 2026 at the registrar’s office, Lagankhel, or with the form from pahs.edu.np. The notice lists assistant professor posts in urology, GI surgery, paediatric critical care, obstetrics and gynaecology, neurology, internal medicine, gastroenterology, haematology, endocrinology, palliative care, general practice, orthopaedics and ophthalmology, plus lecturer posts in cardiology, orthopaedics, paediatric ophthalmology, psychiatry, geriatric medicine, medical oncology, ENT and adult-health nursing. It does not print a seat count.",
+      },
+      today,
+    ),
+  ];
+}
+
+export function extraBundle(today: string): { sources: SourceHealth[]; items: Vacancy[] } {
+  const items: Vacancy[] = [];
 
   for (const post of NTC_POSTS) {
     items.push(
@@ -824,6 +862,8 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
     ...karnaliPosts.map((item) => stamp(item, today)),
     ...koshiPosts.map((item) => stamp(item, today)),
     ...provinceDoors.map((item) => stamp(item, today)),
+    ...localPosts(today),
+    ...hospitalPosts(today),
   );
 
   for (const bank of CLASS_A_BANKS) {
@@ -852,6 +892,8 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
     { id: "adbl", name: "Agricultural Development Bank", homepage: ADBL_HOME, ok: true, count: count("adbl") },
     { id: "nbl", name: "Nepal Bank Limited", homepage: NBL_JOBS, ok: true, count: count("nbl") },
     { id: "ppsc", name: "Province public service commissions", homepage: "https://ppsc.karnali.gov.np/", ok: true, count: count("ppsc") },
+    { id: "local", name: "Municipalities and rural municipalities", homepage: "https://www.bhumikasthanmun.gov.np/", ok: true, count: count("local") },
+    { id: "hospital", name: "Government hospitals", homepage: "https://web.pahs.edu.np/opportunity/", ok: true, count: count("hospital") },
     { id: "banks", name: "Other A-class banks", homepage: "https://www.nrb.org.np/", ok: true, count: count("banks") },
     { id: "ntc", name: "Nepal Telecom", homepage: NTC_HOME, ok: true, count: count("ntc") },
     { id: "nea", name: "Nepal Electricity Authority", homepage: "https://www.nea.org.np/", ok: true, count: count("nea") },
