@@ -5,18 +5,10 @@ import { CATEGORY_LABEL, CATEGORY_ORDER } from "@/lib/categories";
 import { refreshBoard } from "@/lib/board.functions";
 import { formatBs } from "@/lib/bs";
 import { matchSyllabus } from "@/lib/syllabus";
-import type { Board, OfficeGroup, PostCategory, SourceId, Vacancy, VacancyStatus } from "@/lib/vacancies";
-import { OFFICE_GROUPS, SOURCE_FILTERS } from "@/lib/vacancies";
+import type { Board, OfficeGroup, PostCategory, Vacancy, VacancyStatus } from "@/lib/vacancies";
+import { OFFICE_GROUPS } from "@/lib/vacancies";
 
 type View = "all" | "open" | "closed" | "notices" | "posts";
-
-const VIEWS: { id: View; label: string }[] = [
-  { id: "open", label: "Accepting now" },
-  { id: "closed", label: "Closed" },
-  { id: "posts", label: "By post" },
-  { id: "notices", label: "Notices" },
-  { id: "all", label: "Everything" },
-];
 
 function statusLabel(item: Vacancy): string {
   if (item.status === "open") {
@@ -90,7 +82,6 @@ function searchBlob(item: Vacancy): string {
 export function VacancyBoard({ initial }: { initial: Board }) {
   const [board, setBoard] = useState(initial);
   const [view, setView] = useState<View>("open");
-  const [source, setSource] = useState<SourceId | "all">("all");
   const [place, setPlace] = useState<OfficeGroup | "all">("all");
   const [category, setCategory] = useState<PostCategory | "all">("all");
   const [query, setQuery] = useState("");
@@ -136,7 +127,7 @@ export function VacancyBoard({ initial }: { initial: Board }) {
       else if (row.notice > 0) aside.set(name, `${row.notice} notices`);
     }
     return { shownHere, aside };
-  }, [board.items, query, category, view, soonOnly, place, source]);
+  }, [board.items, query, category, view, soonOnly, place]);
 
   function inProvince(item: Vacancy): boolean {
     if (province === "all") return true;
@@ -144,7 +135,6 @@ export function VacancyBoard({ initial }: { initial: Board }) {
   }
 
   function inPlace(item: Vacancy): boolean {
-    if (source !== "all") return item.sourceId === source;
     if (place === "all") return true;
     const group = OFFICE_GROUPS.find((entry) => entry.id === place);
     return group ? group.sources.includes(item.sourceId) : true;
@@ -171,7 +161,7 @@ export function VacancyBoard({ initial }: { initial: Board }) {
       map.set(key, (map.get(key) ?? 0) + 1);
     }
     return map;
-  }, [board.items, query, source, view, soonOnly, province, place, category]);
+  }, [board.items, query, view, soonOnly, province, place]);
 
   const shown = useMemo(() => {
     const needle = query.trim().toLowerCase();
@@ -183,10 +173,12 @@ export function VacancyBoard({ initial }: { initial: Board }) {
       if (!needle) return true;
       return searchBlob(item).includes(needle);
     });
-  }, [board.items, category, query, source, view, soonOnly, province, place]);
+  }, [board.items, category, query, view, soonOnly, province, place]);
 
   const page = shown.slice(0, visible);
   const grouped = view === "posts" || view === "closed";
+  const filtered =
+    place !== "all" || province !== "all" || category !== "all" || query.trim() !== "" || soonOnly || view !== "open";
 
   const groups = useMemo(() => {
     if (!grouped) return [];
@@ -294,29 +286,20 @@ export function VacancyBoard({ initial }: { initial: Board }) {
         />
 
         <section className="mt-8 rounded-3xl border border-line bg-card p-3 shadow-(--shadow-rest) sm:p-4" id="board">
-          <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-            <div
-              className="chip-row -mx-1 flex gap-1 overflow-x-auto rounded-full bg-paper p-1"
-              role="tablist"
-              aria-label="What to show"
-            >
-              {VIEWS.map((item) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={view === item.id && !soonOnly}
-                  onClick={() => pickView(item.id)}
-                  className={
-                    view === item.id && !soonOnly
-                      ? "min-h-11 shrink-0 rounded-full bg-ink px-4 text-sm font-medium text-card"
-                      : "min-h-11 shrink-0 rounded-full px-4 text-sm font-medium text-ink"
-                  }
-                >
-                  {item.label}
-                </button>
-              ))}
-            </div>
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+            <label className="relative block min-w-0 flex-1">
+              <span className="sr-only">Search posts and notices</span>
+              <Search className="pointer-events-none absolute top-3.5 left-3 size-4 text-muted" aria-hidden="true" />
+              <input
+                value={query}
+                onChange={(event) => {
+                  setQuery(event.target.value);
+                  resetPage();
+                }}
+                placeholder="Search post, office, or province"
+                className="min-h-11 w-full rounded-lg border border-line bg-paper pr-4 pl-10 text-base text-ink outline-none placeholder:text-muted focus:border-crimson"
+              />
+            </label>
             <button
               type="button"
               onClick={onRefresh}
@@ -324,23 +307,9 @@ export function VacancyBoard({ initial }: { initial: Board }) {
               className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-line bg-paper px-4 text-sm font-medium text-ink transition-opacity duration-150 disabled:opacity-60"
             >
               <RefreshCw className={pending ? "size-4 animate-spin" : "size-4"} aria-hidden="true" />
-              {pending ? "Updating" : "Refresh from source"}
+              {pending ? "Updating" : "Refresh"}
             </button>
           </div>
-
-          <label className="relative mt-3 block min-w-0">
-            <span className="sr-only">Search posts and notices</span>
-            <Search className="pointer-events-none absolute top-3.5 left-3 size-4 text-muted" aria-hidden="true" />
-            <input
-              value={query}
-              onChange={(event) => {
-                setQuery(event.target.value);
-                resetPage();
-              }}
-              placeholder="Search post, office, province, or advertisement number"
-              className="min-h-11 w-full rounded-lg border border-line bg-paper pr-4 pl-10 text-base text-ink outline-none placeholder:text-muted focus:border-crimson"
-            />
-          </label>
 
           <div className="chip-row -mx-3 mt-3 flex gap-2 overflow-x-auto px-3 pb-1" aria-label="Post category">
             <Chip
@@ -366,11 +335,10 @@ export function VacancyBoard({ initial }: { initial: Board }) {
 
           <div className="chip-row -mx-3 mt-3 flex gap-2 overflow-x-auto px-3 pb-1" aria-label="Kind of office">
             <Chip
-              active={place === "all" && source === "all"}
+              active={place === "all"}
               label="All offices"
               onClick={() => {
                 setPlace("all");
-                setSource("all");
                 resetPage();
               }}
             />
@@ -380,37 +348,12 @@ export function VacancyBoard({ initial }: { initial: Board }) {
                 active={place === group.id}
                 label={group.label}
                 onClick={() => {
-                  setPlace(group.id);
-                  setSource("all");
+                  setPlace(place === group.id ? "all" : group.id);
                   resetPage();
                 }}
               />
             ))}
           </div>
-
-          {place !== "all" && OFFICE_GROUPS.find((group) => group.id === place)!.sources.length > 1 ? (
-            <div className="chip-row -mx-3 mt-2 flex gap-2 overflow-x-auto px-3 pb-1" aria-label="Office">
-              <Chip
-                active={source === "all"}
-                label="All in this group"
-                onClick={() => {
-                  setSource("all");
-                  resetPage();
-                }}
-              />
-              {OFFICE_GROUPS.find((group) => group.id === place)!.sources.map((id) => (
-                <Chip
-                  key={id}
-                  active={source === id}
-                  label={SOURCE_FILTERS.find((item) => item.id === id)?.label ?? id}
-                  onClick={() => {
-                    setSource(id);
-                    resetPage();
-                  }}
-                />
-              ))}
-            </div>
-          ) : null}
 
           <p className="mt-3 text-sm text-muted">
             <span className="num">{shown.length}</span> shown
@@ -419,6 +362,22 @@ export function VacancyBoard({ initial }: { initial: Board }) {
             {view === "closed" ? " · closed posts grouped by category" : ""}
             {province !== "all" ? ` · ${province}` : ""}
             {place !== "all" ? ` · ${OFFICE_GROUPS.find((group) => group.id === place)?.label}` : ""}
+            {filtered ? (
+              <button
+                type="button"
+                onClick={() => {
+                  setProvince("all");
+                  setPlace("all");
+                  setCategory("all");
+                  setQuery("");
+                  setSoonOnly(false);
+                  pickView("open");
+                }}
+                className="ml-2 font-medium text-crimson"
+              >
+                Clear
+              </button>
+            ) : null}
             {" · "}read {whenFetched(board.fetchedAt)} NPT
             {refreshError ? ` · ${refreshError}` : ""}
           </p>
@@ -446,7 +405,6 @@ export function VacancyBoard({ initial }: { initial: Board }) {
             onClear={() => {
               setProvince("all");
               setPlace("all");
-              setSource("all");
               setCategory("all");
               setQuery("");
               setSoonOnly(false);

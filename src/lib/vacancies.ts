@@ -3,9 +3,6 @@ export type SourceId =
   | "ppsc"
   | "tsc"
   | "nrb"
-  | "rbb"
-  | "adbl"
-  | "nbl"
   | "banks"
   | "ntc"
   | "nea"
@@ -85,21 +82,19 @@ export const SOURCE_FILTERS: { id: SourceId; label: string }[] = [
   { id: "tsc", label: "Teachers" },
   { id: "local", label: "Municipalities" },
   { id: "hospital", label: "Hospitals" },
+  { id: "banks", label: "A-class banks" },
   { id: "nrb", label: "Nepal Rastra Bank" },
-  { id: "rbb", label: "Rastriya Banijya Bank" },
-  { id: "adbl", label: "ADBL" },
-  { id: "nbl", label: "Nepal Bank" },
-  { id: "banks", label: "Other A-class banks" },
   { id: "ntc", label: "Nepal Telecom" },
   { id: "nea", label: "Nepal Electricity Authority" },
 ];
 
-export type OfficeGroup = "commission" | "local" | "hospital" | "bank" | "company";
+export type OfficeGroup = "commission" | "local" | "hospital" | "bank" | "nrb" | "company";
 
 export const OFFICE_GROUPS: { id: OfficeGroup; label: string; sources: SourceId[] }[] = [
   { id: "commission", label: "Commissions", sources: ["psc", "ppsc", "tsc"] },
   { id: "local", label: "Municipalities", sources: ["local"] },
   { id: "hospital", label: "Hospitals", sources: ["hospital"] },
-  { id: "bank", label: "Banks", sources: ["nrb", "rbb", "adbl", "nbl", "banks"] },
+  { id: "bank", label: "A-class banks", sources: ["banks"] },
+  { id: "nrb", label: "Rastra Bank", sources: ["nrb"] },
   { id: "company", label: "Telecom and power", sources: ["ntc", "nea"] },
 ];

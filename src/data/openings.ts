@@ -124,30 +124,6 @@ const NTC_POSTS: {
   },
 ];
 
-const CLASS_A_BANKS: { slug: string; name: string; href: string }[] = [
-  { slug: "nabil", name: "Nabil Bank", href: "https://www.nabilbank.com/career" },
-  {
-    slug: "nimb",
-    name: "Nepal Investment Mega Bank",
-    href: "https://www.nimb.com.np/personal-banking/career",
-  },
-  { slug: "scb", name: "Standard Chartered Bank Nepal", href: "https://www.sc.com/np/" },
-  { slug: "hbl", name: "Himalayan Bank", href: "https://himalayanbank.com/" },
-  { slug: "nsbi", name: "Nepal SBI Bank", href: "https://www.nepalsbi.com.np/" },
-  { slug: "ebl", name: "Everest Bank", href: "https://everestbankltd.com/" },
-  { slug: "nica", name: "NIC Asia Bank", href: "https://www.nicasiabank.com/" },
-  { slug: "mbl", name: "Machhapuchchhre Bank", href: "https://www.machbank.com/" },
-  { slug: "kbl", name: "Kumari Bank", href: "https://www.kumaribank.com/" },
-  { slug: "lsb", name: "Laxmi Sunrise Bank", href: "https://www.laxmisunrise.com/" },
-  { slug: "sbl", name: "Siddhartha Bank", href: "https://www.siddharthabank.com/" },
-  { slug: "gime", name: "Global IME Bank", href: "https://www.globalimebank.com/" },
-  { slug: "cbil", name: "Citizens Bank International", href: "https://www.ctznbank.com/" },
-  { slug: "pcbl", name: "Prime Commercial Bank", href: "https://www.primebank.com.np/" },
-  { slug: "nmb", name: "NMB Bank", href: "https://www.nmb.com.np/" },
-  { slug: "prabhu", name: "Prabhu Bank", href: "https://www.prabhubank.com/" },
-  { slug: "sanima", name: "Sanima Bank", href: "https://www.sanimabank.com/" },
-];
-
 const NRB_DEADLINE = "2083-08-17";
 const NRB_DOUBLE = "2083-08-24";
 const NRB_NOTICE = "https://www.nrb.org.np/category/notices/";
@@ -437,7 +413,7 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
     ["Senior Assistant (Information Technology)", "वरिष्ठ सहायक (सूचना प्रविधि)", "Level 4", 17, "it"],
   ].map(([title, titleNp, level, openings, category], index) => ({
     id: `rbb-2082-83-${index + 1}`,
-    sourceId: "rbb" as const,
+    sourceId: "banks" as const,
     source: "Rastriya Banijya Bank",
     title: title as string,
     titleNp: titleNp as string,
@@ -458,7 +434,7 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
 
   rbbPosts.push({
     id: "rbb-level4-2082-83",
-    sourceId: "rbb",
+    sourceId: "banks",
     source: "Rastriya Banijya Bank",
     title: "Assistant and Assistant (Cash), Level 4",
     titleNp: "सहायक तथा सहायक (क्यास), तह ४",
@@ -479,7 +455,7 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
   const adblPosts: Seed[] = [
     {
       id: "adbl-12",
-      sourceId: "adbl",
+      sourceId: "banks",
       source: "Agricultural Development Bank",
       title: "Branch Manager",
       titleNp: "शाखा प्रमुख",
@@ -498,7 +474,7 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
     },
     {
       id: "adbl-13",
-      sourceId: "adbl",
+      sourceId: "banks",
       source: "Agricultural Development Bank",
       title: "Business Officer",
       titleNp: "व्यवसाय अधिकृत",
@@ -516,7 +492,7 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
     },
     {
       id: "adbl-14",
-      sourceId: "adbl",
+      sourceId: "banks",
       source: "Agricultural Development Bank",
       title: "Account Officer (CA / ACCA)",
       titleNp: "लेखा अधिकृत",
@@ -548,7 +524,7 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
   for (const [code, province, provinceNp] of adblProvinces) {
     adblPosts.push({
       id: `adbl-${code}`,
-      sourceId: "adbl",
+      sourceId: "banks",
       source: "Agricultural Development Bank",
       title: `Accountant — ${province}`,
       titleNp: `लेखापाल (${provinceNp})`,
@@ -636,7 +612,7 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
       province: "Lumbini",
     },
   ].map((post) => ({
-    sourceId: "nbl" as const,
+    sourceId: "banks" as const,
     source: "Nepal Bank Limited",
     organization: "Nepal Bank Limited",
     post: post.title,
@@ -866,35 +842,13 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
     ...hospitalPosts(today),
   );
 
-  for (const bank of CLASS_A_BANKS) {
-    items.push(
-      stamp(
-        {
-          id: `bank-page-${bank.slug}`,
-          sourceId: "banks",
-          source: "A-class banks",
-          title: `${bank.name} career page`,
-          organization: bank.name,
-          category: "other",
-          href: bank.href,
-          kind: "notice",
-          note: "Private A-class bank. Openings change on the bank's own page.",
-        },
-        today,
-      ),
-    );
-  }
-
   const count = (id: SourceId) => items.filter((item) => item.sourceId === id).length;
   const sources: SourceHealth[] = [
     { id: "nrb", name: "Nepal Rastra Bank", homepage: "https://www.nrb.org.np/", ok: true, count: count("nrb") },
-    { id: "rbb", name: "Rastriya Banijya Bank", homepage: RBB_NOTICE, ok: true, count: count("rbb") },
-    { id: "adbl", name: "Agricultural Development Bank", homepage: ADBL_HOME, ok: true, count: count("adbl") },
-    { id: "nbl", name: "Nepal Bank Limited", homepage: NBL_JOBS, ok: true, count: count("nbl") },
+    { id: "banks", name: "A-class banks", homepage: "https://www.rbb.com.np/career", ok: true, count: count("banks") },
     { id: "ppsc", name: "Province public service commissions", homepage: "https://ppsc.karnali.gov.np/", ok: true, count: count("ppsc") },
     { id: "local", name: "Municipalities and rural municipalities", homepage: "https://www.bhumikasthanmun.gov.np/", ok: true, count: count("local") },
     { id: "hospital", name: "Government hospitals", homepage: "https://web.pahs.edu.np/opportunity/", ok: true, count: count("hospital") },
-    { id: "banks", name: "Other A-class banks", homepage: "https://www.nrb.org.np/", ok: true, count: count("banks") },
     { id: "ntc", name: "Nepal Telecom", homepage: NTC_HOME, ok: true, count: count("ntc") },
     { id: "nea", name: "Nepal Electricity Authority", homepage: "https://www.nea.org.np/", ok: true, count: count("nea") },
   ];
