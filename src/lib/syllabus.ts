@@ -48,9 +48,108 @@ function fold(value: string): string {
     .trim();
 }
 
-function syllabus(publisher: string, indexUrl: string, url: string, label: string, english: string[]): Syllabus {
-  return { publisher, indexUrl, papers: [{ label, url }], english };
+function syllabus(
+  publisher: string,
+  indexUrl: string,
+  url: string,
+  label: string,
+  english: string[],
+  notes?: string[],
+): Syllabus {
+  return { publisher, indexUrl, papers: [{ label, url }], english, notes };
 }
+
+const NRB_WINDOW =
+  "Still open. 17 Mangsir 2083 is the last day at the normal fee. Double fee runs to 24 Mangsir. Apply on jobs.nrb.org.np.";
+
+const NRB_NOTES: Record<string, string[]> = {
+  "nrb-11-2083": [
+    NRB_WINDOW,
+    "Open the Assistant Director syllabus dated 16 October 2026. Do not study the accounts, law, or information-technology file.",
+    "The advertisement asks for a master’s in economics, management, or public administration. Revise that subject to officer depth.",
+    "Read the exam scheme on the first pages of the file (marks, pass mark, question type) before the topic list, then take the headings in the order they are printed.",
+  ],
+  "nrb-12-2083": [
+    NRB_WINDOW,
+    "Open the accounts-and-audit syllabus, not the general administration file.",
+    "The qualification is CA, ACCA, or CPA. Revise the accounting, audit, and Nepal law topics that this file names, in the file’s order.",
+    "Start with the exam scheme on the first pages so you know which paper those topics sit in.",
+  ],
+  "nrb-13-2083": [
+    NRB_WINDOW,
+    "Open the commercial-law syllabus only.",
+    "The advertisement accepts a master’s in law, or a master’s in economics, management, or public administration plus a bachelor’s in law.",
+    "Study the headings in the commercial-law file. The administration syllabus is a different exam.",
+  ],
+  "nrb-14-2083": [
+    NRB_WINDOW,
+    "Open the information-technology syllabus, not the cyber-security file.",
+    "The degree named on the advertisement is computer, information technology, or electronics and communication.",
+    "Read the exam scheme first, then the technical headings in the order the file prints them.",
+  ],
+  "nrb-15-2083": [
+    NRB_WINDOW,
+    "Open the Assistant syllabus dated 1 Kartik 2082.",
+    "You need 10+2 and a valid Lok Sewa pre-qualification certificate before the form will be accepted.",
+    "Read the exam scheme, then the general paper, then the service paper, in the order the file prints them. The fee on the notice is Rs 800, plus Rs 300 for each extra group.",
+  ],
+};
+
+const KAR_WINDOW =
+  "Still open on double fee until 21 Mangsir 2083. The preliminary exam is 26 Poush 2083. Apply at ppsconline.karnali.gov.np.";
+
+const KAR_NOTES: Record<string, string[]> = {
+  "karnali-admin-asst": [
+    KAR_WINDOW,
+    "Use the administration-and-accounts PDF. It covers both the administration assistant and the accounts assistant, 4th level.",
+    "Study order: the exam scheme on the first pages, then the general-administration units, and only the accounts units if the scheme puts them in your paper.",
+  ],
+  "karnali-accounts-asst": [
+    KAR_WINDOW,
+    "Use the same administration-and-accounts PDF as the administration assistant.",
+    "Study order: the exam scheme, then the accounts units the file assigns to this post. Do not switch to the agriculture or health file.",
+  ],
+  "karnali-jta": [
+    KAR_WINDOW,
+    "Use the agriculture PDF, not the health or engineering file.",
+    "The file’s groups are crop protection, crop development, horticulture, extension, soil science, and agricultural economics. Study them in that printed order.",
+  ],
+  "karnali-jah": [
+    KAR_WINDOW,
+    "This is the junior animal-health technician paper. It is not the crop and horticulture file and not the nurse file.",
+    "On the commission’s 4th-level list, open the row that names animal health, then study that PDF from the exam scheme forward.",
+  ],
+  "karnali-livestock": [
+    KAR_WINDOW,
+    "This is the junior livestock-service paper, not the crop file.",
+    "On the 4th-level list, open the row that names livestock, then study that PDF from the exam scheme forward.",
+  ],
+  "karnali-amin": [
+    KAR_WINDOW,
+    "Amin sits on the technical list. The linked civil and sanitary file is the nearest published paper. Confirm the surveyor row on the 4th-level list before you revise from it.",
+    "If the list names a separate survey syllabus, study that file instead.",
+  ],
+  "karnali-sub-eng": [
+    KAR_WINDOW,
+    "Use the civil, sanitary, and water-supply technician PDF.",
+    "Study order: exam scheme, then the civil units, then sanitary and water-supply units as the file splits them.",
+  ],
+  "karnali-wss": [
+    KAR_WINDOW,
+    "Use the same civil, sanitary, and water-supply PDF as the assistant sub-engineer.",
+    "After the exam scheme, spend the time on the water-supply and sanitation units the file assigns to this post.",
+  ],
+  "karnali-anm": [
+    KAR_WINDOW,
+    "Use the auxiliary-nurse-midwife PDF: general nursing and public or community health nursing.",
+    "Study order: exam scheme, then the general-nursing units, then the community-nursing units.",
+  ],
+  "karnali-ahw": [
+    KAR_WINDOW,
+    "Use the auxiliary-health-worker PDF, health inspection group. Do not revise from the nurse file.",
+    "Study order: exam scheme, then the health-inspection units in the order the file prints them.",
+  ],
+};
 
 const NTC_TAIL =
   "Nepal Telecom prints the unit list in the PDF. These English lines are the exam shape taken from that file, not a substitute for it.";
@@ -248,6 +347,7 @@ function provinceSyllabus(id: string): Syllabus | undefined {
         "Karnali’s published 4th-level list has a crop and horticulture file, and separate health files. Animal health and livestock are not those crop papers.",
         "Open the commission’s 4th-level syllabus list and take the row that names this post. The list is the official source.",
       ],
+      KAR_NOTES[id],
     );
   }
   const row = ORG[id];
@@ -256,7 +356,7 @@ function provinceSyllabus(id: string): Syllabus | undefined {
     ...(PROVINCE_ENGLISH[id] ?? [row.note ?? "Official syllabus published by the province commission."]),
     "Study the commission PDF. This English reading names the post and the service. It does not rewrite the Nepali units.",
   ];
-  return { publisher: row.publisher, indexUrl: row.indexUrl, papers: row.papers, english };
+  return { publisher: row.publisher, indexUrl: row.indexUrl, papers: row.papers, english, notes: KAR_NOTES[id] };
 }
 
 function nrb(id: string): Syllabus | undefined {
@@ -275,6 +375,7 @@ function nrb(id: string): Syllabus | undefined {
         "The bank’s current open-competition file for this post is the 16 October 2026 syllabus.",
         ...common,
       ],
+      NRB_NOTES[id],
     );
   }
   if (id === "nrb-12-2083") {
@@ -282,28 +383,35 @@ function nrb(id: string): Syllabus | undefined {
       "Assistant Director (accounts and audit), officer third. Qualification on the advertisement is CA, ACCA or CPA.",
       "Use the bank’s accounts-and-audit open-competition syllabus, not the general administration file.",
       ...common,
-    ]);
+    ],
+    NRB_NOTES[id]);
   }
   if (id === "nrb-13-2083") {
     return syllabus("Nepal Rastra Bank", NRB_INDEX, NRB_LAW, "Commercial law syllabus", [
       "Assistant Director (commercial law), officer third.",
       "Use the bank’s commercial-law open-competition syllabus.",
       ...common,
-    ]);
+    ],
+    NRB_NOTES[id],
+  );
   }
   if (id === "nrb-14-2083") {
     return syllabus("Nepal Rastra Bank", NRB_INDEX, NRB_IT, "Information technology syllabus", [
       "Assistant Director (information technology), officer third.",
       "Use the bank’s information-technology open-competition syllabus, not the cyber-security file unless the advertisement names that group.",
       ...common,
-    ]);
+    ],
+    NRB_NOTES[id],
+  );
   }
   if (id === "nrb-15-2083") {
     return syllabus("Nepal Rastra Bank", NRB_INDEX, NRB_ASSISTANT, "Assistant syllabus", [
       "Assistant, assistant second. The bank’s open-competition syllabus is dated 1 Kartik 2082 (17 November 2025).",
       "The advertisement also requires a valid Lok Sewa pre-qualification certificate.",
       ...common,
-    ]);
+    ],
+    NRB_NOTES[id],
+  );
   }
   return undefined;
 }
@@ -371,6 +479,13 @@ function closedBank(item: Vacancy): Syllabus | undefined {
         "Officer and assistant technical syllabi approved in 2080 use two stages: a written exam of 200 marks, then an interview of 30.",
         "The first paper starts with general knowledge and an IQ section, then the service subject. Pick the level that matches this advertisement.",
       ],
+      item.id === "nea-open-2083-84"
+        ? [
+            "Last day. The double-fee window ends 17 Mangsir 2083. Apply at career.nea.org.np.",
+            "Open the open-competition syllabus shelf and take the file for your service and level, not the internal-promotion shelf.",
+            "Study order: the exam scheme (written exam of 200, then an interview of 30), then the general-knowledge and IQ section, then the service subject.",
+          ]
+        : undefined,
     );
   }
   return undefined;
@@ -423,9 +538,39 @@ function pscMatch(item: Vacancy): Syllabus | undefined {
     indexUrl: PSC_INDEX,
     papers: course.papers.map((paper) => ({ label: paper.label, url: paper.url })),
     english,
+    notes: [
+      "Study the Lok Sewa PDF for this post. The English lines name the paper. They are not the unit list.",
+      "Start with the exam scheme on the first pages: full marks, pass marks, and whether the paper is multiple choice or long answer.",
+      "Then revise the topic headings in the order the file prints them. Answer in the language the paper allows.",
+    ],
   };
 }
 
+function bhumi(item: Vacancy): Syllabus | undefined {
+  if (!item.id.startsWith("bhumi-")) return undefined;
+  const subject: Record<string, string> = {
+    "bhumi-pho": "Revise bachelor’s public health: primary health care, epidemiology, health management, and the council registration the notice requires.",
+    "bhumi-sn": "Revise the PCL nursing curriculum, especially ward procedures and the Nepal Nursing Council registration named on the notice.",
+    "bhumi-school-nurse": "Revise PCL nursing with the school-health part: child health, immunisation, first aid, and health education.",
+    "bhumi-surveyor": "Revise the survey diploma: chain and compass, levelling, area, and map reading. The notice is assistant 5th, advertisement 05/083/084.",
+    "bhumi-radio": "Revise the radiography diploma: positioning, radiation safety, and darkroom or digital workflow, plus the council registration.",
+    "bhumi-watch": "There is no academic syllabus. Read the municipal notice for age, documents, and the unclassified post conditions.",
+    "bhumi-helper": "There is no academic syllabus. Read the municipal notice for the office-helper documents and the unclassified post conditions.",
+  };
+  return syllabus(
+    "Bhumikasthan Municipality",
+    "https://www.bhumikasthanmun.gov.np/content/78/information-regarding-the-recruitment-of-employees-in/",
+    "https://www.bhumikasthanmun.gov.np/content/78/information-regarding-the-recruitment-of-employees-in/",
+    "Municipal contract notice",
+    ["Service-contract notice of 9 Mangsir 2083. This is not a Lok Sewa syllabus."],
+    [
+      "Still open until 23 Mangsir 2083. Apply in person at the municipal office, Nuwakot, Arghakhanchi. The form is on the municipality site.",
+      subject[item.id] ?? "Read the post row on the municipal notice and revise only that qualification.",
+      "Take citizenship, the education certificates the notice names, and council registration where the post asks for it.",
+    ],
+  );
+}
+
 export function matchSyllabus(item: Vacancy): Syllabus | undefined {
-  return provinceSyllabus(item.id) ?? nrb(item.id) ?? ntc(item.id) ?? closedBank(item) ?? pscMatch(item);
+  return provinceSyllabus(item.id) ?? nrb(item.id) ?? ntc(item.id) ?? closedBank(item) ?? pscMatch(item) ?? bhumi(item);
 }

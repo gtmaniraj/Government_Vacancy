@@ -474,11 +474,15 @@ export function VacancyBoard({ initial }: { initial: Board }) {
 function SyllabusBlock({ item }: { item: Vacancy }) {
   const syllabus = matchSyllabus(item);
   if (!syllabus) return null;
+  const open = item.status === "open" || item.status === "double";
+  const lines = open && syllabus.notes?.length ? syllabus.notes : syllabus.english;
   return (
     <div className="mt-4 border-l-2 border-blush py-0.5 pl-3">
-      <p className="text-xs font-semibold text-muted">Syllabus in English · {syllabus.publisher}</p>
+      <p className="text-xs font-semibold text-muted">
+        {open && syllabus.notes?.length ? "Study notes" : "Syllabus in English"} · {syllabus.publisher}
+      </p>
       <ul className="mt-2 space-y-1 text-sm leading-relaxed">
-        {syllabus.english.map((line) => (
+        {lines.map((line) => (
           <li key={line}>{line}</li>
         ))}
       </ul>

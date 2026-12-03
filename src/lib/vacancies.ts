@@ -57,6 +57,7 @@ export type Syllabus = {
   indexUrl: string;
   papers: SyllabusPaper[];
   english: string[];
+  notes?: string[];
 };
 
 export type SourceHealth = {
