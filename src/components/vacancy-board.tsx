@@ -1,14 +1,16 @@
 import { useMemo, useState } from "react";
 import { ExternalLink, RefreshCw, Search } from "lucide-react";
 import { NepalMap, type ProvinceId } from "@/components/nepal-map";
+import { StudyRoom } from "@/components/study-room";
 import { CATEGORY_LABEL, CATEGORY_ORDER } from "@/lib/categories";
 import { refreshBoard } from "@/lib/board.functions";
 import { formatBs } from "@/lib/bs";
+import { studyGuide } from "@/lib/study-notes";
 import { matchSyllabus } from "@/lib/syllabus";
 import type { Board, OfficeGroup, PostCategory, Vacancy, VacancyStatus } from "@/lib/vacancies";
 import { OFFICE_GROUPS } from "@/lib/vacancies";
 
-type View = "all" | "open" | "closed" | "notices" | "posts";
+type View = "all" | "open" | "closed" | "notices" | "posts" | "study";
 
 function statusLabel(item: Vacancy): string {
   if (item.status === "open") {
@@ -143,6 +145,7 @@ export function VacancyBoard({ initial }: { initial: Board }) {
   function matchesView(item: Vacancy): boolean {
     if (soonOnly && !isClosingSoon(item)) return false;
     if (view === "open" && item.status !== "open" && item.status !== "double") return false;
+    if (view === "study" && (item.status !== "open" && item.status !== "double" || !studyGuide(item.id))) return false;
     if (view === "closed" && item.status !== "closed") return false;
     if (view === "notices" && item.status !== "notice") return false;
     if (view === "posts" && item.kind !== "vacancy") return false;
@@ -178,7 +181,7 @@ export function VacancyBoard({ initial }: { initial: Board }) {
   const page = shown.slice(0, visible);
   const grouped = view === "posts" || view === "closed";
   const filtered =
-    place !== "all" || province !== "all" || category !== "all" || query.trim() !== "" || soonOnly || view !== "open";
+    place !== "all" || province !== "all" || category !== "all" || query.trim() !== "" || soonOnly || (view !== "open" && view !== "study");
 
   const groups = useMemo(() => {
     if (!grouped) return [];
@@ -235,13 +238,49 @@ export function VacancyBoard({ initial }: { initial: Board }) {
 
       <main className="mx-auto max-w-6xl px-4 py-8">
         <section className="max-w-2xl">
-          <h1 className="font-display text-4xl leading-tight sm:text-5xl">Open posts, in English.</h1>
+          <div className="chip-row -mx-1 flex gap-1 overflow-x-auto rounded-full bg-paper p-1" role="tablist" aria-label="Section">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={view !== "study"}
+              onClick={() => pickView("open")}
+              className={
+                view !== "study"
+                  ? "min-h-11 shrink-0 rounded-full bg-ink px-4 text-sm font-medium text-card"
+                  : "min-h-11 shrink-0 rounded-full px-4 text-sm font-medium text-ink"
+              }
+            >
+              Vacancies
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={view === "study"}
+              onClick={() => {
+                setView("study");
+                setSoonOnly(false);
+                resetPage();
+              }}
+              className={
+                view === "study"
+                  ? "min-h-11 shrink-0 rounded-full bg-ink px-4 text-sm font-medium text-card"
+                  : "min-h-11 shrink-0 rounded-full px-4 text-sm font-medium text-ink"
+              }
+            >
+              Study notes
+            </button>
+          </div>
+          <h1 className="mt-4 font-display text-4xl leading-tight sm:text-5xl">
+            {view === "study" ? "Read the notes here." : "Open posts, in English."}
+          </h1>
           <p className="mt-3 text-base leading-relaxed text-muted">
-            Lok Sewa, province commissions, the teaching licence and A-class banks. The Nepali title
-            stays under the English line. This desk does not take applications.
+            {view === "study"
+              ? "A reading page for every post that is still open. Search if you want one office or one subject."
+              : "Lok Sewa, province commissions, the teaching licence and A-class banks. The Nepali title stays under the English line. This desk does not take applications."}
           </p>
         </section>
 
+        {view === "study" ? null : (
         <section className="mt-8 grid grid-cols-2 gap-3 lg:grid-cols-4">
           <Stat
             label="Accepting applications"
@@ -273,7 +312,9 @@ export function VacancyBoard({ initial }: { initial: Board }) {
             onClick={() => pickView("notices")}
           />
         </section>
+        )}
 
+        {view === "study" ? null : (
         <NepalMap
           selected={province}
           counts={provinceCounts.shownHere}
@@ -284,6 +325,7 @@ export function VacancyBoard({ initial }: { initial: Board }) {
             document.getElementById("board")?.scrollIntoView({ behavior: "smooth", block: "start" });
           }}
         />
+        )}
 
         <section className="mt-8 rounded-3xl border border-line bg-card p-3 shadow-(--shadow-rest) sm:p-4" id="board">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -358,7 +400,7 @@ export function VacancyBoard({ initial }: { initial: Board }) {
           <p className="mt-3 text-sm text-muted">
             <span className="num">{shown.length}</span> shown
             {soonOnly ? " · closing within 7 days" : ""}
-            {view === "posts" && !soonOnly ? " · grouped by the kind of post" : ""}
+            {view === "study" ? " · study notes you can read here" : ""}
             {view === "closed" ? " · closed posts grouped by category" : ""}
             {province !== "all" ? ` · ${province}` : ""}
             {place !== "all" ? ` · ${OFFICE_GROUPS.find((group) => group.id === place)?.label}` : ""}
@@ -395,7 +437,9 @@ export function VacancyBoard({ initial }: { initial: Board }) {
           </ul>
         ) : null}
 
-        {shown.length === 0 ? (
+        {view === "study" ? (
+          <StudyRoom items={shown} />
+        ) : shown.length === 0 ? (
           <EmptyFilters
             province={province}
             view={soonOnly ? "soon" : view}
@@ -438,7 +482,7 @@ export function VacancyBoard({ initial }: { initial: Board }) {
           </ul>
         )}
 
-        {shown.length > page.length ? (
+        {view !== "study" && shown.length > page.length ? (
           <button
             type="button"
             onClick={() => setVisible((count) => count + 12)}
