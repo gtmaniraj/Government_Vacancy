@@ -1,0 +1,264 @@
+{
+  "fetched": "2026-12-05T04:14:24Z",
+  "ok": 5,
+  "failed": 16,
+  "files": [
+    {
+      "label": "koshi-mo: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/25.%20%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%20%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2%20%E0%A4%B9%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%A5%20%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%AD%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%9C%20%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%86%E0%A4%A0%E0%A5%8C%20%E0%A4%AE%E0%A5%87%E0%A4%A1%E0%A4%BF%E0%A4%95%E0%A4%B2%20%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A5%83%E0%A4%A4-Final_r9wv2d4.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "koshi-eng: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/7.%20%E0%A4%87%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%B0%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%2C%20%E0%A4%B8%E0%A4%BF%E0%A4%AD%E0%A4%BF%E0%A4%B2%20%E0%A4%B8%E0%A4%AE%E0%A5%82%E0%A4%B9%2C%20%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2%2C%20%E0%A4%B9%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%2C%20%E0%A4%B9%E0%A4%BE%E0%A4%87%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%AA%E0%A4%BE%E0%A4%B5%E0%A4%B0%2C%20%E0%A4%87%E0%A4%B0%E0%A4%BF%E0%A4%97%E0%A5%87%E0%A4%B6%E0%A4%A8%2C%20%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%9F%E0%A4%B0%E0%A5%80_rpfxr2d.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "koshi-arch: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/10.%20%E0%A4%87%E0%A4%A8%E0%A5%8D%E0%A4%9C%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%B0%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%2C%20%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%B8%E0%A4%BE%E0%A4%A4%E0%A5%8C%2C%20%E0%A4%B8%E0%A4%BF%E0%A4%AD%E0%A4%BF%E0%A4%B2%20%E0%A4%B8%E0%A4%AE%E0%A5%82%E0%A4%B9%2C%20%E0%A4%B5%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A4%BF%E0%A4%99%E0%A5%8D%E0%A4%97%20%E0%A4%8F%E0%A4%A3%E0%A5%8D%E0%A4%A1%20%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%20%E0%A4%89%E0%A4%B8%E0%A4%AE%E0%A5%82%E0%A4%B9%2C%20%E0%A4%87%E0%A4%A8%E0%A5%8D%E0%A4%9C%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%B0_ppv9olj.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "koshi-agri-ext: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/13.%20%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%2C%20%20%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%9F%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%A8%2C%20%E0%A4%8F%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%A8%E0%A5%8B%E0%A4%AE%E0%A5%80%2C%20%E0%A4%B9%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%9A%E0%A4%B0%2C%20%20%E0%A4%8F%E0%A4%97%E0%A5%83.%20%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%9F%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%B8%E0%A4%A8%2C%20%20%E0%A4%B8%E0%A4%AE%E0%A5%82%E0%A4%B9%2C%20%E0%A4%B8%E0%A4%BE%E0%A4%A4%E0%A5%8C%E0%A4%81%20%E0%A4%A4%E0%A4%B9_h1kbtbw.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "koshi-vet: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/15.%20%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%2C%20%E0%A4%AD%E0%A5%87%E0%A4%9F%E0%A5%87%E0%A4%B0%E0%A4%BF%E0%A4%A8%E0%A4%B0%E0%A5%80%20%E0%A4%B8%E0%A4%AE%E0%A5%82%E0%A4%B9%20%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%A4%E0%A5%8C%E0%A4%82-Final_lzagvcp.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "koshi-livestock: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/16.%20%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%20%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AD%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%95%2C%20%E0%A4%AA%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%8F%E0%A4%A3%E0%A5%8D%E0%A4%A1%20%E0%A4%A1%E0%A5%87%E0%A4%B0%E0%A5%80%20%E0%A4%A1%E0%A5%87%E0%A4%AD%E0%A4%B2%E0%A4%AA%E0%A4%AE%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%9F%20%E0%A4%B8%E0%A4%AE%E0%A5%82%E0%A4%B9%20%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%A4%E0%A5%8C%E0%A4%82-Final_bkktfnj.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "koshi-fish: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/14.%20%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%2C%20%E0%A4%AE%E0%A4%A4%E0%A5%8D%E0%A4%B8%E0%A5%8D%E0%A4%AF%20%E0%A4%B8%E0%A4%AE%E0%A5%82%E0%A4%B9%20%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B0%20%E0%A4%B8%E0%A4%BE%E0%A4%A4%E0%A5%8C%E0%A4%82-final_pfmuaq2.pdf",
+      "ok": true,
+      "pages": 11,
+      "font": "unicode",
+      "headings": [
+        "१. प्रथम चरण (First Phase): नलखित परीक्षा (Written Examination)",
+        "पत्र वविय पूणागङ्क उत्तीणागङ्क परीक्षा प्रणाली प्रश्न संख्या X अङ्क समय",
+        "वस्तुगत:",
+        "(Subjective)",
+        "व्यखिगत अन्तवागताग (Individual Interview) 30 मौखिक (Oral) -",
+        "२. प्रश्न पत्र अंग्रेजी वा नेपाली भािामा हुनेछ।",
+        "४. वस्तुगत बहुवैकखपपक (Multiple Choice) प्रश्नहरूको गलत उत्तर द्वदएमा प्रत्सयेक गलत उत्तर बापत २०",
+        "५. वस्तुगत प्रश् न हुने परीक्षामा क्यालकुलेटर तथा कुनै पनन परीक्षामा मोबाईल र्ोन, स्माटग वाच, हेडर्ोन तथा",
+        "७. परीक्षामा सोनिने प्रश्न संख्या, अङ्क र अङ्कभार यथासम्भव सम्बखन्ित पत्र/ववियमा द्वदइए अनुसार हुनेछ।",
+        "८. द्वितीय पत्र (ववियगत प्रश्न हुने पत्र) का हकमा प्रत्सयेक िण्डका लानग छुट्टाछुट्टै उत्तरपुखस्तकाहरू हुनेछन्।",
+        "९. प्रथम र द्वितीय पत्रका पाठ्यक्रमका एकाईहरुबाट सोनिने प्रश्नहरुको अङ्क भार र संख्या देहाय अनुसार हुनेछः",
+        "प्रथम पत्रका",
+        "पत्रका िण्ड",
+        "१०. यस पाठ्यक्रम योजना अन्तगगतका पत्र/ ववियका ववियवस्तुमा जेसुकै लेखिएको भएतापनन पाठ्यक्रममा परेका",
+        "प्रथम पत्र (Paper I): सामान्य वविय (General Subject)",
+        "2.9 Concept, objective and importance of public policy",
+        "2.12 World Organization for Animal Health (WOAH), its objective, structure, function,",
+        "द्वितीय पत्र (Paper II) : Technical Subject",
+        "Section A– 15 Marks",
+        "Section B– 25 Marks",
+        "Section C– 25 Marks",
+        "Section D– 35 Marks"
+      ]
+    },
+    {
+      "label": "koshi-edu: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/ed-7-1_x2yhyx4.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "koshi-pho: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/1.%20%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%2C%20%E0%A4%B9%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%A5%20%E0%A4%88%E0%A4%A8%E0%A5%8D%E0%A4%B8%E0%A4%AA%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%A8%20%E0%A4%B8%E0%A4%AE%E0%A5%82%E0%A4%B9%20%E0%A4%B8%E0%A4%BE%E0%A4%A4%E0%A5%8C%E0%A4%82%20%E0%A4%A4%E0%A4%B9-Final_fvykti2.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "koshi-lab: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/6.%20%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%2C%20%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%B8%E0%A4%BE%E0%A4%A4%E0%A5%8C%2C%20%E0%A4%AE%E0%A5%87%E0%A4%A1%E0%A4%BF%E0%A4%95%E0%A4%B2%20%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%20%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%B2%E0%A5%8B%E0%A4%9C%E0%A5%80%20%E0%A4%B8%E0%A4%AE%E0%A5%82%E0%A4%B9%2C%20%E0%A4%AE%E0%A5%87%E0%A4%A1%E0%A4%BF%E0%A4%95%E0%A4%B2%20%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%20%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%B2%E0%A5%8B%E0%A4%9C%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%9F-Final_oilcyfq.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "koshi-so: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/p-7-2_zuevict.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "koshi-law: Official syllabus",
+      "source": "Koshi Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/kanun-7-1_uvmfakm.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "karnali-admin-asst: Official syllabus",
+      "source": "Karnali Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%20%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%95%20%E0%A4%B0%20%E0%A4%B2%E0%A5%87%E0%A4%96%E0%A4%BE%20%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%95%20%E0%A4%9A%E0%A5%8C%E0%A4%A5%E0%A5%8B%20%E0%A4%A4%E0%A4%B9%E0%A4%95%E0%A5%8B%20%E0%A4%AA%E0%A4%BE%E0%A4%A0%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE_r1esd8c.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "karnali-jta: Official syllabus",
+      "source": "Karnali Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A5%87%E0%A4%B5%E0%A4%BE%20%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%95%20%E0%A4%9A%E0%A5%8C%E0%A4%A5%E0%A5%8B%20%E0%A4%A4%E0%A4%B9%20%E0%A4%A8%E0%A4%BE%E0%A4%AF%E0%A4%B5%20%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF%E0%A4%95%20%E0%A4%AA%E0%A4%A6%E0%A4%95%E0%A5%8B%20%E0%A4%AA%E0%A4%BE%E0%A4%A0%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE_5fy3ux1.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "karnali-sub-eng: Official syllabus",
+      "source": "Karnali Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/-1314914870_4237oes.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "karnali-anm: Official syllabus",
+      "source": "Karnali Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/-160049820_hzrmk3x.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "karnali-ahw: Official syllabus",
+      "source": "Karnali Province PSC",
+      "url": "https://giwmscdnone.gov.np/media/pdf_upload/-1028070293_cjck20z.pdf",
+      "ok": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "label": "सहसचिव वा सो सरह रा०प० प्रथम — Third paper",
+      "source": "Lok Sewa Aayog",
+      "url": "https://psc.gov.np/site_uploads/course/iii-paper--1938995673.pdf",
+      "ok": true,
+      "pages": 2,
+      "font": "preeti",
+      "headings": [
+        "नेपाल लेखापरीक्षण सेवा, राजपत्रांकित प्रथम श्रेणी, सहसचिव वा सो सरह पदको खुला र आन्तरिक",
+        "तृतीय पत्र : लेखा र लेखापरीक्षण (Accounts and Auditing)",
+        "नेपाल लेखापरीक्षण सेवाको रा.प. प्रथम श्रेणीमा प्रवेश गर्ने कर्मचारीहरूको विषयगत दक्षता अन्तर्राष्ट्रिय",
+        "यस पत्रको लिखित परीक्षामा यथासम्भव पाठ्यक्रमका सबै खण्ड/एकाईबाट निम्नानुसार प्रश्नहरू सोधिनेछ ।",
+        "पत्र विषय खण्ड/ एकाई अङ्कभार परीक्षा प्रणाली प्रश्नसंख्या ह अङ्क समय"
+      ]
+    },
+    {
+      "label": "सहसचिव वा सो सरह रा०प० प्रथम — Second paper",
+      "source": "Lok Sewa Aayog",
+      "url": "https://psc.gov.np/site_uploads/course/ii-paper-i-899120699.pdf",
+      "ok": true,
+      "pages": 2,
+      "font": "preeti",
+      "headings": [
+        "(न्याय, कानून र सरकारी वकिल समूह), राजपत्रांकित प्रथम श्रेणी, सहसचिव वा सो सरह पदको",
+        "द्वितीय पत्र : सार्वजनिक क्षेत्र व्यवस्थापनमा जवाफदेहिता, नैतिकता र व्यवसायिकता ९एगदष्अि",
+        "यस पत्रको उद्देश्य आवधिक निर्वाचनको माध्यमबाट सत्तामा पुगेको सरकारका प्रतिबद्धताहरूलाई मूर्तरुप",
+        "यस पत्रको लिखित परीक्षामा यथासम्भव पाठ्यक्रमका सबै खण्ड/एकाईबाट निम्नानुसार प्रश्नहरु सोधिनेछ ।",
+        "पत्र विषय खण्ड/ एकाई अङ्कभार परीक्षा प्रणाली प्रश्नसंख्या ह अङ्क समय"
+      ]
+    },
+    {
+      "label": "सहसचिव वा सो सरह रा०प० प्रथम — First paper",
+      "source": "Lok Sewa Aayog",
+      "url": "https://psc.gov.np/site_uploads/course/es-a-i-pap-350339598.pdf",
+      "ok": true,
+      "pages": 4,
+      "font": "preeti",
+      "headings": [
+        "(न्याय, कानून र सरकारी वकिल समूह), राजपत्रांकित प्रथम श्रेणी, सहसचिव वा सो सरह पदको",
+        "प्रथम चरण :— लिखित परीक्षा (Written Examination) पूर्णाङ्क :— ३००",
+        "द्वितीय चरण : ( कौशल/गुणमापक परीक्षण (Competency Test) पूर्णाङ्क :— ३०",
+        "तृतीय चरण :— अन्तर्वार्ता (Interview) पूर्णाङ्क :— ४०",
+        "प्रथम चरण : लिखित परीक्षा योजना (Written Examination Scheme)",
+        "पत्र विषय पूर्णाङ्क उर्तीर्णाङ्क परीक्षा प्रणाली प्रश्नसंख्या ह अङ्क समय",
+        "तृतीय पत्रको",
+        "पत्र/विषय पूर्णाङ्क परीक्षा प्रणाली समय कैफियत",
+        "तृतीय चरण :— अन्तर्वार्ता (Interview)",
+        "विषय पूर्णाङ्क परीक्षा प्रणाली कैफियत",
+        "अन्तर्वार्ता (Interview) द्धण् बोर्ड अन्तर्वार्ता (Board Interview)",
+        "१. माथि परीक्षा योजनामा उल्लिखित प्रथम चरणको लिखित परीक्षामा प्रथम पत्र – शासकीय प्रबन्ध र विकास",
+        "(Governance and Development) तथा द्वितीय पत्र – सार्वजनिक क्षेत्र व्यवस्थापनमा जवाफदेहिता,",
+        "२. माथि परीक्षा योजनामा उल्लिखित प्रथम चरणको लिखित परीक्षाको तृतीय पत्रको हकमा प्रशासन सेवाको",
+        "३. लिखित परीक्षाको माध्यम भाषा नेपाली वा अंग्रेजी अथवा नेपाली र अंग्रेजी दुवै हुनेछ । तर नेपाल परराष्ट्र",
+        "सेवाको तृतीय पत्रको हकमा लिखित परीक्षाको माध्यम भाषा अंग्रेजी हुनेछ ।",
+        "४. प्रथम पत्र – शासकीय प्रबन्ध र विकास (Governance and Development) तथा द्वितीय पत्र – सार्वजनिक",
+        "एचयाझककष्यलबष्कि ष्ल एक्०ः विषयहरूको लिखित परीक्षा माथि उल्लिखित सबै (प्रशासन, परराष्ट्र,",
+        "लेखापरीक्षण, संघीय संसद र न्याय) सेवाका लागि संयुक्त रूपमा एउटै प्रश्नपत्रवाट एकैदिन हुनेछ । तर",
+        "तृतीय पत्र सम्बन्धित सेवा, समूह अनुरूप फरक फरक विषयको लिखित परीक्षा सेवा, समूह अनुरूप अलग",
+        "५. प्रथम, द्वितीय र तृतीय पत्रको लिखित परीक्षा अलग अलग दिनमा हुनेछ ।",
+        "६. प्रत्येक पत्र/विषयका प्रत्येक प्रश्नका लागि छुट्टाछुट्टै उत्तरपुस्तिका हुनेछन् । परिक्षार्थीले प्रत्येक प्रश्नको उत्तर",
+        "७. यस पाठ्यक्रम योजना अन्तर्गतका पत्र/विषयका विषयवस्तुमा जेसुकै लेखिएको भए तापनि पाठ्यक्रममा",
+        "प्रथम पत्र : शासकीय प्रबन्ध र विकास (Governance and Development)",
+        "यस पत्रको उद्देश्य सुशासन र विकास सम्बन्धी अवधारणा लगायतका सैद्धान्तिक पक्षको बारेमा",
+        "यस पत्रको लिखित परीक्षामा यथासम्भव पाठ्यक्रमका सबै खण्ड/एकाईबाट निम्नानुसार प्रश्नहरू सोधिनेछ ।",
+        "पत्र विषय खण्ड/ एकाई अङ्कभार परीक्षा प्रणाली प्रश्नसंख्या ह अङ्क समय"
+      ]
+    },
+    {
+      "label": "सर्भेक्षक रा०प०अनं० प्रथम — First paper",
+      "source": "Lok Sewa Aayog",
+      "url": "https://psc.gov.np/site_uploads/course/survey-non-1746884247.pdf",
+      "ok": true,
+      "pages": 7,
+      "font": "preeti",
+      "headings": [
+        "नेपाल इन्जिनियरिङ सेवा, सर्भे समूह, राजपत्र अनंकित प्रथम श्रेणीको पदको खुला प्रतियोगितात्मक परीक्षाको",
+        "प्रथम चरण :— लिखित परीक्षा (Written Examination) पूर्णाङ्क :— २००",
+        "द्वितीय चरण :( अन्तर्वार्ता (Interview) पूर्णाङ्क :— ३०",
+        "प्रथम चरण : लिखित परीक्षा (Written Examination) पूर्णाङ्क :— २००",
+        "पत्र विषय पूर्णाङ्क उर्तीर्णाङ्क परीक्षा प्रणाली प्रश्नसंख्या ×अङ्क समय",
+        ":बलबनझभलत० ज्ञण्ण् द्धण् वस्तुगत (Objective) बहुवैकल्पिक प्रश्न (MCQs)",
+        "ज्ञण्ण् द्धण् विषयगत (Subjective)",
+        "द्वितीय चरण : अन्तर्वार्ता (Interview) पूर्णाङ्क :— ३०",
+        "पत्र /विषय पूर्णाङ्क उर्तीर्णाङ्क परीक्षा प्रणाली",
+        "अन्तर्वार्ता (Interview) घण् मौखिक (Oral)",
+        "द्द। लिखित परीक्षाको प्रश्नपत्रको माध्यम भाषा पाठ्यक्रमको विषयवस्तु जुन भाषामा दिइएको छ सोही भाषाको",
+        "घ। लिखित परीक्षाको माध्यम भाषा नेपाली वा अंग्रेजी अथवा नेपाली र अंग्रेजी दुवै हुनेछ ।",
+        "द्ध। प्रथम पत्र र द्वितीय पत्रको लिखित परीक्षा छुट्टाछुट्टै हुनेछ । तर एकैदिनमा परीक्षा लिइनेछ ।",
+        "छ। वस्तुगत बहुवैकल्पिक (Multiple Choice) प्रश्नको गलत उत्तर दिएमा प्रत्येक गलत उत्तर बापत २०",
+        "ट। वस्तुगत बहुवैकल्पिक हुने परीक्षामा परीक्षार्थीले उत्तर लेख्दा अंग्रेजी ठूलो अक्षरहरु (Capital letters)स् ब्,",
+        "ड। विषयगत प्रश्नहरुको हकमा तोकिएको अंकको एउटा लामो प्रश्न वा एउटै प्रश्नका दुई वा दुईभन्दा बढी",
+        "ढ। विषयगत प्रश्न हुनेका हकमा प्रत्येक खण्डका लागि छुट्टाछुट्टै उत्तरपुस्तिकाहरू हुनेछन् । परिक्षार्थीले प्रत्येक",
+        "खण्डका प्रश्नको उत्तर सोहीखण्डको उत्तरपुस्तिकामा लेख्नुपर्नेछ ।",
+        "ज्ञण्। परीक्षामा सोधिने प्रश्नसंख्या, अङ्क र अङ्कभार यथासम्भव सम्बन्धित पत्र/विषयमा दिइए अनुसार हुनेछ ।",
+        "ज्ञज्ञ। यस पाठ्यक्रम योजना अन्तर्गतका पत्र/विषयका विषयवस्तुमा जेसुकै लेखिएको भए तापनि पाठ्यक्रममा",
+        "प्रथम पत्र (Paper I) स्(",
+        "खण्ड (Section - A) स् (१० प्रश्न २ अङ्क . २० अङ्क)",
+        "खण्ड (Section - B) स् (१० प्रश्न २ अङ्क . २० अङ्क)",
+        "द्द।ज्ञ।छ कार्यालय कार्यविधि (Office Procedure) स् पत्र व्यवहार (Correspondence), दर्ता र",
+        "चलानी (Registration & Dispatch), फाइलिङ (Filing), परिपत्र (Circular), तोक",
+        "द्द।ड सार्वजनिक बडापत्र (Public Charter)",
+        "प्रथम पत्रको लागि यथासम्भव निम्नानुसार प्रश्नहरू सोधिने छ ।",
+        "प्रथम पत्र (वस्तुगत)",
+        "भाग खण्ड विषयबस्तु परीक्षा प्रणाली अङ्कभार प्रश्न संख्या × अङ्क",
+        "प्रथम पत्रको भाग (Part II) सेवा सम्बन्धित कार्य–ज्ञान (Job based -knowledge) को पाठ्यक्रमका इकाईबाट",
+        "द्वितीय पत्र (Paper II) स्(",
+        "खण्ड (Section) ९ब्० स् ( ५० अङ्क",
+        "खण्ड (Section) ९द्य० स् ( ५० अङ्क",
+        "द्वितीय पत्रको लागि यथासम्भव निम्नानुसार प्रश्नहरू सोधिनेछ ।",
+        "द्वितीय पत्र (विषयगत)",
+        "पत्र विषय खण्ड अङ्कभार छोटो उत्तर लामो उत्तर"
+      ]
+    }
+  ]
+}
