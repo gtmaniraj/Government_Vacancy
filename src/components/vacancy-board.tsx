@@ -275,7 +275,7 @@ export function VacancyBoard({ initial }: { initial: Board }) {
           </h1>
           <p className="mt-3 text-base leading-relaxed text-muted">
             {view === "study"
-              ? "A reading page for every post that is still open. Search if you want one office or one subject."
+              ? "A reading page for every post that is still open. Each note follows that post’s official syllabus."
               : "Lok Sewa, province commissions, the teaching licence and A-class banks. The Nepali title stays under the English line. This desk does not take applications."}
           </p>
         </section>

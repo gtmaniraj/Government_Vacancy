@@ -1,5 +1,5 @@
 import { formatBs } from "@/lib/bs";
-import { studyGuide } from "@/lib/study-notes";
+import { NOTES_CHECKED, studyGuide } from "@/lib/study-notes";
 import { matchSyllabus } from "@/lib/syllabus";
 import type { Vacancy } from "@/lib/vacancies";
 
@@ -18,8 +18,8 @@ export function StudyRoom({ items }: { items: Vacancy[] }) {
   return (
     <div className="mt-6">
       <p className="max-w-2xl text-sm leading-relaxed text-muted">
-        Read these on this page. They follow the official syllabus for each open post. The linked file is still the
-        unit list the office published.
+        Read these on this page. Each note follows the official syllabus for that post: the file the office published, then the parts that file names, in that order.
+        Checked against those pages on {NOTES_CHECKED}.
       </p>
       <nav className="mt-4 rounded-2xl border border-line bg-card p-4" aria-label="Notes on this page">
         <p className="text-xs font-semibold text-muted">On this page</p>

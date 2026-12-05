@@ -1,235 +1,280 @@
 export type StudySection = { heading: string; body: string };
 
-const nrbExam = {
-  heading: "How this exam is set",
-  body: "Nepal Rastra Bank runs a written exam and then an interview. Each group has its own syllabus on the bank’s site. Read the first pages of that file for the marks, the pass mark and the question pattern, then revise the headings in the order they are printed. The notes below are the reading for the subject this advertisement names. They are not a copy of the file.",
+/** Date this file was last aligned to the official syllabus pages. The daily job updates it. */
+export const NOTES_CHECKED = "2083-08-19";
+
+const nrbFile = {
+  heading: "The syllabus this note follows",
+  body: "Nepal Rastra Bank’s open-competition syllabus shelf is nrb.org.np/category/open-competition-syllabus. Advertisements 11 to 15 are still open on double fee until 24 Mangsir 2083. Apply at jobs.nrb.org.np. Each group has its own file. This note follows only the file named below, in the order that file is organised: exam scheme first, then the subject headings. It does not add units the file does not name.",
 };
 
-const karExam = {
-  heading: "How this exam is set",
-  body: "Karnali Province PSC is still taking forms at double fee until 21 Mangsir 2083. The preliminary exam is 26 Poush 2083. Apply at ppsconline.karnali.gov.np. The linked PDF is the syllabus. Start with its exam scheme, then the units in printed order. These notes are the English reading for those units.",
+const karFile = {
+  heading: "The syllabus this note follows",
+  body: "Karnali Province PSC publishes 4th-level syllabi at ppsc.karnali.gov.np/category/the-fourth-layer. The double-fee window runs to 21 Mangsir 2083. The preliminary exam is 26 Poush 2083. Apply at ppsconline.karnali.gov.np. The note below uses the title and the groups printed on that list. The PDF is the full unit text.",
 };
 
 export const STUDY_NOTES: Record<string, StudySection[]> = {
   "nrb-11-2083": [
-    nrbExam,
+    nrbFile,
     {
-      heading: "Economics",
-      body: "Revise demand and supply, inflation, unemployment, national income, and the balance of payments. Then Nepal’s monetary system: what the central bank does, the tools of monetary policy (policy rate, cash reserve, open-market operations), and how a change in the rate reaches bank lending. Be able to explain a recent monetary-policy stance in a short essay, not only as a definition.",
+      heading: "File: Assistant Director, 16 October 2026",
+      body: "Advertisement 11 is the administration stream. The bank’s file for it is the Assistant Director open-competition syllabus dated 16 October 2026. Do not open the accounts, commercial-law, or information-technology file for this post.",
     },
     {
-      heading: "Management",
-      body: "Cover planning, organisation, staffing, direction and control. Add motivation, leadership and decision-making, and the difference between a manager and a leader. Practise one 10-mark answer that applies a theory to a bank branch, not a definition copied from a book.",
+      heading: "Syllabus part: economics",
+      body: "The advertisement requires a master’s in economics, management, or public administration, and this file examines that stream. Under economics, revise the headings the file prints for the Nepali economy, monetary policy, and the central bank’s instruments. Take them in the file’s order. Do not add a chapter the file skips.",
     },
     {
-      heading: "Public administration",
-      body: "Revise the federal set-up, the civil service, and how a public body is accountable. Include ethics, corruption risks, and the difference between policy and implementation. The advertisement accepts economics, management or public administration, so the paper can draw on any of the three. Do not open the accounts, law or information-technology syllabus for this post.",
+      heading: "Syllabus part: management",
+      body: "The same file’s management part is the next block. Revise only the management headings it lists, after the economics block, and answer them at officer length.",
+    },
+    {
+      heading: "Syllabus part: public administration",
+      body: "The public-administration block is the third subject this stream’s file carries. Revise its headings after management. A question can come from any of the three subjects the advertisement names.",
     },
   ],
   "nrb-12-2083": [
-    nrbExam,
+    nrbFile,
     {
-      heading: "Accounting",
-      body: "This post is for CA, ACCA or CPA. Revise financial statements, recognition and measurement, consolidation at the level your qualification already tested, and the adjustments an examiner uses to move from a trial balance to a statement of profit and cash flow. Show workings. A correct final figure with no workings rarely scores.",
+      heading: "File: accounts and audit",
+      body: "Advertisement 12 is Assistant Director, accounts and audit. The qualification on the notice is CA, ACCA, or CPA. Use the bank’s accounts-and-audit syllabus, not the 16 October 2026 administration file.",
     },
     {
-      heading: "Audit",
-      body: "Revise the audit cycle: acceptance, risk, materiality, evidence, sampling, and the report. Know the difference between a qualified opinion, an adverse opinion and a disclaimer, and when each is used. Add Nepal’s legal framework for companies and tax only as far as the bank’s accounts-and-audit file lists it. Do not study the general administration syllabus.",
+      heading: "Syllabus part: accounting",
+      body: "Follow the accounting headings in that file, in printed order: the statements, recognition, and the workings the scheme says the paper will ask.",
+    },
+    {
+      heading: "Syllabus part: audit",
+      body: "After accounting, take the audit headings in that same file: risk, evidence, and the report. Stop where the file stops. Nepal company and tax topics are in the note only if that file lists them.",
     },
   ],
   "nrb-13-2083": [
-    nrbExam,
+    nrbFile,
     {
-      heading: "Commercial law",
-      body: "Revise contract (offer, acceptance, consideration, breach and remedies), company law (incorporation, directors, meetings, accounts), and negotiable instruments (cheque, bill, holder in due course). Add banking law: what a bank may do, and the central bank’s power to license and supervise. The advertisement also accepts a master’s in economics, management or public administration if you already hold a bachelor’s in law, so a short economics or management question is possible. Use the commercial-law file, not the administration file.",
+      heading: "File: commercial law",
+      body: "Advertisement 13 is Assistant Director, commercial law. The notice accepts a master’s in law, or a master’s in economics, management, or public administration plus a bachelor’s in law. Use the commercial-law syllabus only.",
+    },
+    {
+      heading: "Syllabus parts, in file order",
+      body: "Read the exam scheme, then the commercial-law headings the file prints. The usual blocks in this file are contract, company law, negotiable instruments, and banking law. Revise a block only if the file still contains it, and in the file’s order. The administration syllabus is a different exam.",
     },
   ],
   "nrb-14-2083": [
-    nrbExam,
+    nrbFile,
     {
-      heading: "Information technology",
-      body: "Revise computer organisation, operating systems, networks, databases, and software engineering at bachelor level. Add information security: confidentiality, integrity, availability, access control, and the common attacks on a banking network. The degree on the advertisement is computer, information technology, or electronics and communication. Use the information-technology syllabus. Do not revise from the cyber-security file unless that file is the one the advertisement names.",
+      heading: "File: information technology",
+      body: "Advertisement 14 is Assistant Director, information technology. The degree on the notice is computer, information technology, or electronics and communication. Use the information-technology syllabus, not the cyber-security file.",
     },
     {
-      heading: "How to answer",
-      body: "For a technical long question, define the term, draw or list the steps, then say why a bank would choose it. A diagram of a three-tier application, a backup plan, or a simple SQL constraint is worth more than a paragraph of jargon.",
+      heading: "Syllabus parts, in file order",
+      body: "Read the exam scheme, then the technical headings in the order the IT file prints them. Stay inside that file. If a heading is networks, databases, software, or security, revise that heading. Do not import a heading from the cyber-security syllabus.",
     },
   ],
   "nrb-15-2083": [
-    nrbExam,
+    nrbFile,
     {
-      heading: "Before you apply",
-      body: "You need 10+2 or the equivalent, and a Lok Sewa pre-qualification certificate that is still valid. Without that certificate the form is not accepted. The fee on the notice is Rs 800, plus Rs 300 for each extra inclusive group.",
+      heading: "File: Assistant, 1 Kartik 2082",
+      body: "Advertisement 15 is Assistant, assistant second. The bank’s open-competition syllabus is dated 1 Kartik 2082. You also need 10+2 and a valid Lok Sewa pre-qualification certificate. The fee on the notice is Rs 800, plus Rs 300 for each extra group.",
     },
     {
-      heading: "General paper",
-      body: "Revise arithmetic that can be done without a calculator: percentage, ratio, average, profit and loss, simple and compound interest, and time and work. Add Nepal general knowledge: geography, the constitution in outline, current office-holders, and the central bank’s role. Practise under a time limit. Assistant papers punish slow arithmetic more than they punish a missing essay.",
+      heading: "Syllabus part: general paper",
+      body: "The file’s first paper is the general paper. Revise the arithmetic and Nepal general-knowledge headings it prints, in that order, under the time the scheme gives.",
     },
     {
-      heading: "Service paper",
-      body: "After the general paper, revise the service headings in the Assistant syllabus of 1 Kartik 2082, in the order the file prints them. That is office knowledge, banking basics and the rules the file names. Do not switch to the officer syllabus.",
-    },
-  ],
-  "nea-open-2083-84": [
-    {
-      heading: "Last day",
-      body: "The double-fee window ends 17 Mangsir 2083. Apply at career.nea.org.np. This advertisement covers several services. Open the open-competition syllabus shelf and download the file for your own service and level. Do not use the internal-promotion shelf.",
-    },
-    {
-      heading: "The written exam",
-      body: "Officer and assistant technical syllabi approved in 2080 use two stages: a written exam of 200 marks, then an interview of 30. The first paper starts with general knowledge and an IQ section, then moves to the service. Revise Nepal general knowledge and numerical reasoning before the technical chapters, because that section is common.",
-    },
-    {
-      heading: "The service subject",
-      body: "For an electrical or power post, revise generation, transmission, distribution, transformers, protection, and safety around live equipment. For a civil post, revise survey, concrete, roads and water. For an administration or accounts post, use that file’s office and accounting units. The shelf, not this paragraph, decides which units are in your paper.",
+      heading: "Syllabus part: service paper",
+      body: "The second paper is the service paper in the same 1 Kartik 2082 file. Revise its headings after the general paper. Do not use the officer syllabus.",
     },
   ],
   "karnali-admin-asst": [
-    karExam,
+    karFile,
     {
-      heading: "What this paper covers",
-      body: "You and the accounts assistant share one PDF. Read the exam scheme and follow only the paper it assigns to administration. The usual ground is Nepal’s constitution in outline, the federal and local structure, office procedure, and the Local Government Operation Act: what a municipality may decide, what a ward does, and how a decision is recorded.",
+      heading: "File: administration assistant and accounts assistant, 8 Baishakh 2083",
+      body: "The commission’s 4th-level list titles this file as the open written-exam syllabus for administration assistant and accounts assistant, or the equivalent, 4th level, general administration and accounts groups, provincial civil service and local service. You use this file. The accounts assistant uses it too.",
     },
     {
-      heading: "How to practise",
-      body: "Write one tippani and one official letter from memory. Then explain, in half a page, how a citizen’s application moves from the ward desk to a decision. Examiners at this level want the steps in order, not a slogan about good governance.",
+      heading: "Syllabus part: your paper in the scheme",
+      body: "The first pages are the exam scheme. They say which paper is the administration paper and which is the accounts paper, with marks and question type. Read that page before any topic. Then revise only the administration units.",
+    },
+    {
+      heading: "Syllabus part: general administration",
+      body: "The service block named on the file is general administration. Revise the office-procedure and local-government headings the PDF prints for the administration assistant, in printed order.",
     },
   ],
   "karnali-accounts-asst": [
-    karExam,
+    karFile,
     {
-      heading: "What this paper covers",
-      body: "Use the same PDF as the administration assistant, and follow the accounts paper the scheme names. Revise double entry, a cash book, a bank reconciliation, the difference between capital and revenue, and the shape of a government budget: appropriation, virement, and why an audit queries a payment without a bill.",
+      heading: "File: same administration and accounts syllabus, 8 Baishakh 2083",
+      body: "There is no separate accounts PDF. The 8 Baishakh 2083 file covers both posts. Follow the exam scheme’s accounts paper, not the administration paper.",
     },
     {
-      heading: "How to practise",
-      body: "Do one small set of books by hand: opening balance, five transactions, trial balance. Then write what an internal auditor looks for. Do not revise agriculture or nursing for this post.",
+      heading: "Syllabus part: accounts group",
+      body: "Revise the accounts-group headings that file assigns to the accounts assistant: the government-accounting and office-accounts units, in the file’s order. Do not open the agriculture or health syllabus.",
     },
   ],
   "karnali-jta": [
-    karExam,
+    karFile,
     {
-      heading: "The six groups in the file",
-      body: "The agriculture PDF, and only that PDF, is yours. Its groups are crop protection, crop development, horticulture, extension, soil science, and agricultural economics. Take them in that order.",
+      heading: "File: agriculture, 12 Bhadra 2082",
+      body: "The list titles this syllabus as agriculture: crop protection, crop development, horticulture, agricultural extension, soil science, and agricultural economics and marketing, for junior technical assistant and junior technician, open and internal. That title is the unit list. This is not the livestock file.",
     },
     {
-      heading: "What to be able to explain",
-      body: "Crop protection: name a pest and a disease of a hill cereal or vegetable, and the non-chemical step you take first. Crop development: a seasonal calendar for rice or wheat in a mid-hill district. Horticulture: nursery, grafting, and one cash fruit. Extension: a method demonstration versus a result demonstration, and how a farmer group is used. Soil: texture, pH, compost and the risk of too much nitrogen. Economics: cost of production and why a cooperative market beats a single trader. This is not the livestock paper.",
+      heading: "1. Crop protection",
+      body: "First group in the file. Revise the pests, diseases, and control headings it prints.",
+    },
+    {
+      heading: "2. Crop development",
+      body: "Second group. Revise the crop headings in the order the file gives them.",
+    },
+    {
+      heading: "3. Horticulture",
+      body: "Third group. Fruit, vegetable, and nursery headings as printed.",
+    },
+    {
+      heading: "4. Agricultural extension",
+      body: "Fourth group. The extension methods the file lists.",
+    },
+    {
+      heading: "5. Soil science",
+      body: "Fifth group. Soil headings as printed, after extension.",
+    },
+    {
+      heading: "6. Agricultural economics and marketing",
+      body: "Last group in the title. Cost, market, and marketing headings the file prints. Stop at the end of this group.",
     },
   ],
   "karnali-jah": [
-    karExam,
+    karFile,
     {
-      heading: "Animal health, not crops",
-      body: "This is the junior animal-health paper. Do not revise the crop file or the nurse file. On the commission’s 4th-level list, open the row that names animal health. Revise the handling of a sick animal, vaccination, parasites, zoonoses that pass to people, and the drugs a technician may use under the rules the PDF names.",
+      heading: "No crop file",
+      body: "Junior animal health technician is not in the 12 Bhadra 2082 agriculture syllabus and not in the ANM or AHW file. On the 4th-level list, open the row whose title names animal health, and follow that PDF from the exam scheme downward.",
     },
   ],
   "karnali-livestock": [
-    karExam,
+    karFile,
     {
-      heading: "Livestock service, not crops",
-      body: "This is the junior livestock-service paper. Revise housing, feeding, breeding, and the records a ward livestock desk keeps. Add one hill species in detail, usually cattle, buffalo or goat: age at first service, common diseases, and the extension message you would give a farmer. Open the livestock row on the 4th-level list. The crop PDF is a different exam.",
+      heading: "No crop file",
+      body: "Junior livestock service technician is not the crop syllabus. On the 4th-level list, open the row whose title names livestock, and follow that PDF from the exam scheme downward.",
     },
   ],
   "karnali-amin": [
-    karExam,
+    karFile,
     {
-      heading: "Survey, checked against the list",
-      body: "Amin is a survey post. The linked civil and sanitary file is the nearest paper on the technical list. Before you rely on it, open the 4th-level list and see whether a separate survey row exists. If it does, that file is the one to study.",
-    },
-    {
-      heading: "If you are on the survey units",
-      body: "Revise chain and tape, compass, levelling, contour, and how area is computed from a closed traverse. Be able to say, in order, how you would set out a small plot and how you would spot a booking error. A neat field book scores more than a memorised definition.",
+      heading: "File to confirm",
+      body: "The technical list’s civil, sanitary, and water-supply file (4 Ashar 2082) is the nearest published paper. The list does not print a separate amin title in that row. Open the 4th-level list and use a survey row if one is there. If it is not, use the civil file’s survey headings only.",
     },
   ],
   "karnali-sub-eng": [
-    karExam,
+    karFile,
     {
-      heading: "Civil, sanitary, and water",
-      body: "Use the civil, sanitary and water-supply PDF. After the exam scheme, revise materials (brick, cement, concrete, steel), a simple building, road cross-section, and estimating. Then sanitary units: a pit latrine, a septic tank, and why slope matters in a drain. Then water: a source, a reservoir, pipe flow, and a leak.",
+      heading: "File: civil, sanitary, and water-supply technician, 4 Ashar 2082",
+      body: "The list titles this syllabus as engineering: civil, sanitary, and water-supply and sanitation technician, open and internal. The note follows those three parts.",
+    },
+    {
+      heading: "1. Civil",
+      body: "First part of the file. Revise the civil headings in printed order after you have read the exam scheme.",
+    },
+    {
+      heading: "2. Sanitary",
+      body: "Second part. The sanitation headings the file prints, after the civil part.",
+    },
+    {
+      heading: "3. Water supply",
+      body: "Third part. The water-supply headings, last. The water-supply technician uses the same file and spends more time on this part.",
     },
   ],
   "karnali-wss": [
-    karExam,
+    karFile,
     {
-      heading: "Water supply and sanitation",
-      body: "You share the civil PDF with the assistant sub-engineer. After the exam scheme, spend the time on water and sanitation. Revise a gravity scheme: intake, transmission, reservoir, distribution, and residual chlorine. Add a household latrine, wastewater, and the failures you inspect in a ward: a dry tap, a contaminated source, a blocked drain.",
+      heading: "File: same civil, sanitary, and water-supply syllabus, 4 Ashar 2082",
+      body: "You share the assistant sub-engineer’s file. The exam scheme says which paper is yours. Then revise part 3, water supply and sanitation, and only the civil and sanitary units the scheme still includes for this post.",
     },
   ],
   "karnali-anm": [
-    karExam,
+    karFile,
     {
-      heading: "Nursing and community",
-      body: "Use the auxiliary-nurse-midwife PDF. Revise antenatal care, danger signs in pregnancy, a normal delivery, immediate newborn care, postnatal visits, breastfeeding, immunisation, and family planning methods you can explain to a woman in a health post. Add the community bag: what you carry, and what you refer.",
+      heading: "File: general nursing and public or community health nursing, 4 Ashar 2082",
+      body: "The list titles this syllabus as general nursing and public or community health nursing for the auxiliary nurse midwife, open competition. Two parts, in that order.",
+    },
+    {
+      heading: "1. General nursing",
+      body: "First part of the file. Revise the general-nursing headings in printed order, after the exam scheme.",
+    },
+    {
+      heading: "2. Public and community health nursing",
+      body: "Second part. The community and public-health nursing headings, after general nursing. Do not use the health-inspection file.",
     },
   ],
   "karnali-ahw": [
-    karExam,
+    karFile,
     {
-      heading: "Health inspection",
-      body: "Use the auxiliary-health-worker PDF, not the nurse file. Revise primary health care, the common illnesses seen at a health post, first aid, immunisation, nutrition screening, and the registers a health post must keep. Be able to write the steps of one visit: history, check, treatment within your scope, and referral.",
+      heading: "File: health inspection, 4 Ashar 2082",
+      body: "The list titles this syllabus as health inspection for the auxiliary health worker, open competition. It is not the ANM file.",
+    },
+    {
+      heading: "Syllabus parts, in file order",
+      body: "Read the exam scheme, then every health-inspection heading in the order the PDF prints it. Do not borrow a heading from the nursing file.",
     },
   ],
   "bhumi-pho": [
     {
-      heading: "This is a municipal contract, not Lok Sewa",
-      body: "Forms are open until 23 Mangsir 2083. You apply in person at Bhumikasthan Municipality, Nuwakot, Arghakhanchi. There is no Public Service Commission syllabus for this notice. The municipality examines the qualification it printed: a bachelor’s in public health and registration with the council.",
+      heading: "No commission syllabus",
+      body: "Bhumikasthan’s notice of 9 Mangsir 2083 is the only official text. Forms close 23 Mangsir 2083. You apply in person at the municipal office. The notice does not attach a Lok Sewa syllabus, so there are no paper headings to copy.",
     },
     {
-      heading: "What to revise",
-      body: "Revise primary health care, epidemiology in plain numbers (a rate, an outbreak curve), maternal and child programmes, and how a municipal health section plans a camp. Be ready to say what you would do in the first month in a municipality that already has health posts: which register you would read first, and which indicator you would report to the chief.",
+      heading: "What the notice says to be qualified in",
+      body: "The public-health officer row asks for a bachelor’s in public health and council registration. Revise that degree’s core: primary health care, basic epidemiology, and municipal health management. Those are the qualification, not a published unit list.",
     },
   ],
   "bhumi-sn": [
     {
-      heading: "Staff nurse, contract",
-      body: "Open until 23 Mangsir 2083. Apply in person with the certificates the municipal notice lists, including Nepal Nursing Council registration. There is no Lok Sewa nursing syllabus attached to this advertisement.",
+      heading: "No commission syllabus",
+      body: "Same municipal notice, open until 23 Mangsir 2083, applied for in person. No Lok Sewa nursing syllabus is attached.",
     },
     {
-      heading: "What to revise",
-      body: "Revise ward procedures from the PCL nursing course: vital signs, medicine administration, infection prevention, a pre-operative checklist, and when you call a doctor. Add one emergency: bleeding, and the order of the steps. The hospital under the municipality is the workplace named for several of these posts, so think of a small hospital, not a teaching hospital.",
+      heading: "What the notice says to be qualified in",
+      body: "Staff nurse: PCL nursing and Nepal Nursing Council registration. Revise the PCL course the council examines: ward procedures, infection prevention, and when to refer.",
     },
   ],
   "bhumi-school-nurse": [
     {
-      heading: "School nurse, contract",
-      body: "Five seats, assistant 5th, open until 23 Mangsir 2083. Same notice and the same in-person application. Registration and the PCL nursing certificate are what the notice asks you to bring.",
+      heading: "No commission syllabus",
+      body: "Five school-nurse seats on the same notice, assistant 5th, open until 23 Mangsir 2083. No separate syllabus file.",
     },
     {
-      heading: "What to revise",
-      body: "Revise the school day rather than a ward: morning inspection, first aid, immunisation records, nutrition, menstrual health, and how you talk to a parent. Know the danger signs you do not treat at school and must refer. A short health-education talk, practised out loud, is the likely interview.",
+      heading: "What the notice says to be qualified in",
+      body: "PCL nursing, aimed at a school: first aid, immunisation records, child health, and a short health talk. That is the qualification the notice names.",
     },
   ],
   "bhumi-surveyor": [
     {
-      heading: "Surveyor, contract",
-      body: "One seat, assistant 5th, advertisement 05/083/084, open until 23 Mangsir 2083. Apply in person. The notice does not attach a Lok Sewa syllabus.",
+      heading: "No commission syllabus",
+      body: "Surveyor, assistant 5th, advertisement 05/083/084, open until 23 Mangsir 2083. The notice does not attach a syllabus.",
     },
     {
-      heading: "What to revise",
-      body: "Revise the diploma: chain and compass, levelling, booking, area, and reading a cadastral map. Be able to describe how you would measure a plot that is not a rectangle, and how you would report a discrepancy to the municipal office. Bring the academic certificates the notice names.",
+      heading: "What the notice says to be qualified in",
+      body: "The survey diploma the notice asks for: chain and compass, levelling, area, and map reading.",
     },
   ],
   "bhumi-radio": [
     {
-      heading: "Radiographer, contract",
-      body: "One seat, assistant 5th, open until 23 Mangsir 2083. Apply in person with council registration if the notice requires it. There is no national radiology syllabus attached.",
+      heading: "No commission syllabus",
+      body: "Radiographer, assistant 5th, open until 23 Mangsir 2083. No syllabus file on the notice.",
     },
     {
-      heading: "What to revise",
-      body: "Revise positioning for chest, limbs and spine, radiation protection for the patient and for yourself, and the difference between a film and a digital image. In a municipal hospital the questions are practical: what you check before an exposure, and what you refuse to do without a request form.",
+      heading: "What the notice says to be qualified in",
+      body: "The radiography diploma and council registration the notice asks for: positioning, radiation safety, and the exposure you may make only with a request.",
     },
   ],
   "bhumi-watch": [
     {
-      heading: "Watchman",
-      body: "Unclassified, one seat, open until 23 Mangsir 2083. There is no academic paper. Read the municipal notice for age and the documents. At the office, be ready to say which gate you would watch, how you record a visitor, and what you do if there is a fire.",
+      heading: "No syllabus",
+      body: "Watchman, unclassified, one seat, open until 23 Mangsir 2083. The notice has no academic syllabus. Read its age and document lines.",
     },
   ],
   "bhumi-helper": [
     {
-      heading: "Office helper",
-      body: "Unclassified, one seat, open until 23 Mangsir 2083. There is no syllabus. Read the notice for the documents. The work is the office: files, tea, cleaning, and carrying a letter. Be ready to describe a morning routine and how you would not misplace a registered document.",
+      heading: "No syllabus",
+      body: "Office helper, unclassified, one seat, open until 23 Mangsir 2083. The notice has no academic syllabus. Read its document lines.",
     },
   ],
 };

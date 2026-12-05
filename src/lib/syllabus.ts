@@ -60,7 +60,7 @@ function syllabus(
 }
 
 const NRB_WINDOW =
-  "Still open. 17 Mangsir 2083 is the last day at the normal fee. Double fee runs to 24 Mangsir. Apply on jobs.nrb.org.np.";
+  "Still open on double fee until 24 Mangsir 2083. The normal fee ended 17 Mangsir. Apply on jobs.nrb.org.np.";
 
 const NRB_NOTES: Record<string, string[]> = {
   "nrb-11-2083": [
@@ -481,8 +481,9 @@ function closedBank(item: Vacancy): Syllabus | undefined {
       ],
       item.id === "nea-open-2083-84"
         ? [
-            "Last day. The double-fee window ends 17 Mangsir 2083. Apply at career.nea.org.np.",
-            "Open the open-competition syllabus shelf and take the file for your service and level, not the internal-promotion shelf.",
+            "The double-fee window ended 17 Mangsir 2083. This advertisement is closed.",
+            "The double-fee window ended 17 Mangsir 2083. This advertisement is closed.",
+            "While it was open, the file to use was the open-competition syllabus shelf for your service and level, not the internal-promotion shelf.",
             "Study order: the exam scheme (written exam of 200, then an interview of 30), then the general-knowledge and IQ section, then the service subject.",
           ]
         : undefined,
