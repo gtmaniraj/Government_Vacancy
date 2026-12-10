@@ -1,6 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { extraBundle } from "@/data/openings";
 import { daysFromToday, formatBs, todayBsIso } from "@/lib/bs";
+import { examForPscPost } from "@/lib/exam-dates";
 import { annotateVacancy } from "@/lib/translate";
 import type { Board, SourceHealth, SourceId, Vacancy, VacancyStatus } from "@/lib/vacancies";
 
@@ -133,6 +134,8 @@ async function fetchPscAds(today: string): Promise<Vacancy[]> {
     const doubleDeadlineBs = row.doublePaymentLastDate || undefined;
     const title = row.post?.trim() || "Untitled post";
     const timing = vacancyStatus("vacancy", deadlineBs, doubleDeadlineBs, today);
+    const exam = examForPscPost(title);
+    const fromThisNotice = deadlineBs === "2083-09-14";
     return {
       id: `psc-ad-${row.advertisementCode ?? index}-${index}`,
       sourceId: "psc" as const,
@@ -146,8 +149,11 @@ async function fetchPscAds(today: string): Promise<Vacancy[]> {
       applications: typeof row.paidApplications === "number" ? row.paidApplications : undefined,
       deadlineBs,
       doubleDeadlineBs,
-      href: "https://psc.gov.np/category/advertisement/all",
+      examDateBs: exam?.examDateBs,
+      examLabel: exam?.examLabel,
+      href: fromThisNotice ? "https://psc.gov.np/file/8-23" : "https://psc.gov.np/category/advertisement/all",
       applyUrl: "https://psconline1.psc.gov.np",
+      pdfUrl: fromThisNotice ? "https://psc.gov.np/site_uploads/files/-1931509832.pdf" : undefined,
       kind: "vacancy" as const,
       status: timing.status,
       daysLeft: timing.daysLeft,
@@ -307,13 +313,6 @@ export async function loadBoard(fresh: boolean): Promise<Board> {
   const pscOk = pscAds.health.ok || pscNotes.health.ok;
   const pscError = [pscAds.health.error, pscNotes.health.error].filter(Boolean).join("; ");
 
-  const tscSeed = extras.items.filter((item) => item.sourceId === "tsc").length;
-  tsc.health.count += tscSeed;
-  if (!tsc.health.ok && tscSeed > 0) {
-    tsc.health.ok = true;
-    tsc.health.error = undefined;
-  }
-
   const sources: SourceHealth[] = [
     {
       id: "psc",
@@ -333,7 +332,7 @@ export async function loadBoard(fresh: boolean): Promise<Board> {
     todayLabel: formatBs(todayBs),
     sources,
     items: sortItems(
-      [...pscAds.items, ...pscNotes.items, ...tsc.items, ...extras.items].map(annotateVacancy),
+      [...pscAds.items, ...pscNotes.items, ...tsc.items, ...(pscAds.health.ok ? extras.items.filter((item) => !item.id.startsWith("psc-snap-")) : extras.items)].map(annotateVacancy),
     ),
   };
 

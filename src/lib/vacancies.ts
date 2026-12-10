@@ -41,6 +41,10 @@ export type Vacancy = {
   note?: string;
   deadlineBs?: string;
   doubleDeadlineBs?: string;
+  /** First written-exam date, Bikram Sambat YYYY-MM-DD, from the official notice. */
+  examDateBs?: string;
+  /** Exam date and time as printed. Used when one post has more than one paper. */
+  examLabel?: string;
   publishedLabel?: string;
   href: string;
   applyUrl?: string;

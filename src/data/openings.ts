@@ -1,5 +1,7 @@
+import { examForPscPost } from "@/lib/exam-dates";
 import { vacancyTiming } from "@/lib/timing";
 import type { PostCategory, SourceHealth, SourceId, Vacancy } from "@/lib/vacancies";
+import pscOpen from "@/data/psc-open.json";
 
 /**
  * Checked 9 Mangsir 2083 (25 November 2026).
@@ -29,6 +31,8 @@ type Seed = {
   note?: string;
   deadlineBs?: string;
   doubleDeadlineBs?: string;
+  examDateBs?: string;
+  examLabel?: string;
   publishedLabel?: string;
   href: string;
   applyUrl?: string;
@@ -206,6 +210,58 @@ function hospitalPosts(today: string): Vacancy[] {
       today,
     ),
   ];
+}
+
+function pscOfficeProvince(name: string): string | undefined {
+  if (/काठमाडौ/.test(name)) return "Bagmati";
+  if (/बुटवल/.test(name)) return "Lumbini";
+  if (/सुर्खेत/.test(name)) return "Karnali";
+  if (/दिपायल/.test(name)) return "Sudurpashchim";
+  if (/धनकुटा/.test(name)) return "Koshi";
+  if (/पोखरा/.test(name)) return "Gandaki";
+  if (/जलेश्वर/.test(name)) return "Madhesh";
+  return undefined;
+}
+
+function pscCategory(post: string): PostCategory {
+  if (/हेल्थ|नर्स|कविराज|ल्याब|फार्मेसी|रेडियोग्राफ|डेन्टल|अप्टिस|फिजियो/.test(post)) return "medical";
+  if (/कम्प्यूटर|सूचना प्रविधि/.test(post)) return "it";
+  if (/इन्जिनियर|इलेक्ट्र|सर्भे|टेक्निसियन|केमिष्ट/.test(post)) return "engineering";
+  if (/लेखा/.test(post)) return "accounts";
+  if (/रेन्जर/.test(post)) return "forestry";
+  if (/कृषि|प्राविधिक सहायक/.test(post)) return "agriculture";
+  return "administration";
+}
+
+function pscSnapshot(today: string): Vacancy[] {
+  return pscOpen.ads.map((ad, index) => {
+    const exam = examForPscPost(ad.post);
+    return stamp(
+      {
+        id: `psc-snap-${ad.code}-${index}`,
+        sourceId: "psc",
+        source: "Lok Sewa Aayog",
+        title: ad.post,
+        organization: ad.organization,
+        post: ad.post,
+        level: ad.level,
+        openings: ad.openings,
+        code: ad.code,
+        category: pscCategory(ad.post),
+        province: pscOfficeProvince(ad.organization),
+        deadlineBs: ad.deadlineBs,
+        doubleDeadlineBs: ad.doubleDeadlineBs,
+        examDateBs: exam?.examDateBs,
+        examLabel: exam?.examLabel,
+        publishedLabel: "23 Mangsir 2083",
+        href: "https://psc.gov.np/file/8-23",
+        applyUrl: "https://psconline1.psc.gov.np",
+        kind: "vacancy",
+        note: "Lok Sewa advertisement published 23 Mangsir 2083. Apply on psconline1.psc.gov.np. Fee Rs 700, plus Rs 200 for each extra group. The written-exam date is from that notice.",
+      },
+      today,
+    );
+  });
 }
 
 export function extraBundle(today: string): { sources: SourceHealth[]; items: Vacancy[] } {
@@ -734,6 +790,8 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
     code: "30/2083-84",
     deadlineBs: "2083-08-14",
     doubleDeadlineBs: "2083-08-21",
+    examDateBs: "2083-09-26",
+    examLabel: "Preliminary exam 26 Poush 2083",
     publishedLabel: "24 Kartik 2083",
     href: "https://ppsc.karnali.gov.np/",
     applyUrl: "https://ppsconline.karnali.gov.np/",
@@ -840,6 +898,7 @@ export function extraBundle(today: string): { sources: SourceHealth[]; items: Va
     ...provinceDoors.map((item) => stamp(item, today)),
     ...localPosts(today),
     ...hospitalPosts(today),
+    ...pscSnapshot(today),
   );
 
   const count = (id: SourceId) => items.filter((item) => item.sourceId === id).length;

@@ -669,6 +669,7 @@ function factRows(item: Vacancy): { label: string; value: string }[] {
   if (item.code) rows.push({ label: "Ad no.", value: item.code });
   if (item.deadlineBs) rows.push({ label: "Deadline", value: formatBs(item.deadlineBs) });
   if (item.doubleDeadlineBs) rows.push({ label: "Double fee", value: formatBs(item.doubleDeadlineBs) });
+  if (item.examDateBs) rows.push({ label: "Exam", value: formatBs(item.examDateBs) });
   if (item.publishedLabel && !item.deadlineBs) rows.push({ label: "Published", value: item.publishedLabel });
   if (typeof item.applications === "number" && item.applications > 0) {
     rows.push({ label: "Paid forms", value: String(item.applications) });
@@ -712,6 +713,7 @@ function Row({ item }: { item: Vacancy }) {
             ))}
           </dl>
         ) : null}
+        {item.examLabel ? <p className="mt-3 text-sm leading-relaxed">{item.examLabel}</p> : null}
         <SyllabusBlock item={item} />
         <div className="mt-4 flex flex-wrap gap-2">
           <a

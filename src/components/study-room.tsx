@@ -46,6 +46,7 @@ export function StudyRoom({ items }: { items: Vacancy[] }) {
               <p className="num mt-2 text-sm text-muted">
                 {item.deadlineBs ? `Deadline ${formatBs(item.deadlineBs)}` : "Open"}
                 {item.doubleDeadlineBs ? ` · double fee ${formatBs(item.doubleDeadlineBs)}` : ""}
+                {item.examLabel ? ` · exam ${item.examLabel}` : item.examDateBs ? ` · exam ${formatBs(item.examDateBs)}` : ""}
                 {typeof item.openings === "number" ? ` · ${item.openings} seats` : ""}
                 {item.province ? ` · ${item.province}` : ""}
               </p>
