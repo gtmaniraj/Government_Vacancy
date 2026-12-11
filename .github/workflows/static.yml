@@ -4,11 +4,13 @@ on:
   push:
     branches: ["main"]
   schedule:
+    # 7:00 and 19:00 Nepal time. GitHub may start these late.
     - cron: "15 1 * * *"
+    - cron: "15 13 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -29,7 +31,7 @@ jobs:
           cache: npm
       - name: Install
         run: npm ci
-      - name: Build static site
+      - name: Refresh vacancies and build
         run: npm run build:pages
         env:
           VITE_BASE_PATH: ${{ vars.PAGES_BASE != '' && vars.PAGES_BASE || '/Government_Vacancy/' }}
@@ -37,6 +39,16 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: pages
+      - name: Commit the refreshed vacancy list
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/board.snapshot.json public/board.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh vacancies from the official sites"
+          git push
 
   deploy:
     needs: build
