@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-11T09:48:10.124Z",
-  "todayBs": "2083-08-25",
-  "todayLabel": "25 Mangsir 2083",
+  "fetchedAt": "2026-12-12T06:35:38.591Z",
+  "todayBs": "2083-08-26",
+  "todayLabel": "26 Mangsir 2083",
   "sources": [
     {
       "id": "psc",
       "name": "Lok Sewa Aayog",
       "homepage": "https://psc.gov.np",
       "ok": true,
-      "count": 161
+      "count": 162
     },
     {
       "id": "tsc",
@@ -78,7 +78,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "10001-10002/2083-84",
-      "applications": 35,
+      "applications": 41,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-23",
@@ -88,7 +88,7 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "ना. सु. वा सो सरह",
       "titleEn": "Other notice"
@@ -103,7 +103,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "10101-10101/2083-84",
-      "applications": 23,
+      "applications": 29,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -113,7 +113,7 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "engineering",
       "titleNp": "सव-इन्जिनियर",
       "titleEn": "Sub-Engineer"
@@ -138,7 +138,7 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "मौसम विज्ञान सहायक वा सो सरह",
       "titleEn": "Administration notice"
@@ -153,7 +153,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "10104-10104/2083-84",
-      "applications": 4,
+      "applications": 7,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-05",
@@ -163,7 +163,7 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "सर्भेक्षक वा सो सरह",
       "titleEn": "Other notice"
@@ -188,7 +188,7 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "medical",
       "titleNp": "हेल्थ असिष्टेण्ट",
       "titleEn": "Medical notice"
@@ -203,7 +203,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 6,
       "code": "11301-11304/2083-84",
-      "applications": 35,
+      "applications": 42,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-23",
@@ -213,13 +213,38 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "ना. सु. वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-11402-11402/2083-84-6",
+      "id": "psc-ad-11401-11401/2083-84-6",
+      "sourceId": "psc",
+      "source": "Lok Sewa Aayog",
+      "title": "प्राविधिक सहायक/संचार सहायक",
+      "organization": "लोक सेवा आयोग, जलेश्वर कार्यालय",
+      "post": "प्राविधिक सहायक/संचार सहायक",
+      "level": "रा०प०अनं० प्रथम",
+      "openings": 1,
+      "code": "11401-11401/2083-84",
+      "applications": 0,
+      "deadlineBs": "2083-09-14",
+      "doubleDeadlineBs": "2083-09-21",
+      "examDateBs": "2083-10-27",
+      "examLabel": "Agriculture 27 Magh, archaeology 29 Magh or 3 Falgun, revenue inspection 3 Falgun 2083. The group is on the advertisement.",
+      "href": "https://psc.gov.np/file/8-23",
+      "applyUrl": "https://psconline1.psc.gov.np",
+      "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
+      "kind": "vacancy",
+      "status": "open",
+      "daysLeft": 17,
+      "category": "administration",
+      "titleNp": "प्राविधिक सहायक/संचार सहायक",
+      "titleEn": "Administration: Technical Assistant"
+    },
+    {
+      "id": "psc-ad-11402-11402/2083-84-7",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मौसम विज्ञान सहायक वा सो सरह",
@@ -228,7 +253,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "11402-11402/2083-84",
-      "applications": 1,
+      "applications": 2,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-29",
@@ -238,13 +263,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "मौसम विज्ञान सहायक वा सो सरह",
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-11403-11403/2083-84-7",
+      "id": "psc-ad-11403-11403/2083-84-8",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर अपरेटर",
@@ -263,13 +288,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "it",
       "titleNp": "कम्प्यूटर अपरेटर",
       "titleEn": "IT notice"
     },
     {
-      "id": "psc-ad-11404-11404/2083-84-8",
+      "id": "psc-ad-11404-11404/2083-84-9",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "हेल्थ असिष्टेण्ट",
@@ -278,7 +303,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 1,
       "code": "11404-11404/2083-84",
-      "applications": 7,
+      "applications": 8,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-04",
@@ -288,13 +313,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "medical",
       "titleNp": "हेल्थ असिष्टेण्ट",
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-11901-11907/2083-84-9",
+      "id": "psc-ad-11901-11907/2083-84-10",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "ना. सु. वा सो सरह",
@@ -303,7 +328,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 27,
       "code": "11901-11907/2083-84",
-      "applications": 190,
+      "applications": 246,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-23",
@@ -313,13 +338,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "ना. सु. वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-11908-11912/2083-84-10",
+      "id": "psc-ad-11908-11912/2083-84-11",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मानव अधिकार सहायक,लेखापाल",
@@ -328,7 +353,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 12,
       "code": "11908-11912/2083-84",
-      "applications": 47,
+      "applications": 69,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-12-24",
@@ -338,13 +363,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "accounts",
       "titleNp": "मानव अधिकार सहायक,लेखापाल",
       "titleEn": "Accounts notice"
     },
     {
-      "id": "psc-ad-12001-12001/2083-84-11",
+      "id": "psc-ad-12001-12001/2083-84-12",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सव- इन्जिनियर वा सो सरह",
@@ -353,7 +378,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "12001-12001/2083-84",
-      "applications": 9,
+      "applications": 10,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -363,13 +388,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "engineering",
       "titleNp": "सव- इन्जिनियर वा सो सरह",
       "titleEn": "Engineering: Engineer"
     },
     {
-      "id": "psc-ad-12002-12003/2083-84-12",
+      "id": "psc-ad-12002-12003/2083-84-13",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "इलेक्ट्रिसियन/इलेक्ट्रिकल टेक्निसियन/ओभरसियर",
@@ -378,7 +403,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "12002-12003/2083-84",
-      "applications": 13,
+      "applications": 16,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -388,13 +413,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "engineering",
       "titleNp": "इलेक्ट्रिसियन/इलेक्ट्रिकल टेक्निसियन/ओभरसियर",
       "titleEn": "Engineering: Overseer"
     },
     {
-      "id": "psc-ad-12004-12005/2083-84-13",
+      "id": "psc-ad-12004-12005/2083-84-14",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सिनियर इलेक्ट्रिसियन",
@@ -403,7 +428,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "12004-12005/2083-84",
-      "applications": 0,
+      "applications": 1,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-10",
@@ -413,13 +438,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "सिनियर इलेक्ट्रिसियन",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12006-12009/2083-84-14",
+      "id": "psc-ad-12006-12009/2083-84-15",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "असिष्टेण्ट जियोलोजिष्ट",
@@ -428,7 +453,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 5,
       "code": "12006-12009/2083-84",
-      "applications": 6,
+      "applications": 7,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-28",
@@ -438,13 +463,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "असिष्टेण्ट जियोलोजिष्ट",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12010-12010/2083-84-15",
+      "id": "psc-ad-12010-12010/2083-84-16",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सर्भेक्षक वा सो सरह",
@@ -453,7 +478,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "12010-12010/2083-84",
-      "applications": 3,
+      "applications": 5,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-05",
@@ -463,13 +488,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "सर्भेक्षक वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12011-12013/2083-84-16",
+      "id": "psc-ad-12011-12013/2083-84-17",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "असिष्टेन्ट केमिष्ट/स्याम्प्लर",
@@ -488,13 +513,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "असिष्टेन्ट केमिष्ट/स्याम्प्लर",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12014-12015/2083-84-17",
+      "id": "psc-ad-12014-12015/2083-84-18",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -503,7 +528,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "12014-12015/2083-84",
-      "applications": 1,
+      "applications": 2,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-27",
@@ -513,13 +538,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "प्राविधिक सहायक",
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-12016-12018/2083-84-18",
+      "id": "psc-ad-12016-12018/2083-84-19",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "रेन्जर",
@@ -528,7 +553,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 5,
       "code": "12016-12018/2083-84",
-      "applications": 26,
+      "applications": 43,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-28",
@@ -538,13 +563,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "रेन्जर",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12019-12022/2083-84-19",
+      "id": "psc-ad-12019-12022/2083-84-20",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर अपरेटर",
@@ -553,7 +578,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 11,
       "code": "12019-12022/2083-84",
-      "applications": 69,
+      "applications": 86,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-25",
@@ -563,13 +588,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "it",
       "titleNp": "कम्प्यूटर अपरेटर",
       "titleEn": "IT notice"
     },
     {
-      "id": "psc-ad-12023-12027/2083-84-20",
+      "id": "psc-ad-12023-12027/2083-84-21",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर टेक्निसियन",
@@ -578,7 +603,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 9,
       "code": "12023-12027/2083-84",
-      "applications": 6,
+      "applications": 8,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-06",
@@ -588,13 +613,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "it",
       "titleNp": "कम्प्यूटर टेक्निसियन",
       "titleEn": "IT notice"
     },
     {
-      "id": "psc-ad-12028-12028/2083-84-21",
+      "id": "psc-ad-12028-12028/2083-84-22",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "आर्टिप्ट",
@@ -611,13 +636,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "आर्टिप्ट",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12029-12029/2083-84-22",
+      "id": "psc-ad-12029-12029/2083-84-23",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "अनुसन्धान सहायक",
@@ -634,13 +659,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "अनुसन्धान सहायक",
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-12030-12032/2083-84-23",
+      "id": "psc-ad-12030-12032/2083-84-24",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सहायक पथ प्रर्दशक",
@@ -659,13 +684,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "सहायक पथ प्रर्दशक",
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-12033-12035/2083-84-24",
+      "id": "psc-ad-12033-12035/2083-84-25",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -684,13 +709,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "प्राविधिक सहायक",
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-12036-12038/2083-84-25",
+      "id": "psc-ad-12036-12038/2083-84-26",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -709,13 +734,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "प्राविधिक सहायक",
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-12039-12039/2083-84-26",
+      "id": "psc-ad-12039-12039/2083-84-27",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "टेक्सीडर्मिष्ट",
@@ -732,13 +757,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "टेक्सीडर्मिष्ट",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12040-12040/2083-84-27",
+      "id": "psc-ad-12040-12040/2083-84-28",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "पुस्तकालय सहायक",
@@ -747,7 +772,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "12040-12040/2083-84",
-      "applications": 3,
+      "applications": 4,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-29",
@@ -757,13 +782,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "पुस्तकालय सहायक",
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-12041-12042/2083-84-28",
+      "id": "psc-ad-12041-12042/2083-84-29",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर अपरेटर",
@@ -772,7 +797,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "12041-12042/2083-84",
-      "applications": 34,
+      "applications": 42,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-25",
@@ -782,13 +807,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "it",
       "titleNp": "कम्प्यूटर अपरेटर",
       "titleEn": "IT notice"
     },
     {
-      "id": "psc-ad-12043-12043/2083-84-29",
+      "id": "psc-ad-12043-12043/2083-84-30",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "म्यासेज सञ्चलक",
@@ -797,7 +822,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "12043-12043/2083-84",
-      "applications": 0,
+      "applications": 1,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "href": "https://psc.gov.np/file/8-23",
@@ -805,13 +830,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "म्यासेज सञ्चलक",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12044-12044/2083-84-30",
+      "id": "psc-ad-12044-12044/2083-84-31",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "रेकर्डिङ्ग अपरेटर",
@@ -828,13 +853,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "रेकर्डिङ्ग अपरेटर",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12045-12045/2083-84-31",
+      "id": "psc-ad-12045-12045/2083-84-32",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "इलेक्ट्रिकल ओभरसियर वा सो सरह",
@@ -843,7 +868,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "12045-12045/2083-84",
-      "applications": 0,
+      "applications": 2,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -853,13 +878,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "engineering",
       "titleNp": "इलेक्ट्रिकल ओभरसियर वा सो सरह",
       "titleEn": "Engineering: Overseer"
     },
     {
-      "id": "psc-ad-12046-12052/2083-84-32",
+      "id": "psc-ad-12046-12052/2083-84-33",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "स्टाफ नर्स",
@@ -868,7 +893,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 481,
       "code": "12046-12052/2083-84",
-      "applications": 266,
+      "applications": 350,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-08",
@@ -878,13 +903,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "स्टाफ नर्स",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12053-12057/2083-84-33",
+      "id": "psc-ad-12053-12057/2083-84-34",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मिडवाइफ नर्स",
@@ -893,7 +918,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 8,
       "code": "12053-12057/2083-84",
-      "applications": 27,
+      "applications": 43,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-09",
@@ -903,13 +928,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "medical",
       "titleNp": "मिडवाइफ नर्स",
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-12058-12061/2083-84-34",
+      "id": "psc-ad-12058-12061/2083-84-35",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "डेन्टल हाइजिनिष्ट",
@@ -918,7 +943,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 4,
       "code": "12058-12061/2083-84",
-      "applications": 6,
+      "applications": 8,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-08",
@@ -928,13 +953,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "डेन्टल हाइजिनिष्ट",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12062-12062/2083-84-35",
+      "id": "psc-ad-12062-12062/2083-84-36",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कविराज",
@@ -953,13 +978,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "कविराज",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12063-12066/2083-84-36",
+      "id": "psc-ad-12063-12066/2083-84-37",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "ल्याब टेक्निसियन",
@@ -968,7 +993,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 6,
       "code": "12063-12066/2083-84",
-      "applications": 35,
+      "applications": 51,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-27",
@@ -978,13 +1003,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "ल्याब टेक्निसियन",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12067-12071/2083-84-37",
+      "id": "psc-ad-12067-12071/2083-84-38",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "फिजियोथेरापी असिस्टेण्ट",
@@ -993,7 +1018,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 10,
       "code": "12067-12071/2083-84",
-      "applications": 8,
+      "applications": 10,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "href": "https://psc.gov.np/file/8-23",
@@ -1001,13 +1026,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "फिजियोथेरापी असिस्टेण्ट",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12072-12076/2083-84-38",
+      "id": "psc-ad-12072-12076/2083-84-39",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "फार्मेसी सहायक",
@@ -1016,7 +1041,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 14,
       "code": "12072-12076/2083-84",
-      "applications": 58,
+      "applications": 87,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-26",
@@ -1026,13 +1051,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "medical",
       "titleNp": "फार्मेसी सहायक",
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-12077-12079/2083-84-39",
+      "id": "psc-ad-12077-12079/2083-84-40",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "हेल्थ असिस्टेन्ट (सि.अ.हे.व)/हेल्थ असिस्टेन्ट",
@@ -1041,7 +1066,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 5,
       "code": "12077-12079/2083-84",
-      "applications": 22,
+      "applications": 24,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-04",
@@ -1051,13 +1076,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "medical",
       "titleNp": "हेल्थ असिस्टेन्ट (सि.अ.हे.व)/हेल्थ असिस्टेन्ट",
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-12080-12082/2083-84-40",
+      "id": "psc-ad-12080-12082/2083-84-41",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "रेडियोग्राफर",
@@ -1066,7 +1091,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 4,
       "code": "12080-12082/2083-84",
-      "applications": 12,
+      "applications": 15,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-09",
@@ -1076,13 +1101,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "रेडियोग्राफर",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12083-12084/2083-84-41",
+      "id": "psc-ad-12083-12084/2083-84-42",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "अप्टिसियन सहायक",
@@ -1091,7 +1116,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 3,
       "code": "12083-12084/2083-84",
-      "applications": 4,
+      "applications": 5,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-03",
@@ -1101,13 +1126,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "अप्टिसियन सहायक",
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-12085-12088/2083-84-42",
+      "id": "psc-ad-12085-12088/2083-84-43",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "बायोमेडिकल टेक्निसियन",
@@ -1116,7 +1141,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 6,
       "code": "12085-12088/2083-84",
-      "applications": 11,
+      "applications": 12,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "href": "https://psc.gov.np/file/8-23",
@@ -1124,13 +1149,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "medical",
       "titleNp": "बायोमेडिकल टेक्निसियन",
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-12089-12089/2083-84-43",
+      "id": "psc-ad-12089-12089/2083-84-44",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सूचना प्रविधि सहायक",
@@ -1149,13 +1174,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "it",
       "titleNp": "सूचना प्रविधि सहायक",
       "titleEn": "Information Technology सहायक"
     },
     {
-      "id": "psc-ad-12951-12951/2083-84-44",
+      "id": "psc-ad-12951-12951/2083-84-45",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सव-इन्जिनियर",
@@ -1164,7 +1189,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "12951-12951/2083-84",
-      "applications": 15,
+      "applications": 19,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1174,13 +1199,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "engineering",
       "titleNp": "सव-इन्जिनियर",
       "titleEn": "Sub-Engineer"
     },
     {
-      "id": "psc-ad-12952-12952/2083-84-45",
+      "id": "psc-ad-12952-12952/2083-84-46",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सव- इन्जिनियर वा सो सरह",
@@ -1189,7 +1214,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "12952-12952/2083-84",
-      "applications": 4,
+      "applications": 5,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1199,13 +1224,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "engineering",
       "titleNp": "सव- इन्जिनियर वा सो सरह",
       "titleEn": "Engineering: Engineer"
     },
     {
-      "id": "psc-ad-12953-12954/2083-84-46",
+      "id": "psc-ad-12953-12954/2083-84-47",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सञ्चार सहायक",
@@ -1222,13 +1247,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "सञ्चार सहायक",
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-12955-12955/2083-84-47",
+      "id": "psc-ad-12955-12955/2083-84-48",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सिनियर मेकानिक्स",
@@ -1245,13 +1270,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "सिनियर मेकानिक्स",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12956-12957/2083-84-48",
+      "id": "psc-ad-12956-12957/2083-84-49",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -1260,7 +1285,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "12956-12957/2083-84",
-      "applications": 4,
+      "applications": 5,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-27",
@@ -1270,13 +1295,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "प्राविधिक सहायक",
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-12958-12958/2083-84-49",
+      "id": "psc-ad-12958-12958/2083-84-50",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "रेन्जर",
@@ -1295,13 +1320,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "रेन्जर",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-12959-12963/2083-84-50",
+      "id": "psc-ad-12959-12963/2083-84-51",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर अपरेटर",
@@ -1310,7 +1335,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 10,
       "code": "12959-12963/2083-84",
-      "applications": 32,
+      "applications": 36,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-25",
@@ -1320,13 +1345,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "it",
       "titleNp": "कम्प्यूटर अपरेटर",
       "titleEn": "IT notice"
     },
     {
-      "id": "psc-ad-12964-12965/2083-84-51",
+      "id": "psc-ad-12964-12965/2083-84-52",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -1335,7 +1360,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "12964-12965/2083-84",
-      "applications": 34,
+      "applications": 41,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-27",
@@ -1345,13 +1370,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "प्राविधिक सहायक",
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-12967-12967/2083-84-52",
+      "id": "psc-ad-12967-12967/2083-84-53",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "स्टाफ नर्स",
@@ -1370,13 +1395,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "स्टाफ नर्स",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-13901-13902/2083-84-53",
+      "id": "psc-ad-13901-13902/2083-84-54",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "इलेक्ट्रिसियन/इलेक्ट्रिकल टेक्निसिय",
@@ -1385,7 +1410,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "13901-13902/2083-84",
-      "applications": 2,
+      "applications": 5,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1395,13 +1420,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "इलेक्ट्रिसियन/इलेक्ट्रिकल टेक्निसिय",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-13903-13903/2083-84-54",
+      "id": "psc-ad-13903-13903/2083-84-55",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मौसम विज्ञान सहायक वा सो सरह",
@@ -1420,13 +1445,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "मौसम विज्ञान सहायक वा सो सरह",
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-13904-13906/2083-84-55",
+      "id": "psc-ad-13904-13906/2083-84-56",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सर्भेक्षक वा सो सरह",
@@ -1435,7 +1460,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "13904-13906/2083-84",
-      "applications": 10,
+      "applications": 12,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-05",
@@ -1445,13 +1470,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "सर्भेक्षक वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-13908-13908/2083-84-56",
+      "id": "psc-ad-13908-13908/2083-84-57",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -1470,13 +1495,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "प्राविधिक सहायक",
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-13909-13910/2083-84-57",
+      "id": "psc-ad-13909-13910/2083-84-58",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर अपरेटर",
@@ -1485,7 +1510,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "13909-13910/2083-84",
-      "applications": 7,
+      "applications": 10,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-25",
@@ -1495,13 +1520,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "it",
       "titleNp": "कम्प्यूटर अपरेटर",
       "titleEn": "IT notice"
     },
     {
-      "id": "psc-ad-13911-13911/2083-84-58",
+      "id": "psc-ad-13911-13911/2083-84-59",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर टेक्निसियन",
@@ -1520,13 +1545,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "it",
       "titleNp": "कम्प्यूटर टेक्निसियन",
       "titleEn": "IT notice"
     },
     {
-      "id": "psc-ad-13912-13914/2083-84-59",
+      "id": "psc-ad-13912-13914/2083-84-60",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -1535,7 +1560,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "13912-13914/2083-84",
-      "applications": 29,
+      "applications": 40,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-27",
@@ -1545,13 +1570,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "प्राविधिक सहायक",
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-13915-13915/2083-84-60",
+      "id": "psc-ad-13915-13915/2083-84-61",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सहायक छविकार",
@@ -1570,13 +1595,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "सहायक छविकार",
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-13916-13916/2083-84-61",
+      "id": "psc-ad-13916-13916/2083-84-62",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सहायक पथ प्रर्दशक",
@@ -1595,13 +1620,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "सहायक पथ प्रर्दशक",
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-13917-13919/2083-84-62",
+      "id": "psc-ad-13917-13919/2083-84-63",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "हेल्थ असिस्टेन्ट (सि.अ.हे.व)/हेल्थ असिस्टेन्ट",
@@ -1610,7 +1635,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 3,
       "code": "13917-13919/2083-84",
-      "applications": 8,
+      "applications": 9,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-04",
@@ -1620,13 +1645,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "medical",
       "titleNp": "हेल्थ असिस्टेन्ट (सि.अ.हे.व)/हेल्थ असिस्टेन्ट",
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-14751-14753/2083-84-63",
+      "id": "psc-ad-14751-14753/2083-84-64",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "ना. सु. वा सो सरह",
@@ -1635,7 +1660,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 4,
       "code": "14751-14753/2083-84",
-      "applications": 28,
+      "applications": 32,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-23",
@@ -1645,13 +1670,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "ना. सु. वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-14851-14853/2083-84-64",
+      "id": "psc-ad-14851-14853/2083-84-65",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सव-इन्जिनियर",
@@ -1660,7 +1685,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 6,
       "code": "14851-14853/2083-84",
-      "applications": 18,
+      "applications": 26,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1670,13 +1695,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "engineering",
       "titleNp": "सव-इन्जिनियर",
       "titleEn": "Sub-Engineer"
     },
     {
-      "id": "psc-ad-14854-14856/2083-84-65",
+      "id": "psc-ad-14854-14856/2083-84-66",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सव- इन्जिनियर वा सो सरह",
@@ -1685,7 +1710,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "14854-14856/2083-84",
-      "applications": 3,
+      "applications": 4,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1695,13 +1720,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "engineering",
       "titleNp": "सव- इन्जिनियर वा सो सरह",
       "titleEn": "Engineering: Engineer"
     },
     {
-      "id": "psc-ad-14857-14857/2083-84-66",
+      "id": "psc-ad-14857-14857/2083-84-67",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सिनियर अपरेटर",
@@ -1718,13 +1743,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "सिनियर अपरेटर",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-14858-14859/2083-84-67",
+      "id": "psc-ad-14858-14859/2083-84-68",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सर्भेक्षक वा सो सरह",
@@ -1743,13 +1768,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "सर्भेक्षक वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-14860-14860/2083-84-68",
+      "id": "psc-ad-14860-14860/2083-84-69",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "असिष्टेन्ट केमिष्ट वा सो सरह",
@@ -1768,13 +1793,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "असिष्टेन्ट केमिष्ट वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-14861-14861/2083-84-69",
+      "id": "psc-ad-14861-14861/2083-84-70",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -1793,13 +1818,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "प्राविधिक सहायक",
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-14862-14862/2083-84-70",
+      "id": "psc-ad-14862-14862/2083-84-71",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "रेन्जर",
@@ -1808,7 +1833,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "14862-14862/2083-84",
-      "applications": 1,
+      "applications": 2,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-28",
@@ -1818,13 +1843,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "रेन्जर",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-14863-14864/2083-84-71",
+      "id": "psc-ad-14863-14864/2083-84-72",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर अपरेटर",
@@ -1833,7 +1858,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "14863-14864/2083-84",
-      "applications": 6,
+      "applications": 7,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-25",
@@ -1843,13 +1868,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "it",
       "titleNp": "कम्प्यूटर अपरेटर",
       "titleEn": "IT notice"
     },
     {
-      "id": "psc-ad-15701-15702/2083-84-72",
+      "id": "psc-ad-15701-15702/2083-84-73",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "ना. सु. वा सो सरह",
@@ -1858,7 +1883,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "15701-15702/2083-84",
-      "applications": 6,
+      "applications": 8,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-23",
@@ -1868,13 +1893,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "ना. सु. वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-15802-15803/2083-84-73",
+      "id": "psc-ad-15802-15803/2083-84-74",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सव-इन्जिनियर",
@@ -1883,7 +1908,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "15802-15803/2083-84",
-      "applications": 7,
+      "applications": 10,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1893,13 +1918,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "engineering",
       "titleNp": "सव-इन्जिनियर",
       "titleEn": "Sub-Engineer"
     },
     {
-      "id": "psc-ad-15804-15804/2083-84-74",
+      "id": "psc-ad-15804-15804/2083-84-75",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक/संचार सहायक",
@@ -1918,13 +1943,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "प्राविधिक सहायक/संचार सहायक",
       "titleEn": "Administration: Technical Assistant"
     },
     {
-      "id": "psc-ad-15805-15805/2083-84-75",
+      "id": "psc-ad-15805-15805/2083-84-76",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मेकानिकल सुपरभाइजर",
@@ -1933,7 +1958,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "15805-15805/2083-84",
-      "applications": 0,
+      "applications": 1,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "href": "https://psc.gov.np/file/8-23",
@@ -1941,13 +1966,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "मेकानिकल सुपरभाइजर",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-15806-15806/2083-84-76",
+      "id": "psc-ad-15806-15806/2083-84-77",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मौसम विज्ञान सहायक वा सो सरह",
@@ -1956,7 +1981,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "15806-15806/2083-84",
-      "applications": 1,
+      "applications": 2,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-29",
@@ -1966,13 +1991,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "मौसम विज्ञान सहायक वा सो सरह",
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-15807-15808/2083-84-77",
+      "id": "psc-ad-15807-15808/2083-84-78",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -1991,13 +2016,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "प्राविधिक सहायक",
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-15809-15809/2083-84-78",
+      "id": "psc-ad-15809-15809/2083-84-79",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "रेन्जर",
@@ -2016,13 +2041,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "रेन्जर",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-15810-15810/2083-84-79",
+      "id": "psc-ad-15810-15810/2083-84-80",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सुब्बा",
@@ -2039,13 +2064,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "सुब्बा",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-15811-15811/2083-84-80",
+      "id": "psc-ad-15811-15811/2083-84-81",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -2054,7 +2079,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "15811-15811/2083-84",
-      "applications": 6,
+      "applications": 10,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-27",
@@ -2064,13 +2089,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "administration",
       "titleNp": "प्राविधिक सहायक",
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-15812-15813/2083-84-81",
+      "id": "psc-ad-15812-15813/2083-84-82",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "स्टाफ नर्स",
@@ -2089,13 +2114,13 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "other",
       "titleNp": "स्टाफ नर्स",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-15814-15814/2083-84-82",
+      "id": "psc-ad-15814-15814/2083-84-83",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "हेल्थ असिष्टेण्ट",
@@ -2104,7 +2129,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 1,
       "code": "15814-15814/2083-84",
-      "applications": 7,
+      "applications": 8,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-04",
@@ -2114,7 +2139,7 @@
       "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
       "kind": "vacancy",
       "status": "open",
-      "daysLeft": 18,
+      "daysLeft": 17,
       "category": "medical",
       "titleNp": "हेल्थ असिष्टेण्ट",
       "titleEn": "Medical notice"
@@ -2134,7 +2159,7 @@
       "note": "Not an open vacancy. Ads 1/2083 to 10/2083 are for current staff.",
       "titleEn": "Internal promotion and performance evaluation — NRB staff only",
       "status": "notice",
-      "daysLeft": -8
+      "daysLeft": -9
     },
     {
       "id": "tsc-/content/4275/promotion-result-review-notice--mahottari--saptari--siraha-/",
@@ -2228,7 +2253,7 @@
       "kind": "notice",
       "titleEn": "Internal promotion — current NEA staff only",
       "status": "notice",
-      "daysLeft": -15
+      "daysLeft": -16
     },
     {
       "id": "tsc-/content/4271/badhuwaresult1234/",
@@ -2380,7 +2405,7 @@
       "note": "Service-contract notice on the municipality site, published 9 Mangsir 2083. Deadline 23 Mangsir 2083. Apply in person at the municipal office, Nuwakot, Arghakhanchi. Seat counts are the ones printed on that notice.",
       "titleEn": "Public Health Officer",
       "status": "closed",
-      "daysLeft": -2
+      "daysLeft": -3
     },
     {
       "id": "bhumi-sn",
@@ -2402,7 +2427,7 @@
       "note": "Service-contract notice on the municipality site, published 9 Mangsir 2083. Deadline 23 Mangsir 2083. Apply in person at the municipal office, Nuwakot, Arghakhanchi. Seat counts are the ones printed on that notice.",
       "titleEn": "Staff Nurse",
       "status": "closed",
-      "daysLeft": -2
+      "daysLeft": -3
     },
     {
       "id": "bhumi-school-nurse",
@@ -2424,7 +2449,7 @@
       "note": "Service-contract notice on the municipality site, published 9 Mangsir 2083. Deadline 23 Mangsir 2083. Apply in person at the municipal office, Nuwakot, Arghakhanchi. Seat counts are the ones printed on that notice.",
       "titleEn": "School Nurse",
       "status": "closed",
-      "daysLeft": -2
+      "daysLeft": -3
     },
     {
       "id": "bhumi-surveyor",
@@ -2446,7 +2471,7 @@
       "note": "Service-contract notice on the municipality site, published 9 Mangsir 2083. Deadline 23 Mangsir 2083. Apply in person at the municipal office, Nuwakot, Arghakhanchi. Seat counts are the ones printed on that notice.",
       "titleEn": "Surveyor",
       "status": "closed",
-      "daysLeft": -2
+      "daysLeft": -3
     },
     {
       "id": "bhumi-radio",
@@ -2468,7 +2493,7 @@
       "note": "Service-contract notice on the municipality site, published 9 Mangsir 2083. Deadline 23 Mangsir 2083. Apply in person at the municipal office, Nuwakot, Arghakhanchi. Seat counts are the ones printed on that notice.",
       "titleEn": "Radiographer",
       "status": "closed",
-      "daysLeft": -2
+      "daysLeft": -3
     },
     {
       "id": "bhumi-watch",
@@ -2490,7 +2515,7 @@
       "note": "Service-contract notice on the municipality site, published 9 Mangsir 2083. Deadline 23 Mangsir 2083. Apply in person at the municipal office, Nuwakot, Arghakhanchi. Seat counts are the ones printed on that notice.",
       "titleEn": "Watchman",
       "status": "closed",
-      "daysLeft": -2
+      "daysLeft": -3
     },
     {
       "id": "bhumi-helper",
@@ -2512,7 +2537,7 @@
       "note": "Service-contract notice on the municipality site, published 9 Mangsir 2083. Deadline 23 Mangsir 2083. Apply in person at the municipal office, Nuwakot, Arghakhanchi. Seat counts are the ones printed on that notice.",
       "titleEn": "Office Helper",
       "status": "closed",
-      "daysLeft": -2
+      "daysLeft": -3
     },
     {
       "id": "nrb-11-2083",
@@ -2535,7 +2560,7 @@
       "note": "Master's in Economics, Management or Public Administration. Fee Rs 1,000, plus Rs 400 for each extra inclusive group.",
       "titleEn": "Assistant Director",
       "status": "closed",
-      "daysLeft": -8
+      "daysLeft": -9
     },
     {
       "id": "nrb-12-2083",
@@ -2558,7 +2583,7 @@
       "note": "CA, ACCA or CPA from a recognized institute.",
       "titleEn": "Assistant Director (Accounts and Audit)",
       "status": "closed",
-      "daysLeft": -8
+      "daysLeft": -9
     },
     {
       "id": "nrb-13-2083",
@@ -2581,7 +2606,7 @@
       "note": "Master's in Law, or a master's in Economics, Management or Public Administration plus a bachelor's in Law.",
       "titleEn": "Assistant Director (Commercial Law)",
       "status": "closed",
-      "daysLeft": -8
+      "daysLeft": -9
     },
     {
       "id": "nrb-14-2083",
@@ -2604,7 +2629,7 @@
       "note": "Bachelor's or above in Computer, Information Technology, or Electronics and Communication.",
       "titleEn": "Assistant Director (Information Technology)",
       "status": "closed",
-      "daysLeft": -8
+      "daysLeft": -9
     },
     {
       "id": "nrb-15-2083",
@@ -2627,7 +2652,7 @@
       "note": "10+2 or equivalent, plus a valid Lok Sewa pre-qualification certificate. Fee Rs 800, plus Rs 300 per extra group. 61 open seats in ads 11–15.",
       "titleEn": "Assistant",
       "status": "closed",
-      "daysLeft": -8
+      "daysLeft": -9
     },
     {
       "id": "koshi-mo",
@@ -2651,7 +2676,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Medical Officer",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-eng",
@@ -2675,7 +2700,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Engineer (Civil)",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-arch",
@@ -2699,7 +2724,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Engineer (Building and Architecture)",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-agri-ext",
@@ -2723,7 +2748,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Agriculture Extension Officer",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-crop",
@@ -2747,7 +2772,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Crop Development Officer",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-vet",
@@ -2771,7 +2796,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Veterinary Officer",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-livestock",
@@ -2795,7 +2820,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Livestock Development Officer",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-fish",
@@ -2819,7 +2844,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Fisheries Development Officer",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-edu",
@@ -2843,7 +2868,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Education Officer",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-pho",
@@ -2867,7 +2892,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Public Health Officer",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-lab",
@@ -2891,7 +2916,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Medical Lab Technologist",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-so",
@@ -2915,7 +2940,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Section Officer",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-ao",
@@ -2939,7 +2964,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Accounts Officer",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "id": "koshi-law",
@@ -2963,7 +2988,7 @@
       "note": "Koshi Province PSC notice 106/2083-84, local service, levels 7 and 8. Applications closed 22 Kartik 2083 (double fee). Seat figures are the reprinted open-plus-inclusive totals — confirm the PDF.",
       "titleEn": "Law Officer",
       "status": "closed",
-      "daysLeft": -40
+      "daysLeft": -41
     },
     {
       "sourceId": "ppsc",
@@ -2989,7 +3014,7 @@
       "post": "Administration Assistant",
       "titleEn": "Administration Assistant",
       "status": "closed",
-      "daysLeft": -11
+      "daysLeft": -12
     },
     {
       "sourceId": "ppsc",
@@ -3015,7 +3040,7 @@
       "post": "Accounts Assistant",
       "titleEn": "Accounts Assistant",
       "status": "closed",
-      "daysLeft": -11
+      "daysLeft": -12
     },
     {
       "sourceId": "ppsc",
@@ -3041,7 +3066,7 @@
       "post": "Junior Technical Assistant",
       "titleEn": "Junior Technical Assistant (Agriculture)",
       "status": "closed",
-      "daysLeft": -11
+      "daysLeft": -12
     },
     {
       "sourceId": "ppsc",
@@ -3067,7 +3092,7 @@
       "post": "Junior Animal Health Technician",
       "titleEn": "Junior Animal Health Technician",
       "status": "closed",
-      "daysLeft": -11
+      "daysLeft": -12
     },
     {
       "sourceId": "ppsc",
@@ -3093,7 +3118,7 @@
       "post": "Junior Livestock Service Technician",
       "titleEn": "Junior Livestock Service Technician",
       "status": "closed",
-      "daysLeft": -11
+      "daysLeft": -12
     },
     {
       "sourceId": "ppsc",
@@ -3119,7 +3144,7 @@
       "post": "Amin",
       "titleEn": "Amin (Surveyor)",
       "status": "closed",
-      "daysLeft": -11
+      "daysLeft": -12
     },
     {
       "sourceId": "ppsc",
@@ -3145,7 +3170,7 @@
       "post": "Assistant Sub-Engineer",
       "titleEn": "Assistant Sub-Engineer (Civil)",
       "status": "closed",
-      "daysLeft": -11
+      "daysLeft": -12
     },
     {
       "sourceId": "ppsc",
@@ -3171,7 +3196,7 @@
       "post": "Water Supply and Sanitation Technician",
       "titleEn": "Water Supply and Sanitation Technician",
       "status": "closed",
-      "daysLeft": -11
+      "daysLeft": -12
     },
     {
       "sourceId": "ppsc",
@@ -3197,7 +3222,7 @@
       "post": "Auxiliary Nurse Midwife",
       "titleEn": "Auxiliary Nurse Midwife (ANM)",
       "status": "closed",
-      "daysLeft": -11
+      "daysLeft": -12
     },
     {
       "sourceId": "ppsc",
@@ -3223,7 +3248,7 @@
       "post": "Auxiliary Health Worker",
       "titleEn": "Auxiliary Health Worker (AHW)",
       "status": "closed",
-      "daysLeft": -11
+      "daysLeft": -12
     },
     {
       "id": "pahs-2026-11-23",
@@ -3244,7 +3269,7 @@
       "note": "Patan Hospital’s own notice. Apply by 30 November 2026 at the registrar’s office, Lagankhel, or with the form from pahs.edu.np. The notice lists assistant professor posts in urology, GI surgery, paediatric critical care, obstetrics and gynaecology, neurology, internal medicine, gastroenterology, haematology, endocrinology, palliative care, general practice, orthopaedics and ophthalmology, plus lecturer posts in cardiology, orthopaedics, paediatric ophthalmology, psychiatry, geriatric medicine, medical oncology, ENT and adult-health nursing. It does not print a seat count.",
       "titleEn": "Assistant professor and lecturer posts",
       "status": "closed",
-      "daysLeft": -11
+      "daysLeft": -12
     },
     {
       "id": "tsc-/content/4273/ad-2083-for-lower-secondary-teaching-license/",
@@ -3263,7 +3288,7 @@
       "titleEn": "Teaching: Advertisement"
     },
     {
-      "id": "psc-ad-16674-16680/2083-84-83",
+      "id": "psc-ad-16674-16680/2083-84-84",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "शाखा अधिकृत वा सो सरह",
@@ -3279,13 +3304,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "administration",
       "titleNp": "शाखा अधिकृत वा सो सरह",
       "titleEn": "Administration: Section Officer"
     },
     {
-      "id": "psc-ad-16681-16687/2083-84-84",
+      "id": "psc-ad-16681-16687/2083-84-85",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "शाखा अधिकृत वा सो सरह",
@@ -3301,13 +3326,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "administration",
       "titleNp": "शाखा अधिकृत वा सो सरह",
       "titleEn": "Administration: Section Officer"
     },
     {
-      "id": "psc-ad-16688-16693/2083-84-85",
+      "id": "psc-ad-16688-16693/2083-84-86",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मानव अधिकार अधिकृत,लेखा अधिकृत",
@@ -3325,13 +3350,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "accounts",
       "titleNp": "मानव अधिकार अधिकृत,लेखा अधिकृत",
       "titleEn": "Accounts: Accounts Officer"
     },
     {
-      "id": "psc-ad-17262-17265/2083-84-86",
+      "id": "psc-ad-17262-17265/2083-84-87",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "तथ्याङ्क अधिकृत",
@@ -3347,13 +3372,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "तथ्याङ्क अधिकृत",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17266-17271/2083-84-87",
+      "id": "psc-ad-17266-17271/2083-84-88",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "इन्जिनियर",
@@ -3369,13 +3394,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "engineering",
       "titleNp": "इन्जिनियर",
       "titleEn": "Engineer"
     },
     {
-      "id": "psc-ad-17272-17276/2083-84-88",
+      "id": "psc-ad-17272-17276/2083-84-89",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "इञ्जिनियर",
@@ -3391,13 +3416,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "इञ्जिनियर",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17277-17278/2083-84-89",
+      "id": "psc-ad-17277-17278/2083-84-90",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "इलेक्ट्रोनिक इञ्जिनियर वा सो सरह",
@@ -3415,13 +3440,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "इलेक्ट्रोनिक इञ्जिनियर वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17279-17282/2083-84-90",
+      "id": "psc-ad-17279-17282/2083-84-91",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मेकानिकल इन्जिनियर वा सो सरह",
@@ -3437,13 +3462,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "engineering",
       "titleNp": "मेकानिकल इन्जिनियर वा सो सरह",
       "titleEn": "Engineering: Engineer"
     },
     {
-      "id": "psc-ad-17283-17285/2083-84-91",
+      "id": "psc-ad-17283-17285/2083-84-92",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "केमिकल इन्जिनियर वा सो सरह",
@@ -3459,13 +3484,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "engineering",
       "titleNp": "केमिकल इन्जिनियर वा सो सरह",
       "titleEn": "Engineering: Engineer"
     },
     {
-      "id": "psc-ad-17286-17287/2083-84-92",
+      "id": "psc-ad-17286-17287/2083-84-93",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मेटियोरोलोजिष्ट",
@@ -3481,13 +3506,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "मेटियोरोलोजिष्ट",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17288-17290/2083-84-93",
+      "id": "psc-ad-17288-17290/2083-84-94",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "जियोलोजिष्ट/माइनिङजियोलोजिष्ट/जियोकेमिस्ट टेक्निसियन/जियोफिजिसिष्ट",
@@ -3505,13 +3530,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "जियोलोजिष्ट/माइनिङजियोलोजिष्ट/जियोकेमिस्ट टेक्निसियन/जियोफिजिसिष्ट",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17291-17292/2083-84-94",
+      "id": "psc-ad-17291-17292/2083-84-95",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "एयर ट्राफिक कन्ट्रोलर अधिकृत",
@@ -3527,13 +3552,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "एयर ट्राफिक कन्ट्रोलर अधिकृत",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17293-17297/2083-84-95",
+      "id": "psc-ad-17293-17297/2083-84-96",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "नापी अधिकृत वा सो सरह",
@@ -3549,13 +3574,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "नापी अधिकृत वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17298-17302/2083-84-96",
+      "id": "psc-ad-17298-17302/2083-84-97",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "केमिष्ट वा सो सरह",
@@ -3573,13 +3598,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "केमिष्ट वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17303-17305/2083-84-97",
+      "id": "psc-ad-17303-17305/2083-84-98",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "खाध अनुसन्धान अधिकृत",
@@ -3595,13 +3620,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "खाध अनुसन्धान अधिकृत",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17306-17312/2083-84-98",
+      "id": "psc-ad-17306-17312/2083-84-99",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "वन अधिकृत/ संरक्षण अधिकृत",
@@ -3617,13 +3642,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "forestry",
       "titleNp": "वन अधिकृत/ संरक्षण अधिकृत",
       "titleEn": "Forestry notice"
     },
     {
-      "id": "psc-ad-17313-17314/2083-84-99",
+      "id": "psc-ad-17313-17314/2083-84-100",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "वैज्ञानिक अधिकृत",
@@ -3639,13 +3664,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "वैज्ञानिक अधिकृत",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17315-17319/2083-84-100",
+      "id": "psc-ad-17315-17319/2083-84-101",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "वातावरण निरीक्षक",
@@ -3661,13 +3686,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "वातावरण निरीक्षक",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17320-17324/2083-84-101",
+      "id": "psc-ad-17320-17324/2083-84-102",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर अधिकृत",
@@ -3685,13 +3710,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "it",
       "titleNp": "कम्प्यूटर अधिकृत",
       "titleEn": "Computer Officer"
     },
     {
-      "id": "psc-ad-17325-17331/2083-84-102",
+      "id": "psc-ad-17325-17331/2083-84-103",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर इन्जिनियर",
@@ -3709,13 +3734,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "it",
       "titleNp": "कम्प्यूटर इन्जिनियर",
       "titleEn": "IT: Engineer"
     },
     {
-      "id": "psc-ad-17332-17333/2083-84-103",
+      "id": "psc-ad-17332-17333/2083-84-104",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "अर्थशास्त्री",
@@ -3731,13 +3756,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "अर्थशास्त्री",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17334-17334/2083-84-104",
+      "id": "psc-ad-17334-17334/2083-84-105",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मुद्रण अधिकृत वा सो सरह",
@@ -3753,13 +3778,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "मुद्रण अधिकृत वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17335-17338/2083-84-105",
+      "id": "psc-ad-17335-17338/2083-84-106",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "पाठ्यक्रम अधिकृत/अनुसन्धान अधिकृत,प्राविधिक अधिकृत",
@@ -3775,13 +3800,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "पाठ्यक्रम अधिकृत/अनुसन्धान अधिकृत,प्राविधिक अधिकृत",
       "titleEn": "Other: technical"
     },
     {
-      "id": "psc-ad-17339-17339/2083-84-106",
+      "id": "psc-ad-17339-17339/2083-84-107",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "छविकार",
@@ -3799,13 +3824,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "छविकार",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17340-17348/2083-84-107",
+      "id": "psc-ad-17340-17348/2083-84-108",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "पुरातत्व अधिकृत,संग्रालय अधिकृत",
@@ -3821,13 +3846,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "पुरातत्व अधिकृत,संग्रालय अधिकृत",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17349-17355/2083-84-108",
+      "id": "psc-ad-17349-17355/2083-84-109",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मेडिकल अधिकृत",
@@ -3843,13 +3868,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "medical",
       "titleNp": "मेडिकल अधिकृत",
       "titleEn": "Medical Officer"
     },
     {
-      "id": "psc-ad-17356-17358/2083-84-109",
+      "id": "psc-ad-17356-17358/2083-84-110",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "डेन्टल सर्जन",
@@ -3867,13 +3892,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "डेन्टल सर्जन",
       "titleEn": "Dental Surgeon"
     },
     {
-      "id": "psc-ad-17359-17360/2083-84-110",
+      "id": "psc-ad-17359-17360/2083-84-111",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "आयुर्वेद चिकित्सक",
@@ -3889,13 +3914,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "आयुर्वेद चिकित्सक",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17361-17361/2083-84-111",
+      "id": "psc-ad-17361-17361/2083-84-112",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "होमियोप्याथी चिकित्सक",
@@ -3911,13 +3936,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "होमियोप्याथी चिकित्सक",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17362-17364/2083-84-112",
+      "id": "psc-ad-17362-17364/2083-84-113",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "बायोमेडिकल इञ्जिनियर",
@@ -3933,13 +3958,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "medical",
       "titleNp": "बायोमेडिकल इञ्जिनियर",
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-17365-17368/2083-84-113",
+      "id": "psc-ad-17365-17368/2083-84-114",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "नर्सिङ्ग अधिकृत",
@@ -3955,13 +3980,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "medical",
       "titleNp": "नर्सिङ्ग अधिकृत",
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-17369-17371/2083-84-114",
+      "id": "psc-ad-17369-17371/2083-84-115",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मेडिकल ल्याव टेक्नोलोजिष्ट",
@@ -3977,13 +4002,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "medical",
       "titleNp": "मेडिकल ल्याव टेक्नोलोजिष्ट",
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-17372-17372/2083-84-115",
+      "id": "psc-ad-17372-17372/2083-84-116",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "माइक्रोबायोलोजिष्ट",
@@ -3999,13 +4024,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "माइक्रोबायोलोजिष्ट",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17373-17375/2083-84-116",
+      "id": "psc-ad-17373-17375/2083-84-117",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "जनस्वास्थ्य अधिकृत",
@@ -4021,13 +4046,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "medical",
       "titleNp": "जनस्वास्थ्य अधिकृत",
       "titleEn": "Public Health Officer"
     },
     {
-      "id": "psc-ad-17376-17378/2083-84-117",
+      "id": "psc-ad-17376-17378/2083-84-118",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "फार्मेसी अधिकृत",
@@ -4045,13 +4070,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "medical",
       "titleNp": "फार्मेसी अधिकृत",
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-17379-17379/2083-84-118",
+      "id": "psc-ad-17379-17379/2083-84-119",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "फिजियोथेरापिष्ट",
@@ -4067,13 +4092,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "फिजियोथेरापिष्ट",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17380-17380/2083-84-119",
+      "id": "psc-ad-17380-17380/2083-84-120",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "रेडियोग्राफी टेक्नोलोजिष्ट",
@@ -4089,13 +4114,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "रेडियोग्राफी टेक्नोलोजिष्ट",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17381-17383/2083-84-120",
+      "id": "psc-ad-17381-17383/2083-84-121",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "क्लिनिकल साइकोलोजिष्ट",
@@ -4111,13 +4136,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -10,
+      "daysLeft": -11,
       "category": "other",
       "titleNp": "क्लिनिकल साइकोलोजिष्ट",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17261-17261/2083-84-121",
+      "id": "psc-ad-17261-17261/2083-84-122",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कन्सल्टेण्ट मेडिकल अंकोलोजिष्ट",
@@ -4133,13 +4158,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -31,
+      "daysLeft": -32,
       "category": "medical",
       "titleNp": "कन्सल्टेण्ट मेडिकल अंकोलोजिष्ट",
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-16660-16665/2083-84-122",
+      "id": "psc-ad-16660-16665/2083-84-123",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उप-सचिव वा सो सरह,उपसचिव  वा सो सरह",
@@ -4155,13 +4180,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उप-सचिव वा सो सरह,उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-16666-16672/2083-84-123",
+      "id": "psc-ad-16666-16672/2083-84-124",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उप-सचिव वा सो सरह",
@@ -4177,13 +4202,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उप-सचिव वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-16673-16673/2083-84-124",
+      "id": "psc-ad-16673-16673/2083-84-125",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4199,13 +4224,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17167-17167/2083-84-125",
+      "id": "psc-ad-17167-17167/2083-84-126",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4221,13 +4246,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17168-17176/2083-84-126",
+      "id": "psc-ad-17168-17176/2083-84-127",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उप-सचिव वा सो सरह",
@@ -4243,13 +4268,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उप-सचिव वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17177-17177/2083-84-127",
+      "id": "psc-ad-17177-17177/2083-84-128",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4265,13 +4290,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17178-17178/2083-84-128",
+      "id": "psc-ad-17178-17178/2083-84-129",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4287,13 +4312,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17179-17179/2083-84-129",
+      "id": "psc-ad-17179-17179/2083-84-130",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4309,13 +4334,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17180-17180/2083-84-130",
+      "id": "psc-ad-17180-17180/2083-84-131",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4331,13 +4356,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17181-17181/2083-84-131",
+      "id": "psc-ad-17181-17181/2083-84-132",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4353,13 +4378,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17182-17184/2083-84-132",
+      "id": "psc-ad-17182-17184/2083-84-133",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4375,13 +4400,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17185-17185/2083-84-133",
+      "id": "psc-ad-17185-17185/2083-84-134",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4397,13 +4422,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17186-17186/2083-84-134",
+      "id": "psc-ad-17186-17186/2083-84-135",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4419,13 +4444,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17187-17187/2083-84-135",
+      "id": "psc-ad-17187-17187/2083-84-136",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4441,13 +4466,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17188-17189/2083-84-136",
+      "id": "psc-ad-17188-17189/2083-84-137",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4463,13 +4488,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17190-17190/2083-84-137",
+      "id": "psc-ad-17190-17190/2083-84-138",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4485,13 +4510,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "other",
       "titleNp": "उपसचिव  वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17191-17193/2083-84-138",
+      "id": "psc-ad-17191-17193/2083-84-139",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सूचना प्रविधि निर्देशक",
@@ -4509,13 +4534,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "it",
       "titleNp": "सूचना प्रविधि निर्देशक",
       "titleEn": "Information Technology निर्देशक"
     },
     {
-      "id": "psc-ad-17194-17260/2083-84-139",
+      "id": "psc-ad-17194-17260/2083-84-140",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "अस्पताल नर्सिङ्ग प्रशासक,उपप्रमुख माइक्रोबायोलोजिष्ट,उपस्वास्थ्य प्रशासक,औषधी व्वस्थापक,कन्सल्टेण्ट अर्थोपेडिक सर्जन,कन्सल्टेण्ट अव्स्ट्रेटिसियन एण्ड गाइनोकोलोजिष्ट,कन्सल्टेण्ट इ. एन. टी. सर्जन,कन्सल्टेण्ट एनेस्थेसियोलोजिष्ट,कन्सल्टेण्ट ओरल तथा मेक्जिलो फेसियल सर्जन,कन्सल्टेण्ट कार्डियोथोरासिक सर्जन,कन्सल्टेण्ट कार्डियोलोजिष्ट,कन्सल्टेण्ट किड्नी ट्रान्सप्लान्ट सर्जन,कन्सल्टेण्ट क्लिनिकल जेनेटिशिष्ट,कन्सल्टेण्ट ग्याष्ट्रोइन्टेरोलोजिष्ट,कन्सल्टेण्ट चेष्ट डिजिज (फिजिसियन),कन्सल्टेण्ट जनरल फिजिसियन,कन्सल्टेण्ट ,ट्रपिकल मेडिसिन,कन्सल्टेण्ट डर्माटोलोजिष्ट,कन्सल्टेण्ट डेन्टल सर्जन,कन्सल्टेण्ट निओनेटोलोजिष्ट,कन्सल्टेण्ट नेफ्रोलोजिष्ट,कन्सल्टेण्ट न्यूरोलोजिष्ट,कन्सल्टेण्ट पेडियाटिसियन,कन्सल्टेण्ट पेडियाट्रिक सर्जन,कन्सल्टेण्ट प्याथोलोजिष्ट,कन्सल्टेण्ट प्लास्टिक सर्जन,कन्सल्टेण्ट भेषज विज्ञ,कन्सल्टेण्ट माइक्रोवायोलोजिष्ट,कन्सल्टेण्ट मेडिकल अंकोलोजिष्ट,कन्सल्टेण्ट यूरो सर्जन,कन्सल्टेण्ट रेडियोथेरापिष्ट,कन्सल्टेण्ट रेडियोलोजिष्ट,कन्सल्टेण्ट सर्जन,कन्सल्टेण्ट साइक्याट्रिष्ट,कन्सल्टेण्ट स्पाइनल सर्जन,कन्सल्टेण्ट हीस्टो प्याथोलोजिष्ट,कन्सल्टेण्ट हेमाटोलोजिष्ट,कन्सल्टेन्ट न्यूरो सर्जन,कन्सल्टेन्ट मेडिकल जनरलिस्ट,फरेन्सिक मेडिकल अधिकृत",
@@ -4533,13 +4558,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -38,
+      "daysLeft": -39,
       "category": "medical",
       "titleNp": "अस्पताल नर्सिङ्ग प्रशासक,उपप्रमुख माइक्रोबायोलोजिष्ट,उपस्वास्थ्य प्रशासक,औषधी व्वस्थापक,कन्सल्टेण्ट अर्थोपेडिक सर्जन,कन्सल्टेण्ट अव्स्ट्रेटिसियन एण्ड गाइनोकोलोजिष्ट,कन्सल्टेण्ट इ. एन. टी. सर्जन,कन्सल्टेण्ट एनेस्थेसियोलोजिष्ट,कन्सल्टेण्ट ओरल तथा मेक्जिलो फेसियल सर्जन,कन्सल्टेण्ट कार्डियोथोरासिक सर्जन,कन्सल्टेण्ट कार्डियोलोजिष्ट,कन्सल्टेण्ट किड्नी ट्रान्सप्लान्ट सर्जन,कन्सल्टेण्ट क्लिनिकल जेनेटिशिष्ट,कन्सल्टेण्ट ग्याष्ट्रोइन्टेरोलोजिष्ट,कन्सल्टेण्ट चेष्ट डिजिज (फिजिसियन),कन्सल्टेण्ट जनरल फिजिसियन,कन्सल्टेण्ट ,ट्रपिकल मेडिसिन,कन्सल्टेण्ट डर्माटोलोजिष्ट,कन्सल्टेण्ट डेन्टल सर्जन,कन्सल्टेण्ट निओनेटोलोजिष्ट,कन्सल्टेण्ट नेफ्रोलोजिष्ट,कन्सल्टेण्ट न्यूरोलोजिष्ट,कन्सल्टेण्ट पेडियाटिसियन,कन्सल्टेण्ट पेडियाट्रिक सर्जन,कन्सल्टेण्ट प्याथोलोजिष्ट,कन्सल्टेण्ट प्लास्टिक सर्जन,कन्सल्टेण्ट भेषज विज्ञ,कन्सल्टेण्ट माइक्रोवायोलोजिष्ट,कन्सल्टेण्ट मेडिकल अंकोलोजिष्ट,कन्सल्टेण्ट यूरो सर्जन,कन्सल्टेण्ट रेडियोथेरापिष्ट,कन्सल्टेण्ट रेडियोलोजिष्ट,कन्सल्टेण्ट सर्जन,कन्सल्टेण्ट साइक्याट्रिष्ट,कन्सल्टेण्ट स्पाइनल सर्जन,कन्सल्टेण्ट हीस्टो प्याथोलोजिष्ट,कन्सल्टेण्ट हेमाटोलोजिष्ट,कन्सल्टेन्ट न्यूरो सर्जन,कन्सल्टेन्ट मेडिकल जनरलिस्ट,फरेन्सिक मेडिकल अधिकृत",
       "titleEn": "Medical: Medical Officer · Dental Surgeon"
     },
     {
-      "id": "psc-ad-16651-16655/2083-84-140",
+      "id": "psc-ad-16651-16655/2083-84-141",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4555,13 +4580,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -66,
+      "daysLeft": -67,
       "category": "other",
       "titleNp": "सह- सचिव वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-16656-16659/2083-84-141",
+      "id": "psc-ad-16656-16659/2083-84-142",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4577,13 +4602,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -66,
+      "daysLeft": -67,
       "category": "other",
       "titleNp": "सह- सचिव वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17151-17151/2083-84-142",
+      "id": "psc-ad-17151-17151/2083-84-143",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4599,13 +4624,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -66,
+      "daysLeft": -67,
       "category": "other",
       "titleNp": "सह- सचिव वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17152-17153/2083-84-143",
+      "id": "psc-ad-17152-17153/2083-84-144",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4621,13 +4646,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -66,
+      "daysLeft": -67,
       "category": "other",
       "titleNp": "सह- सचिव वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17154-17154/2083-84-144",
+      "id": "psc-ad-17154-17154/2083-84-145",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4643,13 +4668,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -66,
+      "daysLeft": -67,
       "category": "other",
       "titleNp": "सह- सचिव वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17155-17155/2083-84-145",
+      "id": "psc-ad-17155-17155/2083-84-146",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4665,13 +4690,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -66,
+      "daysLeft": -67,
       "category": "other",
       "titleNp": "सह- सचिव वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17156-17156/2083-84-146",
+      "id": "psc-ad-17156-17156/2083-84-147",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सहसचिव वा सो सरह",
@@ -4687,13 +4712,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -66,
+      "daysLeft": -67,
       "category": "other",
       "titleNp": "सहसचिव वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17157-17157/2083-84-147",
+      "id": "psc-ad-17157-17157/2083-84-148",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4709,13 +4734,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -66,
+      "daysLeft": -67,
       "category": "other",
       "titleNp": "सह- सचिव वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17158-17158/2083-84-148",
+      "id": "psc-ad-17158-17158/2083-84-149",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4731,13 +4756,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -66,
+      "daysLeft": -67,
       "category": "other",
       "titleNp": "सह- सचिव वा सो सरह",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17159-17166/2083-84-149",
+      "id": "psc-ad-17159-17166/2083-84-150",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्रमुख कन्सल्टेण्ट अप्थलमोलोजिष्ट,प्रमुख कन्सल्टेण्ट अर्थोपेडिक सर्जन,प्रमुख कन्सल्टेण्ट कार्डियोलोजिष्ट,प्रमुख कन्सल्टेण्ट जनरल फिजिसियन,प्रमुख कन्सल्टेण्ट नेफ्रोलोजिष्ट,प्रमुख कन्सल्टेण्ट माइक्रोवायोलोजिष्ट,प्रमुख कन्सल्टेण्ट यूरो सर्जन",
@@ -4753,13 +4778,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -66,
+      "daysLeft": -67,
       "category": "other",
       "titleNp": "प्रमुख कन्सल्टेण्ट अप्थलमोलोजिष्ट,प्रमुख कन्सल्टेण्ट अर्थोपेडिक सर्जन,प्रमुख कन्सल्टेण्ट कार्डियोलोजिष्ट,प्रमुख कन्सल्टेण्ट जनरल फिजिसियन,प्रमुख कन्सल्टेण्ट नेफ्रोलोजिष्ट,प्रमुख कन्सल्टेण्ट माइक्रोवायोलोजिष्ट,प्रमुख कन्सल्टेण्ट यूरो सर्जन",
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-101-101/2083-84-150",
+      "id": "psc-ad-101-101/2083-84-151",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "नायब सुब्बा वा सो सरह",
@@ -4777,13 +4802,13 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -122,
+      "daysLeft": -123,
       "category": "administration",
       "titleNp": "नायब सुब्बा वा सो सरह",
       "titleEn": "Administration: Nayab Subba"
     },
     {
-      "id": "psc-ad-102-102/2083-84-151",
+      "id": "psc-ad-102-102/2083-84-152",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "खरिदार वा सो सरह",
@@ -4799,7 +4824,7 @@
       "applyUrl": "https://psconline1.psc.gov.np",
       "kind": "vacancy",
       "status": "closed",
-      "daysLeft": -122,
+      "daysLeft": -123,
       "category": "administration",
       "titleNp": "खरिदार वा सो सरह",
       "titleEn": "Administration: Kharidar"
@@ -4927,7 +4952,7 @@
       "note": "Covers engineering, technical and administration services. The post-wise table is on the NEA notice.",
       "titleEn": "Open competition for permanent officer and assistant posts",
       "status": "closed",
-      "daysLeft": -15
+      "daysLeft": -16
     },
     {
       "id": "rbb-2082-83-1",
@@ -4950,7 +4975,7 @@
       "note": "Open competition published 19 Ashad 2083 (3 July 2026), 138 seats in the notice. Applications closed 14 Shrawan 2083. Exam centres are on the career page. Confirm each row against the Nepali PDF.",
       "titleEn": "Senior Manager",
       "status": "closed",
-      "daysLeft": -141
+      "daysLeft": -142
     },
     {
       "id": "rbb-2082-83-2",
@@ -4973,7 +4998,7 @@
       "note": "Open competition published 19 Ashad 2083 (3 July 2026), 138 seats in the notice. Applications closed 14 Shrawan 2083. Exam centres are on the career page. Confirm each row against the Nepali PDF.",
       "titleEn": "Manager",
       "status": "closed",
-      "daysLeft": -141
+      "daysLeft": -142
     },
     {
       "id": "rbb-2082-83-3",
@@ -4996,7 +5021,7 @@
       "note": "Open competition published 19 Ashad 2083 (3 July 2026), 138 seats in the notice. Applications closed 14 Shrawan 2083. Exam centres are on the career page. Confirm each row against the Nepali PDF.",
       "titleEn": "Deputy Manager",
       "status": "closed",
-      "daysLeft": -141
+      "daysLeft": -142
     },
     {
       "id": "rbb-2082-83-4",
@@ -5019,7 +5044,7 @@
       "note": "Open competition published 19 Ashad 2083 (3 July 2026), 138 seats in the notice. Applications closed 14 Shrawan 2083. Exam centres are on the career page. Confirm each row against the Nepali PDF.",
       "titleEn": "Assistant Manager",
       "status": "closed",
-      "daysLeft": -141
+      "daysLeft": -142
     },
     {
       "id": "rbb-2082-83-5",
@@ -5042,7 +5067,7 @@
       "note": "Open competition published 19 Ashad 2083 (3 July 2026), 138 seats in the notice. Applications closed 14 Shrawan 2083. Exam centres are on the career page. Confirm each row against the Nepali PDF.",
       "titleEn": "Assistant Manager (Information Technology)",
       "status": "closed",
-      "daysLeft": -141
+      "daysLeft": -142
     },
     {
       "id": "rbb-2082-83-6",
@@ -5065,7 +5090,7 @@
       "note": "Open competition published 19 Ashad 2083 (3 July 2026), 138 seats in the notice. Applications closed 14 Shrawan 2083. Exam centres are on the career page. Confirm each row against the Nepali PDF.",
       "titleEn": "Assistant Manager (Cash)",
       "status": "closed",
-      "daysLeft": -141
+      "daysLeft": -142
     },
     {
       "id": "rbb-2082-83-7",
@@ -5088,7 +5113,7 @@
       "note": "Open competition published 19 Ashad 2083 (3 July 2026), 138 seats in the notice. Applications closed 14 Shrawan 2083. Exam centres are on the career page. Confirm each row against the Nepali PDF.",
       "titleEn": "Assistant Manager (Law)",
       "status": "closed",
-      "daysLeft": -141
+      "daysLeft": -142
     },
     {
       "id": "rbb-2082-83-8",
@@ -5111,7 +5136,7 @@
       "note": "Open competition published 19 Ashad 2083 (3 July 2026), 138 seats in the notice. Applications closed 14 Shrawan 2083. Exam centres are on the career page. Confirm each row against the Nepali PDF.",
       "titleEn": "Senior Assistant",
       "status": "closed",
-      "daysLeft": -141
+      "daysLeft": -142
     },
     {
       "id": "rbb-2082-83-9",
@@ -5134,7 +5159,7 @@
       "note": "Open competition published 19 Ashad 2083 (3 July 2026), 138 seats in the notice. Applications closed 14 Shrawan 2083. Exam centres are on the career page. Confirm each row against the Nepali PDF.",
       "titleEn": "Senior Assistant (Cash)",
       "status": "closed",
-      "daysLeft": -141
+      "daysLeft": -142
     },
     {
       "id": "rbb-2082-83-10",
@@ -5157,7 +5182,7 @@
       "note": "Open competition published 19 Ashad 2083 (3 July 2026), 138 seats in the notice. Applications closed 14 Shrawan 2083. Exam centres are on the career page. Confirm each row against the Nepali PDF.",
       "titleEn": "Senior Assistant (Law)",
       "status": "closed",
-      "daysLeft": -141
+      "daysLeft": -142
     },
     {
       "id": "rbb-2082-83-11",
@@ -5180,7 +5205,7 @@
       "note": "Open competition published 19 Ashad 2083 (3 July 2026), 138 seats in the notice. Applications closed 14 Shrawan 2083. Exam centres are on the career page. Confirm each row against the Nepali PDF.",
       "titleEn": "Senior Assistant (Information Technology)",
       "status": "closed",
-      "daysLeft": -141
+      "daysLeft": -142
     },
     {
       "id": "ntc-40/2083-84",
@@ -5203,7 +5228,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Deputy Manager (CA)",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-41/2083-84",
@@ -5226,7 +5251,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Senior Engineer (Telecom)",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-42/2083-84",
@@ -5249,7 +5274,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Senior Business Officer",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-43/2083-84",
@@ -5272,7 +5297,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Senior Accounts Officer",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-44/2083-84",
@@ -5295,7 +5320,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Telecom Engineer (Electronics and Communication)",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-45/2083-84",
@@ -5318,7 +5343,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Telecom Engineer (Computer)",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-46/2083-84",
@@ -5341,7 +5366,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Telecom Engineer (Electrical)",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-47/2083-84",
@@ -5364,7 +5389,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Assistant Administrative Officer",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-48/2083-84",
@@ -5387,7 +5412,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Assistant Business Officer",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-49/2083-84",
@@ -5410,7 +5435,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Assistant Accounts Officer",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-50/2083-84",
@@ -5433,7 +5458,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Overseer",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-51/2083-84",
@@ -5456,7 +5481,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Telecom Technician",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-52/2083-84",
@@ -5479,7 +5504,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Assistant",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "ntc-53/2083-84",
@@ -5502,7 +5527,7 @@
       "note": "Notice 06/2083-84. 14 advertisements, 80 posts. Confirm the Gorkhapatra table before you pay.",
       "titleEn": "Junior Technician",
       "status": "closed",
-      "daysLeft": -21
+      "daysLeft": -22
     },
     {
       "id": "adbl-12",
@@ -5524,7 +5549,7 @@
       "note": "Notice of 1 Falgun 2082, 242 seats in total. Applications closed 28 Falgun 2082 (double fee). Written exams are run with Lok Sewa. Syllabus: adbl.gov.np.",
       "titleEn": "Branch Manager",
       "status": "closed",
-      "daysLeft": -281
+      "daysLeft": -282
     },
     {
       "id": "adbl-13",
@@ -5545,7 +5570,7 @@
       "note": "Notice of 1 Falgun 2082, 242 seats in total. Applications closed 28 Falgun 2082 (double fee). Written exams are run with Lok Sewa. Syllabus: adbl.gov.np. Seat count for this row is omitted because reprints disagree.",
       "titleEn": "Business Officer",
       "status": "closed",
-      "daysLeft": -281
+      "daysLeft": -282
     },
     {
       "id": "adbl-14",
@@ -5567,7 +5592,7 @@
       "note": "Notice of 1 Falgun 2082, 242 seats in total. Applications closed 28 Falgun 2082 (double fee). Written exams are run with Lok Sewa. Syllabus: adbl.gov.np.",
       "titleEn": "Account Officer (CA / ACCA)",
       "status": "closed",
-      "daysLeft": -281
+      "daysLeft": -282
     },
     {
       "id": "adbl-101/2082-83",
@@ -5589,7 +5614,7 @@
       "note": "Notice of 1 Falgun 2082, 242 seats in total. Applications closed 28 Falgun 2082 (double fee). Written exams are run with Lok Sewa. Syllabus: adbl.gov.np. Provincial seat split is in the bank PDF, so it is not repeated here.",
       "titleEn": "Accountant — Koshi",
       "status": "closed",
-      "daysLeft": -281
+      "daysLeft": -282
     },
     {
       "id": "adbl-102/2082-83",
@@ -5611,7 +5636,7 @@
       "note": "Notice of 1 Falgun 2082, 242 seats in total. Applications closed 28 Falgun 2082 (double fee). Written exams are run with Lok Sewa. Syllabus: adbl.gov.np. Provincial seat split is in the bank PDF, so it is not repeated here.",
       "titleEn": "Accountant — Madhesh",
       "status": "closed",
-      "daysLeft": -281
+      "daysLeft": -282
     },
     {
       "id": "adbl-103/2082-83",
@@ -5633,7 +5658,7 @@
       "note": "Notice of 1 Falgun 2082, 242 seats in total. Applications closed 28 Falgun 2082 (double fee). Written exams are run with Lok Sewa. Syllabus: adbl.gov.np. Provincial seat split is in the bank PDF, so it is not repeated here.",
       "titleEn": "Accountant — Bagmati",
       "status": "closed",
-      "daysLeft": -281
+      "daysLeft": -282
     },
     {
       "id": "adbl-104/2082-83",
@@ -5655,7 +5680,7 @@
       "note": "Notice of 1 Falgun 2082, 242 seats in total. Applications closed 28 Falgun 2082 (double fee). Written exams are run with Lok Sewa. Syllabus: adbl.gov.np. Provincial seat split is in the bank PDF, so it is not repeated here.",
       "titleEn": "Accountant — Gandaki",
       "status": "closed",
-      "daysLeft": -281
+      "daysLeft": -282
     },
     {
       "id": "adbl-105/2082-83",
@@ -5677,7 +5702,7 @@
       "note": "Notice of 1 Falgun 2082, 242 seats in total. Applications closed 28 Falgun 2082 (double fee). Written exams are run with Lok Sewa. Syllabus: adbl.gov.np. Provincial seat split is in the bank PDF, so it is not repeated here.",
       "titleEn": "Accountant — Lumbini",
       "status": "closed",
-      "daysLeft": -281
+      "daysLeft": -282
     },
     {
       "id": "adbl-106/2082-83",
@@ -5699,7 +5724,7 @@
       "note": "Notice of 1 Falgun 2082, 242 seats in total. Applications closed 28 Falgun 2082 (double fee). Written exams are run with Lok Sewa. Syllabus: adbl.gov.np. Provincial seat split is in the bank PDF, so it is not repeated here.",
       "titleEn": "Accountant — Karnali",
       "status": "closed",
-      "daysLeft": -281
+      "daysLeft": -282
     },
     {
       "id": "adbl-107/2082-83",
@@ -5721,7 +5746,7 @@
       "note": "Notice of 1 Falgun 2082, 242 seats in total. Applications closed 28 Falgun 2082 (double fee). Written exams are run with Lok Sewa. Syllabus: adbl.gov.np. Provincial seat split is in the bank PDF, so it is not repeated here.",
       "titleEn": "Accountant — Sudurpashchim",
       "status": "closed",
-      "daysLeft": -281
+      "daysLeft": -282
     },
     {
       "sourceId": "banks",
@@ -5744,7 +5769,7 @@
       "note": "Open-competition list on jobs.nepalbank.com.np. Applications closed 28 Falgun 2082. Lok Sewa has since published written-exam centres.",
       "titleEn": "Senior Manager",
       "status": "closed",
-      "daysLeft": -277
+      "daysLeft": -278
     },
     {
       "sourceId": "banks",
@@ -5767,7 +5792,7 @@
       "note": "Open-competition list on jobs.nepalbank.com.np. Applications closed 28 Falgun 2082. Lok Sewa has since published written-exam centres. Inclusive groups listed on the portal: women, Madheshi, backward area.",
       "titleEn": "Assistant Manager",
       "status": "closed",
-      "daysLeft": -277
+      "daysLeft": -278
     },
     {
       "sourceId": "banks",
@@ -5790,7 +5815,7 @@
       "note": "Open-competition list on jobs.nepalbank.com.np. Applications closed 28 Falgun 2082. Lok Sewa has since published written-exam centres.",
       "titleEn": "Assistant Manager (Information Technology)",
       "status": "closed",
-      "daysLeft": -277
+      "daysLeft": -278
     },
     {
       "sourceId": "banks",
@@ -5813,7 +5838,7 @@
       "note": "Open-competition list on jobs.nepalbank.com.np. Applications closed 28 Falgun 2082. Lok Sewa has since published written-exam centres.",
       "titleEn": "Assistant Manager (CA)",
       "status": "closed",
-      "daysLeft": -277
+      "daysLeft": -278
     },
     {
       "sourceId": "banks",
@@ -5837,7 +5862,7 @@
       "note": "Open-competition list on jobs.nepalbank.com.np. Applications closed 28 Falgun 2082. Lok Sewa has since published written-exam centres.",
       "titleEn": "Assistant (Information Technology) — Madhesh",
       "status": "closed",
-      "daysLeft": -277
+      "daysLeft": -278
     },
     {
       "sourceId": "banks",
@@ -5861,7 +5886,7 @@
       "note": "Open-competition list on jobs.nepalbank.com.np. Applications closed 28 Falgun 2082. Lok Sewa has since published written-exam centres.",
       "titleEn": "Assistant (Information Technology) — Bagmati",
       "status": "closed",
-      "daysLeft": -277
+      "daysLeft": -278
     },
     {
       "sourceId": "banks",
@@ -5885,7 +5910,7 @@
       "note": "Open-competition list on jobs.nepalbank.com.np. Applications closed 28 Falgun 2082. Lok Sewa has since published written-exam centres.",
       "titleEn": "Assistant (Information Technology) — Lumbini",
       "status": "closed",
-      "daysLeft": -277
+      "daysLeft": -278
     }
   ]
 }
