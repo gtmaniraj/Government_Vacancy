@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T04:26:23.169Z",
+  "fetchedAt": "2026-12-14T15:38:22.547Z",
   "todayBs": "2083-08-28",
   "todayLabel": "28 Mangsir 2083",
   "sources": [
@@ -8,7 +8,7 @@
       "name": "Lok Sewa Aayog",
       "homepage": "https://psc.gov.np",
       "ok": true,
-      "count": 164
+      "count": 165
     },
     {
       "id": "tsc",
@@ -78,7 +78,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "10001-10002/2083-84",
-      "applications": 56,
+      "applications": 64,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-23",
@@ -103,7 +103,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "10101-10101/2083-84",
-      "applications": 38,
+      "applications": 42,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -153,7 +153,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "10104-10104/2083-84",
-      "applications": 10,
+      "applications": 11,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-05",
@@ -203,7 +203,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 6,
       "code": "11301-11304/2083-84",
-      "applications": 73,
+      "applications": 83,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-23",
@@ -278,7 +278,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "11403-11403/2083-84",
-      "applications": 13,
+      "applications": 16,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-25",
@@ -303,7 +303,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 1,
       "code": "11404-11404/2083-84",
-      "applications": 10,
+      "applications": 14,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-04",
@@ -328,7 +328,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 27,
       "code": "11901-11907/2083-84",
-      "applications": 427,
+      "applications": 494,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-23",
@@ -353,7 +353,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 12,
       "code": "11908-11912/2083-84",
-      "applications": 121,
+      "applications": 136,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-12-24",
@@ -378,7 +378,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "12001-12001/2083-84",
-      "applications": 19,
+      "applications": 21,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -403,7 +403,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "12002-12003/2083-84",
-      "applications": 25,
+      "applications": 26,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -428,7 +428,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "12004-12005/2083-84",
-      "applications": 3,
+      "applications": 5,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-10",
@@ -453,7 +453,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 5,
       "code": "12006-12009/2083-84",
-      "applications": 11,
+      "applications": 14,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-28",
@@ -478,7 +478,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "12010-12010/2083-84",
-      "applications": 11,
+      "applications": 19,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-05",
@@ -503,7 +503,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "12011-12013/2083-84",
-      "applications": 3,
+      "applications": 4,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-01",
@@ -528,7 +528,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "12014-12015/2083-84",
-      "applications": 2,
+      "applications": 4,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-27",
@@ -553,7 +553,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 5,
       "code": "12016-12018/2083-84",
-      "applications": 65,
+      "applications": 77,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-28",
@@ -578,7 +578,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 11,
       "code": "12019-12022/2083-84",
-      "applications": 142,
+      "applications": 160,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-25",
@@ -603,7 +603,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 9,
       "code": "12023-12027/2083-84",
-      "applications": 17,
+      "applications": 20,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-06",
@@ -772,7 +772,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "12040-12040/2083-84",
-      "applications": 5,
+      "applications": 8,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-29",
@@ -797,7 +797,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "12041-12042/2083-84",
-      "applications": 66,
+      "applications": 73,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-25",
@@ -893,7 +893,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 481,
       "code": "12046-12052/2083-84",
-      "applications": 573,
+      "applications": 705,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-08",
@@ -918,7 +918,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 8,
       "code": "12053-12057/2083-84",
-      "applications": 65,
+      "applications": 90,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-09",
@@ -993,7 +993,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 6,
       "code": "12063-12066/2083-84",
-      "applications": 86,
+      "applications": 105,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-27",
@@ -1018,7 +1018,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 10,
       "code": "12067-12071/2083-84",
-      "applications": 18,
+      "applications": 20,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "href": "https://psc.gov.np/file/8-23",
@@ -1041,7 +1041,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 14,
       "code": "12072-12076/2083-84",
-      "applications": 140,
+      "applications": 174,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-26",
@@ -1066,7 +1066,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 5,
       "code": "12077-12079/2083-84",
-      "applications": 46,
+      "applications": 62,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-04",
@@ -1091,7 +1091,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 4,
       "code": "12080-12082/2083-84",
-      "applications": 28,
+      "applications": 34,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-09",
@@ -1141,7 +1141,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 6,
       "code": "12085-12088/2083-84",
-      "applications": 17,
+      "applications": 19,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "href": "https://psc.gov.np/file/8-23",
@@ -1164,7 +1164,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "12089-12089/2083-84",
-      "applications": 24,
+      "applications": 28,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-28",
@@ -1189,7 +1189,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 9,
       "code": "12851-12855/2083-84",
-      "applications": 1,
+      "applications": 21,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-23",
@@ -1214,7 +1214,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "12951-12951/2083-84",
-      "applications": 30,
+      "applications": 33,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1239,7 +1239,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "12952-12952/2083-84",
-      "applications": 5,
+      "applications": 7,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1360,7 +1360,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 10,
       "code": "12959-12963/2083-84",
-      "applications": 55,
+      "applications": 64,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-25",
@@ -1385,7 +1385,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "12964-12965/2083-84",
-      "applications": 77,
+      "applications": 95,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-27",
@@ -1435,7 +1435,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 1,
       "code": "12967-12967/2083-84",
-      "applications": 1,
+      "applications": 2,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-08",
@@ -1460,7 +1460,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "13901-13902/2083-84",
-      "applications": 5,
+      "applications": 6,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1510,7 +1510,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "13904-13906/2083-84",
-      "applications": 19,
+      "applications": 24,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-05",
@@ -1526,7 +1526,32 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-13908-13908/2083-84-59",
+      "id": "psc-ad-13907-13907/2083-84-59",
+      "sourceId": "psc",
+      "source": "Lok Sewa Aayog",
+      "title": "असिष्टेन्ट केमिष्ट वा सो सरह",
+      "organization": "लोक सेवा आयोग, बुटवल कार्यालय",
+      "post": "असिष्टेन्ट केमिष्ट वा सो सरह",
+      "level": "रा०प०अनं० प्रथम",
+      "openings": 1,
+      "code": "13907-13907/2083-84",
+      "applications": 0,
+      "deadlineBs": "2083-09-14",
+      "doubleDeadlineBs": "2083-09-21",
+      "examDateBs": "2083-11-01",
+      "examLabel": "1 Falgun 2083, 8:00. Second paper 9:15.",
+      "href": "https://psc.gov.np/file/8-23",
+      "applyUrl": "https://psconline1.psc.gov.np",
+      "pdfUrl": "https://psc.gov.np/site_uploads/files/-1931509832.pdf",
+      "kind": "vacancy",
+      "status": "open",
+      "daysLeft": 15,
+      "category": "other",
+      "titleNp": "असिष्टेन्ट केमिष्ट वा सो सरह",
+      "titleEn": "Other notice"
+    },
+    {
+      "id": "psc-ad-13908-13908/2083-84-60",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -1551,7 +1576,7 @@
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-13909-13910/2083-84-60",
+      "id": "psc-ad-13909-13910/2083-84-61",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर अपरेटर",
@@ -1560,7 +1585,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "13909-13910/2083-84",
-      "applications": 12,
+      "applications": 14,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-25",
@@ -1576,7 +1601,7 @@
       "titleEn": "IT notice"
     },
     {
-      "id": "psc-ad-13911-13911/2083-84-61",
+      "id": "psc-ad-13911-13911/2083-84-62",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर टेक्निसियन",
@@ -1601,7 +1626,7 @@
       "titleEn": "IT notice"
     },
     {
-      "id": "psc-ad-13912-13914/2083-84-62",
+      "id": "psc-ad-13912-13914/2083-84-63",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -1610,7 +1635,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "13912-13914/2083-84",
-      "applications": 73,
+      "applications": 90,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-27",
@@ -1626,7 +1651,7 @@
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-13915-13915/2083-84-63",
+      "id": "psc-ad-13915-13915/2083-84-64",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सहायक छविकार",
@@ -1651,7 +1676,7 @@
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-13916-13916/2083-84-64",
+      "id": "psc-ad-13916-13916/2083-84-65",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सहायक पथ प्रर्दशक",
@@ -1676,7 +1701,7 @@
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-13917-13919/2083-84-65",
+      "id": "psc-ad-13917-13919/2083-84-66",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "हेल्थ असिस्टेन्ट (सि.अ.हे.व)/हेल्थ असिस्टेन्ट",
@@ -1685,7 +1710,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 3,
       "code": "13917-13919/2083-84",
-      "applications": 13,
+      "applications": 21,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-04",
@@ -1701,7 +1726,7 @@
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-14751-14753/2083-84-66",
+      "id": "psc-ad-14751-14753/2083-84-67",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "ना. सु. वा सो सरह",
@@ -1710,7 +1735,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 4,
       "code": "14751-14753/2083-84",
-      "applications": 51,
+      "applications": 69,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-23",
@@ -1726,7 +1751,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-14851-14853/2083-84-67",
+      "id": "psc-ad-14851-14853/2083-84-68",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सव-इन्जिनियर",
@@ -1735,7 +1760,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 6,
       "code": "14851-14853/2083-84",
-      "applications": 52,
+      "applications": 65,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1751,7 +1776,7 @@
       "titleEn": "Sub-Engineer"
     },
     {
-      "id": "psc-ad-14854-14856/2083-84-68",
+      "id": "psc-ad-14854-14856/2083-84-69",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सव- इन्जिनियर वा सो सरह",
@@ -1760,7 +1785,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "14854-14856/2083-84",
-      "applications": 7,
+      "applications": 9,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1776,7 +1801,7 @@
       "titleEn": "Engineering: Engineer"
     },
     {
-      "id": "psc-ad-14857-14857/2083-84-69",
+      "id": "psc-ad-14857-14857/2083-84-70",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सिनियर अपरेटर",
@@ -1799,7 +1824,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-14858-14859/2083-84-70",
+      "id": "psc-ad-14858-14859/2083-84-71",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सर्भेक्षक वा सो सरह",
@@ -1808,7 +1833,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "14858-14859/2083-84",
-      "applications": 17,
+      "applications": 20,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-05",
@@ -1824,7 +1849,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-14860-14860/2083-84-71",
+      "id": "psc-ad-14860-14860/2083-84-72",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "असिष्टेन्ट केमिष्ट वा सो सरह",
@@ -1833,7 +1858,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "14860-14860/2083-84",
-      "applications": 0,
+      "applications": 2,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-01",
@@ -1849,7 +1874,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-14861-14861/2083-84-72",
+      "id": "psc-ad-14861-14861/2083-84-73",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -1874,7 +1899,7 @@
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-14862-14862/2083-84-73",
+      "id": "psc-ad-14862-14862/2083-84-74",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "रेन्जर",
@@ -1883,7 +1908,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "14862-14862/2083-84",
-      "applications": 4,
+      "applications": 5,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-28",
@@ -1899,7 +1924,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-14863-14864/2083-84-74",
+      "id": "psc-ad-14863-14864/2083-84-75",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर अपरेटर",
@@ -1908,7 +1933,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 3,
       "code": "14863-14864/2083-84",
-      "applications": 16,
+      "applications": 18,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-25",
@@ -1924,7 +1949,7 @@
       "titleEn": "IT notice"
     },
     {
-      "id": "psc-ad-15701-15702/2083-84-75",
+      "id": "psc-ad-15701-15702/2083-84-76",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "ना. सु. वा सो सरह",
@@ -1933,7 +1958,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "15701-15702/2083-84",
-      "applications": 12,
+      "applications": 17,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-23",
@@ -1949,7 +1974,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-15802-15803/2083-84-76",
+      "id": "psc-ad-15802-15803/2083-84-77",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सव-इन्जिनियर",
@@ -1958,7 +1983,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 2,
       "code": "15802-15803/2083-84",
-      "applications": 16,
+      "applications": 19,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-02",
@@ -1974,7 +1999,7 @@
       "titleEn": "Sub-Engineer"
     },
     {
-      "id": "psc-ad-15804-15804/2083-84-77",
+      "id": "psc-ad-15804-15804/2083-84-78",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक/संचार सहायक",
@@ -1999,7 +2024,7 @@
       "titleEn": "Administration: Technical Assistant"
     },
     {
-      "id": "psc-ad-15805-15805/2083-84-78",
+      "id": "psc-ad-15805-15805/2083-84-79",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मेकानिकल सुपरभाइजर",
@@ -2022,7 +2047,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-15806-15806/2083-84-79",
+      "id": "psc-ad-15806-15806/2083-84-80",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मौसम विज्ञान सहायक वा सो सरह",
@@ -2047,7 +2072,7 @@
       "titleEn": "Administration notice"
     },
     {
-      "id": "psc-ad-15807-15808/2083-84-80",
+      "id": "psc-ad-15807-15808/2083-84-81",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -2072,7 +2097,7 @@
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-15809-15809/2083-84-81",
+      "id": "psc-ad-15809-15809/2083-84-82",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "रेन्जर",
@@ -2081,7 +2106,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "15809-15809/2083-84",
-      "applications": 1,
+      "applications": 2,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-28",
@@ -2097,7 +2122,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-15810-15810/2083-84-82",
+      "id": "psc-ad-15810-15810/2083-84-83",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सुब्बा",
@@ -2120,7 +2145,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-15811-15811/2083-84-83",
+      "id": "psc-ad-15811-15811/2083-84-84",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्राविधिक सहायक",
@@ -2129,7 +2154,7 @@
       "level": "रा०प०अनं० प्रथम",
       "openings": 1,
       "code": "15811-15811/2083-84",
-      "applications": 19,
+      "applications": 21,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-10-27",
@@ -2145,7 +2170,7 @@
       "titleEn": "Technical Assistant"
     },
     {
-      "id": "psc-ad-15812-15813/2083-84-84",
+      "id": "psc-ad-15812-15813/2083-84-85",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "स्टाफ नर्स",
@@ -2154,7 +2179,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 3,
       "code": "15812-15813/2083-84",
-      "applications": 4,
+      "applications": 5,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-08",
@@ -2170,7 +2195,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-15814-15814/2083-84-85",
+      "id": "psc-ad-15814-15814/2083-84-86",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "हेल्थ असिष्टेण्ट",
@@ -2179,7 +2204,7 @@
       "level": "सहायक पाँचौं तह",
       "openings": 1,
       "code": "15814-15814/2083-84",
-      "applications": 13,
+      "applications": 15,
       "deadlineBs": "2083-09-14",
       "doubleDeadlineBs": "2083-09-21",
       "examDateBs": "2083-11-04",
@@ -3338,7 +3363,7 @@
       "titleEn": "Teaching: Advertisement"
     },
     {
-      "id": "psc-ad-16674-16680/2083-84-86",
+      "id": "psc-ad-16674-16680/2083-84-87",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "शाखा अधिकृत वा सो सरह",
@@ -3360,7 +3385,7 @@
       "titleEn": "Administration: Section Officer"
     },
     {
-      "id": "psc-ad-16681-16687/2083-84-87",
+      "id": "psc-ad-16681-16687/2083-84-88",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "शाखा अधिकृत वा सो सरह",
@@ -3382,7 +3407,7 @@
       "titleEn": "Administration: Section Officer"
     },
     {
-      "id": "psc-ad-16688-16693/2083-84-88",
+      "id": "psc-ad-16688-16693/2083-84-89",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मानव अधिकार अधिकृत,लेखा अधिकृत",
@@ -3406,7 +3431,7 @@
       "titleEn": "Accounts: Accounts Officer"
     },
     {
-      "id": "psc-ad-17262-17265/2083-84-89",
+      "id": "psc-ad-17262-17265/2083-84-90",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "तथ्याङ्क अधिकृत",
@@ -3428,7 +3453,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17266-17271/2083-84-90",
+      "id": "psc-ad-17266-17271/2083-84-91",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "इन्जिनियर",
@@ -3450,7 +3475,7 @@
       "titleEn": "Engineer"
     },
     {
-      "id": "psc-ad-17272-17276/2083-84-91",
+      "id": "psc-ad-17272-17276/2083-84-92",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "इञ्जिनियर",
@@ -3472,7 +3497,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17277-17278/2083-84-92",
+      "id": "psc-ad-17277-17278/2083-84-93",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "इलेक्ट्रोनिक इञ्जिनियर वा सो सरह",
@@ -3496,7 +3521,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17279-17282/2083-84-93",
+      "id": "psc-ad-17279-17282/2083-84-94",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मेकानिकल इन्जिनियर वा सो सरह",
@@ -3518,7 +3543,7 @@
       "titleEn": "Engineering: Engineer"
     },
     {
-      "id": "psc-ad-17283-17285/2083-84-94",
+      "id": "psc-ad-17283-17285/2083-84-95",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "केमिकल इन्जिनियर वा सो सरह",
@@ -3540,7 +3565,7 @@
       "titleEn": "Engineering: Engineer"
     },
     {
-      "id": "psc-ad-17286-17287/2083-84-95",
+      "id": "psc-ad-17286-17287/2083-84-96",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मेटियोरोलोजिष्ट",
@@ -3562,7 +3587,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17288-17290/2083-84-96",
+      "id": "psc-ad-17288-17290/2083-84-97",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "जियोलोजिष्ट/माइनिङजियोलोजिष्ट/जियोकेमिस्ट टेक्निसियन/जियोफिजिसिष्ट",
@@ -3586,7 +3611,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17291-17292/2083-84-97",
+      "id": "psc-ad-17291-17292/2083-84-98",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "एयर ट्राफिक कन्ट्रोलर अधिकृत",
@@ -3608,7 +3633,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17293-17297/2083-84-98",
+      "id": "psc-ad-17293-17297/2083-84-99",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "नापी अधिकृत वा सो सरह",
@@ -3630,7 +3655,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17298-17302/2083-84-99",
+      "id": "psc-ad-17298-17302/2083-84-100",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "केमिष्ट वा सो सरह",
@@ -3654,7 +3679,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17303-17305/2083-84-100",
+      "id": "psc-ad-17303-17305/2083-84-101",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "खाध अनुसन्धान अधिकृत",
@@ -3676,7 +3701,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17306-17312/2083-84-101",
+      "id": "psc-ad-17306-17312/2083-84-102",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "वन अधिकृत/ संरक्षण अधिकृत",
@@ -3698,7 +3723,7 @@
       "titleEn": "Forestry notice"
     },
     {
-      "id": "psc-ad-17313-17314/2083-84-102",
+      "id": "psc-ad-17313-17314/2083-84-103",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "वैज्ञानिक अधिकृत",
@@ -3720,7 +3745,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17315-17319/2083-84-103",
+      "id": "psc-ad-17315-17319/2083-84-104",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "वातावरण निरीक्षक",
@@ -3742,7 +3767,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17320-17324/2083-84-104",
+      "id": "psc-ad-17320-17324/2083-84-105",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर अधिकृत",
@@ -3766,7 +3791,7 @@
       "titleEn": "Computer Officer"
     },
     {
-      "id": "psc-ad-17325-17331/2083-84-105",
+      "id": "psc-ad-17325-17331/2083-84-106",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कम्प्यूटर इन्जिनियर",
@@ -3790,7 +3815,7 @@
       "titleEn": "IT: Engineer"
     },
     {
-      "id": "psc-ad-17332-17333/2083-84-106",
+      "id": "psc-ad-17332-17333/2083-84-107",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "अर्थशास्त्री",
@@ -3812,7 +3837,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17334-17334/2083-84-107",
+      "id": "psc-ad-17334-17334/2083-84-108",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मुद्रण अधिकृत वा सो सरह",
@@ -3834,7 +3859,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17335-17338/2083-84-108",
+      "id": "psc-ad-17335-17338/2083-84-109",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "पाठ्यक्रम अधिकृत/अनुसन्धान अधिकृत,प्राविधिक अधिकृत",
@@ -3856,7 +3881,7 @@
       "titleEn": "Other: technical"
     },
     {
-      "id": "psc-ad-17339-17339/2083-84-109",
+      "id": "psc-ad-17339-17339/2083-84-110",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "छविकार",
@@ -3880,7 +3905,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17340-17348/2083-84-110",
+      "id": "psc-ad-17340-17348/2083-84-111",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "पुरातत्व अधिकृत,संग्रालय अधिकृत",
@@ -3902,7 +3927,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17349-17355/2083-84-111",
+      "id": "psc-ad-17349-17355/2083-84-112",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मेडिकल अधिकृत",
@@ -3924,7 +3949,7 @@
       "titleEn": "Medical Officer"
     },
     {
-      "id": "psc-ad-17356-17358/2083-84-112",
+      "id": "psc-ad-17356-17358/2083-84-113",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "डेन्टल सर्जन",
@@ -3948,7 +3973,7 @@
       "titleEn": "Dental Surgeon"
     },
     {
-      "id": "psc-ad-17359-17360/2083-84-113",
+      "id": "psc-ad-17359-17360/2083-84-114",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "आयुर्वेद चिकित्सक",
@@ -3970,7 +3995,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17361-17361/2083-84-114",
+      "id": "psc-ad-17361-17361/2083-84-115",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "होमियोप्याथी चिकित्सक",
@@ -3992,7 +4017,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17362-17364/2083-84-115",
+      "id": "psc-ad-17362-17364/2083-84-116",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "बायोमेडिकल इञ्जिनियर",
@@ -4014,7 +4039,7 @@
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-17365-17368/2083-84-116",
+      "id": "psc-ad-17365-17368/2083-84-117",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "नर्सिङ्ग अधिकृत",
@@ -4036,7 +4061,7 @@
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-17369-17371/2083-84-117",
+      "id": "psc-ad-17369-17371/2083-84-118",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "मेडिकल ल्याव टेक्नोलोजिष्ट",
@@ -4058,7 +4083,7 @@
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-17372-17372/2083-84-118",
+      "id": "psc-ad-17372-17372/2083-84-119",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "माइक्रोबायोलोजिष्ट",
@@ -4080,7 +4105,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17373-17375/2083-84-119",
+      "id": "psc-ad-17373-17375/2083-84-120",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "जनस्वास्थ्य अधिकृत",
@@ -4102,7 +4127,7 @@
       "titleEn": "Public Health Officer"
     },
     {
-      "id": "psc-ad-17376-17378/2083-84-120",
+      "id": "psc-ad-17376-17378/2083-84-121",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "फार्मेसी अधिकृत",
@@ -4126,7 +4151,7 @@
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-17379-17379/2083-84-121",
+      "id": "psc-ad-17379-17379/2083-84-122",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "फिजियोथेरापिष्ट",
@@ -4148,7 +4173,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17380-17380/2083-84-122",
+      "id": "psc-ad-17380-17380/2083-84-123",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "रेडियोग्राफी टेक्नोलोजिष्ट",
@@ -4170,7 +4195,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17381-17383/2083-84-123",
+      "id": "psc-ad-17381-17383/2083-84-124",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "क्लिनिकल साइकोलोजिष्ट",
@@ -4192,7 +4217,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17261-17261/2083-84-124",
+      "id": "psc-ad-17261-17261/2083-84-125",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "कन्सल्टेण्ट मेडिकल अंकोलोजिष्ट",
@@ -4214,7 +4239,7 @@
       "titleEn": "Medical notice"
     },
     {
-      "id": "psc-ad-16660-16665/2083-84-125",
+      "id": "psc-ad-16660-16665/2083-84-126",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उप-सचिव वा सो सरह,उपसचिव  वा सो सरह",
@@ -4236,7 +4261,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-16666-16672/2083-84-126",
+      "id": "psc-ad-16666-16672/2083-84-127",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उप-सचिव वा सो सरह",
@@ -4258,7 +4283,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-16673-16673/2083-84-127",
+      "id": "psc-ad-16673-16673/2083-84-128",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4280,7 +4305,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17167-17167/2083-84-128",
+      "id": "psc-ad-17167-17167/2083-84-129",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4302,7 +4327,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17168-17176/2083-84-129",
+      "id": "psc-ad-17168-17176/2083-84-130",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उप-सचिव वा सो सरह",
@@ -4324,7 +4349,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17177-17177/2083-84-130",
+      "id": "psc-ad-17177-17177/2083-84-131",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4346,7 +4371,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17178-17178/2083-84-131",
+      "id": "psc-ad-17178-17178/2083-84-132",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4368,7 +4393,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17179-17179/2083-84-132",
+      "id": "psc-ad-17179-17179/2083-84-133",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4390,7 +4415,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17180-17180/2083-84-133",
+      "id": "psc-ad-17180-17180/2083-84-134",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4412,7 +4437,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17181-17181/2083-84-134",
+      "id": "psc-ad-17181-17181/2083-84-135",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4434,7 +4459,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17182-17184/2083-84-135",
+      "id": "psc-ad-17182-17184/2083-84-136",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4456,7 +4481,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17185-17185/2083-84-136",
+      "id": "psc-ad-17185-17185/2083-84-137",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4478,7 +4503,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17186-17186/2083-84-137",
+      "id": "psc-ad-17186-17186/2083-84-138",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4500,7 +4525,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17187-17187/2083-84-138",
+      "id": "psc-ad-17187-17187/2083-84-139",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4522,7 +4547,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17188-17189/2083-84-139",
+      "id": "psc-ad-17188-17189/2083-84-140",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4544,7 +4569,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17190-17190/2083-84-140",
+      "id": "psc-ad-17190-17190/2083-84-141",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "उपसचिव  वा सो सरह",
@@ -4566,7 +4591,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17191-17193/2083-84-141",
+      "id": "psc-ad-17191-17193/2083-84-142",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सूचना प्रविधि निर्देशक",
@@ -4590,7 +4615,7 @@
       "titleEn": "Information Technology निर्देशक"
     },
     {
-      "id": "psc-ad-17194-17260/2083-84-142",
+      "id": "psc-ad-17194-17260/2083-84-143",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "अस्पताल नर्सिङ्ग प्रशासक,उपप्रमुख माइक्रोबायोलोजिष्ट,उपस्वास्थ्य प्रशासक,औषधी व्वस्थापक,कन्सल्टेण्ट अर्थोपेडिक सर्जन,कन्सल्टेण्ट अव्स्ट्रेटिसियन एण्ड गाइनोकोलोजिष्ट,कन्सल्टेण्ट इ. एन. टी. सर्जन,कन्सल्टेण्ट एनेस्थेसियोलोजिष्ट,कन्सल्टेण्ट ओरल तथा मेक्जिलो फेसियल सर्जन,कन्सल्टेण्ट कार्डियोथोरासिक सर्जन,कन्सल्टेण्ट कार्डियोलोजिष्ट,कन्सल्टेण्ट किड्नी ट्रान्सप्लान्ट सर्जन,कन्सल्टेण्ट क्लिनिकल जेनेटिशिष्ट,कन्सल्टेण्ट ग्याष्ट्रोइन्टेरोलोजिष्ट,कन्सल्टेण्ट चेष्ट डिजिज (फिजिसियन),कन्सल्टेण्ट जनरल फिजिसियन,कन्सल्टेण्ट ,ट्रपिकल मेडिसिन,कन्सल्टेण्ट डर्माटोलोजिष्ट,कन्सल्टेण्ट डेन्टल सर्जन,कन्सल्टेण्ट निओनेटोलोजिष्ट,कन्सल्टेण्ट नेफ्रोलोजिष्ट,कन्सल्टेण्ट न्यूरोलोजिष्ट,कन्सल्टेण्ट पेडियाटिसियन,कन्सल्टेण्ट पेडियाट्रिक सर्जन,कन्सल्टेण्ट प्याथोलोजिष्ट,कन्सल्टेण्ट प्लास्टिक सर्जन,कन्सल्टेण्ट भेषज विज्ञ,कन्सल्टेण्ट माइक्रोवायोलोजिष्ट,कन्सल्टेण्ट मेडिकल अंकोलोजिष्ट,कन्सल्टेण्ट यूरो सर्जन,कन्सल्टेण्ट रेडियोथेरापिष्ट,कन्सल्टेण्ट रेडियोलोजिष्ट,कन्सल्टेण्ट सर्जन,कन्सल्टेण्ट साइक्याट्रिष्ट,कन्सल्टेण्ट स्पाइनल सर्जन,कन्सल्टेण्ट हीस्टो प्याथोलोजिष्ट,कन्सल्टेण्ट हेमाटोलोजिष्ट,कन्सल्टेन्ट न्यूरो सर्जन,कन्सल्टेन्ट मेडिकल जनरलिस्ट,फरेन्सिक मेडिकल अधिकृत",
@@ -4614,7 +4639,7 @@
       "titleEn": "Medical: Medical Officer · Dental Surgeon"
     },
     {
-      "id": "psc-ad-16651-16655/2083-84-143",
+      "id": "psc-ad-16651-16655/2083-84-144",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4636,7 +4661,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-16656-16659/2083-84-144",
+      "id": "psc-ad-16656-16659/2083-84-145",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4658,7 +4683,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17151-17151/2083-84-145",
+      "id": "psc-ad-17151-17151/2083-84-146",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4680,7 +4705,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17152-17153/2083-84-146",
+      "id": "psc-ad-17152-17153/2083-84-147",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4702,7 +4727,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17154-17154/2083-84-147",
+      "id": "psc-ad-17154-17154/2083-84-148",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4724,7 +4749,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17155-17155/2083-84-148",
+      "id": "psc-ad-17155-17155/2083-84-149",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4746,7 +4771,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17156-17156/2083-84-149",
+      "id": "psc-ad-17156-17156/2083-84-150",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सहसचिव वा सो सरह",
@@ -4768,7 +4793,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17157-17157/2083-84-150",
+      "id": "psc-ad-17157-17157/2083-84-151",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4790,7 +4815,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17158-17158/2083-84-151",
+      "id": "psc-ad-17158-17158/2083-84-152",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "सह- सचिव वा सो सरह",
@@ -4812,7 +4837,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-17159-17166/2083-84-152",
+      "id": "psc-ad-17159-17166/2083-84-153",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "प्रमुख कन्सल्टेण्ट अप्थलमोलोजिष्ट,प्रमुख कन्सल्टेण्ट अर्थोपेडिक सर्जन,प्रमुख कन्सल्टेण्ट कार्डियोलोजिष्ट,प्रमुख कन्सल्टेण्ट जनरल फिजिसियन,प्रमुख कन्सल्टेण्ट नेफ्रोलोजिष्ट,प्रमुख कन्सल्टेण्ट माइक्रोवायोलोजिष्ट,प्रमुख कन्सल्टेण्ट यूरो सर्जन",
@@ -4834,7 +4859,7 @@
       "titleEn": "Other notice"
     },
     {
-      "id": "psc-ad-101-101/2083-84-153",
+      "id": "psc-ad-101-101/2083-84-154",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "नायब सुब्बा वा सो सरह",
@@ -4858,7 +4883,7 @@
       "titleEn": "Administration: Nayab Subba"
     },
     {
-      "id": "psc-ad-102-102/2083-84-154",
+      "id": "psc-ad-102-102/2083-84-155",
       "sourceId": "psc",
       "source": "Lok Sewa Aayog",
       "title": "खरिदार वा सो सरह",
